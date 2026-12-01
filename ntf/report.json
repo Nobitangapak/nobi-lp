@@ -1,0 +1,470 @@
+{
+ "generated": "2026-12-02 05:42:54 WIB",
+ "generated_ts": 1796164974,
+ "strategy": "nobitatradefinal",
+ "mode": "PAPER_ONLY",
+ "forward": {
+  "label": "FORWARD paper (ledger asli forward/ntf_ledger.csv)",
+  "lane": {
+   "alive": true,
+   "pid": 176008,
+   "log_age_s": 1,
+   "balance": 5.0,
+   "scans_total": 53,
+   "first_scan": "2026-12-02 05:34:10 WIB",
+   "open": [],
+   "reasons_hour": {
+    "PRE mcap outside band": 1793,
+    "PRE buySOL60 outside band": 269,
+    "S5 dev already sold": 254,
+    "PRE feed not from birth (fail-closed)": 121,
+    "T1 on-chain dev holding >5%": 11,
+    "B3 on-chain top10 (pre)": 6
+   }
+  },
+  "total": {
+   "n": 0,
+   "wr": null,
+   "avg": null,
+   "net": 0.0,
+   "dd": 0.0,
+   "top": null
+  },
+  "since_last_report": 0,
+  "blocks_complete": [],
+  "block_in_progress": null,
+  "pass_bar": {
+   "met": false,
+   "conditions": {}
+  },
+  "trades": [],
+  "equity": []
+ },
+ "backtest": {
+  "label": "BACKTEST (data historis collector 24 Nov-2 Des, bukan trading nyata)",
+  "candidate": {
+   "entry": {
+    "L": "L2",
+    "age": 900,
+    "mc_lo": 2500,
+    "mc_hi": 80000,
+    "bv_lo": 3,
+    "bv_hi": 1000000000.0,
+    "br_lo": 0,
+    "br_hi": 1,
+    "ub": 4,
+    "px_max": 1000000000.0,
+    "pk_min": 0,
+    "smart": 0,
+    "serial": 1000000000.0,
+    "pg": 0,
+    "it": 109550
+   },
+   "exit": {
+    "tp": 0.15,
+    "sl": 0.4,
+    "trail_act": null,
+    "trail": null,
+    "stall_s": null,
+    "stall_g": -0.1,
+    "tstop": 600
+   },
+   "exit_index": 84,
+   "selected_on": "best train+valid pooled net with n>=60 (none was positive); test not used"
+  },
+  "cuts": {
+   "train_end": "2026-11-28 09:15",
+   "valid_end": "2026-11-29 21:53"
+  },
+  "searched": {
+   "entry_configs_kept": 2894,
+   "rows": 694560,
+   "pooled_rows_n60": 379680,
+   "pooled_positive_rows": 0
+  },
+  "all": {
+   "n": 76,
+   "wr": 0.42105263157894735,
+   "avg": -0.020901644044849826,
+   "net": -1.5885249474085867,
+   "dd": 3.159657182637602,
+   "top": null
+  },
+  "train": {
+   "n": 38,
+   "wr": 0.47368421052631576,
+   "avg": -0.021049025223443384,
+   "net": -0.7998629584908485,
+   "dd": 1.5497045814990997,
+   "top": null
+  },
+  "valid": {
+   "n": 22,
+   "wr": 0.36363636363636365,
+   "avg": -0.0033507809381593356,
+   "net": -0.07371718063950539,
+   "dd": 1.0990813290700316,
+   "top": null
+  },
+  "test": {
+   "n": 16,
+   "wr": 0.375,
+   "avg": -0.04468405051738955,
+   "net": -0.7149448082782328,
+   "dd": 1.536235420498997,
+   "top": null
+  },
+  "ablation_loosening": {
+   "L0": {
+    "n": 37,
+    "wr": 0.35135135135135137,
+    "avg": -0.05122739328323184,
+    "net": -1.895413551479578,
+    "dd": 2.3570530842989683,
+    "top": null
+   },
+   "L1": {
+    "n": 49,
+    "wr": 0.46938775510204084,
+    "avg": 0.005910030052978165,
+    "net": 0.2895914725959301,
+    "dd": 1.41790952347219,
+    "top": 2.8546920981989197
+   },
+   "L2": {
+    "n": 76,
+    "wr": 0.42105263157894735,
+    "avg": -0.020901644044849826,
+    "net": -1.5885249474085867,
+    "dd": 3.159657182637602,
+    "top": null
+   }
+  },
+  "exit_reasons": {
+   "tp": 35,
+   "sl": 17,
+   "grad": 11,
+   "end": 7,
+   "dev_sell": 6
+  },
+  "pass_bar_met": false,
+  "pass_bar_conditions": {
+   "n_ge_100": false,
+   "wr_ge_60": false,
+   "net_positive": false,
+   "top_lt_30pct_of_net": false,
+   "out_of_sample": false
+  },
+  "equity": [
+   {
+    "split": "train",
+    "cum": 0.02225
+   },
+   {
+    "split": "train",
+    "cum": 0.04443
+   },
+   {
+    "split": "train",
+    "cum": -0.06493
+   },
+   {
+    "split": "train",
+    "cum": -0.10775
+   },
+   {
+    "split": "train",
+    "cum": -0.00582
+   },
+   {
+    "split": "train",
+    "cum": 0.22236
+   },
+   {
+    "split": "train",
+    "cum": 0.13404
+   },
+   {
+    "split": "train",
+    "cum": 0.3101
+   },
+   {
+    "split": "train",
+    "cum": 0.61527
+   },
+   {
+    "split": "train",
+    "cum": 0.695
+   },
+   {
+    "split": "train",
+    "cum": 0.53599
+   },
+   {
+    "split": "train",
+    "cum": 0.33395
+   },
+   {
+    "split": "train",
+    "cum": 0.40572
+   },
+   {
+    "split": "train",
+    "cum": 0.44503
+   },
+   {
+    "split": "train",
+    "cum": 0.46798
+   },
+   {
+    "split": "train",
+    "cum": 0.68713
+   },
+   {
+    "split": "train",
+    "cum": 0.35143
+   },
+   {
+    "split": "train",
+    "cum": 0.42579
+   },
+   {
+    "split": "train",
+    "cum": 0.74984
+   },
+   {
+    "split": "train",
+    "cum": 0.70037
+   },
+   {
+    "split": "train",
+    "cum": 0.59453
+   },
+   {
+    "split": "train",
+    "cum": 0.71567
+   },
+   {
+    "split": "train",
+    "cum": 0.67368
+   },
+   {
+    "split": "train",
+    "cum": 0.62718
+   },
+   {
+    "split": "train",
+    "cum": 0.41429
+   },
+   {
+    "split": "train",
+    "cum": 0.16604
+   },
+   {
+    "split": "train",
+    "cum": 0.37722
+   },
+   {
+    "split": "train",
+    "cum": 0.24545
+   },
+   {
+    "split": "train",
+    "cum": 0.20374
+   },
+   {
+    "split": "train",
+    "cum": 0.12344
+   },
+   {
+    "split": "train",
+    "cum": -0.24584
+   },
+   {
+    "split": "train",
+    "cum": -0.50853
+   },
+   {
+    "split": "train",
+    "cum": -0.44722
+   },
+   {
+    "split": "train",
+    "cum": -0.55962
+   },
+   {
+    "split": "train",
+    "cum": -0.79755
+   },
+   {
+    "split": "train",
+    "cum": -0.75219
+   },
+   {
+    "split": "train",
+    "cum": -0.6744
+   },
+   {
+    "split": "train",
+    "cum": -0.79988
+   },
+   {
+    "split": "valid",
+    "cum": -0.70932
+   },
+   {
+    "split": "valid",
+    "cum": -0.92095
+   },
+   {
+    "split": "valid",
+    "cum": -1.04908
+   },
+   {
+    "split": "valid",
+    "cum": -1.24338
+   },
+   {
+    "split": "valid",
+    "cum": -1.28984
+   },
+   {
+    "split": "valid",
+    "cum": -1.41458
+   },
+   {
+    "split": "valid",
+    "cum": -1.40645
+   },
+   {
+    "split": "valid",
+    "cum": -1.40212
+   },
+   {
+    "split": "valid",
+    "cum": -1.44494
+   },
+   {
+    "split": "valid",
+    "cum": -1.8084
+   },
+   {
+    "split": "valid",
+    "cum": -1.34869
+   },
+   {
+    "split": "valid",
+    "cum": -1.36976
+   },
+   {
+    "split": "valid",
+    "cum": -1.4839
+   },
+   {
+    "split": "valid",
+    "cum": -1.01503
+   },
+   {
+    "split": "valid",
+    "cum": -0.95314
+   },
+   {
+    "split": "valid",
+    "cum": -1.26722
+   },
+   {
+    "split": "valid",
+    "cum": -1.22182
+   },
+   {
+    "split": "valid",
+    "cum": -1.23549
+   },
+   {
+    "split": "valid",
+    "cum": -1.38349
+   },
+   {
+    "split": "valid",
+    "cum": -0.5568
+   },
+   {
+    "split": "valid",
+    "cum": -0.68633
+   },
+   {
+    "split": "valid",
+    "cum": -0.87361
+   },
+   {
+    "split": "test",
+    "cum": -1.0416
+   },
+   {
+    "split": "test",
+    "cum": -1.3582
+   },
+   {
+    "split": "test",
+    "cum": -1.3365
+   },
+   {
+    "split": "test",
+    "cum": -1.37535
+   },
+   {
+    "split": "test",
+    "cum": -1.34717
+   },
+   {
+    "split": "test",
+    "cum": -1.3379
+   },
+   {
+    "split": "test",
+    "cum": -1.3403
+   },
+   {
+    "split": "test",
+    "cum": -1.66492
+   },
+   {
+    "split": "test",
+    "cum": -1.94404
+   },
+   {
+    "split": "test",
+    "cum": -1.70199
+   },
+   {
+    "split": "test",
+    "cum": -1.76036
+   },
+   {
+    "split": "test",
+    "cum": -1.88515
+   },
+   {
+    "split": "test",
+    "cum": -1.85151
+   },
+   {
+    "split": "test",
+    "cum": -2.14207
+   },
+   {
+    "split": "test",
+    "cum": -2.40984
+   },
+   {
+    "split": "test",
+    "cum": -1.58855
+   }
+  ]
+ },
+ "state": {
+  "last_reported_trade_count": 0,
+  "last_reported_blocks": 0,
+  "marked_at": "2026-12-02 05:36:08 WIB"
+ }
+}

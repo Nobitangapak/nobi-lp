@@ -1,0 +1,29 @@
+<!doctype html><html lang=id><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
+<title>nobitatradefinal</title><style>
+body{margin:0;padding:12px;background:#05060f;color:#e6f1ff;font:14px/1.4 system-ui,sans-serif}h2{font-size:15px;margin:14px 0 6px}
+.card{background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.1);border-radius:12px;padding:10px;margin:8px 0}.m{color:#8a9bb8;font-size:12px}
+table{width:100%;border-collapse:collapse;font-size:12px}td,th{padding:4px 6px;text-align:right;border-bottom:1px solid rgba(255,255,255,.08)}th:first-child,td:first-child{text-align:left}
+.g{color:#22c55e}.r{color:#f43f5e}.tag{display:inline-block;padding:1px 6px;border-radius:6px;font-size:11px;background:#334155}.tag.bt{background:#6d28d9}.tag.fw{background:#047857}svg{width:100%;height:150px;background:#0b1220;border-radius:8px}img{width:100%;border-radius:8px}
+</style></head><body>
+<h1 style="font-size:17px;margin:0">nobitatradefinal <span class=tag>PAPER ONLY</span></h1><div class=m id=gen>memuat…</div>
+<div id=app></div>
+<script>
+const f=(x,d=3)=>x==null?'-':(x>=0?'+':'')+x.toFixed(d), pc=x=>x==null?'-':(x*100).toFixed(1)+'%';
+function line(ys,col){if(!ys.length)return '<div class=m>belum ada data</div>';const w=300,h=150,mn=Math.min(0,...ys),mx=Math.max(0,...ys),sp=(mx-mn)||1;
+const p=ys.map((y,i)=>[ys.length>1?i/(ys.length-1)*w:w/2,h-8-(y-mn)/sp*(h-16)]);const z=h-8-(0-mn)/sp*(h-16);
+return `<svg viewBox="0 0 ${w} ${h}" preserveAspectRatio=none><line x1=0 x2=${w} y1=${z} y2=${z} stroke=#64748b stroke-width=.5 /><polyline fill=none stroke=${col} stroke-width=1.5 points="${p.map(q=>q.join(',')).join(' ')}"/></svg>`}
+function row(n,s){return `<tr><td>${n}</td><td>${s.n}</td><td>${pc(s.wr)}</td><td>${f(s.avg,4)}</td><td class=${s.net>=0?'g':'r'}>${f(s.net)}</td><td>${s.dd==null?'-':s.dd.toFixed(3)}</td></tr>`}
+fetch('report.json?'+Date.now()).then(r=>r.json()).then(R=>{
+document.getElementById('gen').textContent='Dibuat '+R.generated+' · semua angka dari ledger forward asli & backtest asli';
+const F=R.forward,B=R.backtest,t=F.total;let h='';
+h+=`<div class=card><h2><span class="tag fw">FORWARD</span> ledger paper asli</h2><div class=m>Lane ${F.lane.alive?'<b class=g>HIDUP</b>':'<b class=r>MATI</b>'} · ${t.n} trade tertutup · ${F.since_last_report} baru sejak laporan terakhir</div>`+
+(t.n?line(F.equity,'#22c55e'):'<div class=m style="padding:12px">Belum ada data — belum ada trade tertutup.</div>')+
+`<table><tr><th>set<th>n<th>WR<th>avg SOL<th>net SOL<th>maxDD</tr>${row('FORWARD total',t)}${F.blocks_complete.map(k=>row('Blok '+k.idx+' (100)',k)).join('')}${F.block_in_progress?row('Blok berjalan',F.block_in_progress):''}</table>
+<div class=m>Syarat lolos (≥100 trade, WR≥60%, net>0, top-trade<30% net, OOS): <b>${F.pass_bar.met?'TERPENUHI':'BELUM'}</b></div>`+
+(F.lane.open&&F.lane.open.length?`<div class=m>Posisi terbuka: ${F.lane.open.map(o=>o.mint+' '+o.mark_pct+'%').join(', ')}</div>`:'')+`</div>`;
+h+=`<div class=card><h2><span class="tag bt">BACKTEST</span> data historis 24 Nov–2 Des (bukan trading nyata)</h2>`+line(B.equity.map(e=>e.cum),'#22d3ee')+
+`<table><tr><th>set<th>n<th>WR<th>avg SOL<th>net SOL<th>maxDD</tr>${row('train',B.train)}${row('valid',B.valid)}${row('test',B.test)}${row('semua',B.all)}</table>
+<div class=m>Kandidat dipilih di train+valid; ${B.searched.entry_configs_kept} konfigurasi entry × 240 exit diuji; tidak ada yang lolos syarat (WR≥60%, net>0, n≥100, OOS).</div></div>`;
+h+=`<div class=card><img src="nobitatradefinal_report.png?${Date.now()}"></div>`;
+document.getElementById('app').innerHTML=h}).catch(e=>{document.getElementById('gen').textContent='report.json belum tersedia'});
+</script></body></html>
