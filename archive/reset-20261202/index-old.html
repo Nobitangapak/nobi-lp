@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#07080f">
+<title>Kantor Nobi · LP & Trading</title>
+<script src="https://telegram.org/js/telegram-web-app.js" async></script>
+<link rel="icon" href="data:,">
+<link rel="modulepreload" href="three.module.min.js">
+<style>
+:root{--bg:#07080f;--card:#10121f;--card2:#151829;--line:#23263d;--txt:#eef0ff;--mut:#8d92b8;--pink:#ff5fa8;--cyan:#38d6ff;--green:#3ee6a0;--amber:#ffbf3c;--red:#ff5f6d}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html,body{background:var(--bg);color:var(--txt);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+body{min-height:100vh;background:radial-gradient(900px 500px at 10% -10%,#2a1240 0,transparent 60%),radial-gradient(700px 500px at 110% 10%,#0c2a44 0,transparent 60%),var(--bg);padding:14px 14px 40px;max-width:760px;margin:0 auto}
+header{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.brand{display:flex;align-items:center;gap:9px;font-weight:700;letter-spacing:.3px}
+.logo{width:34px;height:34px;border-radius:11px;background:linear-gradient(135deg,var(--pink),var(--cyan));display:grid;place-items:center;font-weight:900;color:#0b0b16;box-shadow:0 0 18px #ff5fa855}
+.brand small{display:block;color:var(--mut);font-weight:500;font-size:11px}
+.pill{display:flex;align-items:center;gap:7px;border:1px solid var(--line);background:#0e1020cc;padding:7px 11px;border-radius:999px;font-size:12px;color:var(--mut);white-space:nowrap}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 0 0 #3ee6a0aa;animation:pulse 1.8s infinite}
+.pill.stale .dot{background:var(--amber);animation:none}.pill.err .dot{background:var(--red);animation:none}
+@keyframes pulse{70%{box-shadow:0 0 0 8px #3ee6a000}100%{box-shadow:0 0 0 0 #3ee6a000}}
+h1{font-size:clamp(30px,8.5vw,46px);line-height:1.02;margin:18px 0 6px;font-weight:900;letter-spacing:-1px}
+h1 .g{display:block;background:linear-gradient(90deg,var(--pink),#b67bff 45%,var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:var(--mut);font-size:13.5px;line-height:1.45;margin-bottom:14px}
+.card{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:18px;padding:12px}
+.rooms{display:flex;flex-direction:column;gap:9px;margin-bottom:12px}
+.rooms .lbl{font-size:11px;color:var(--mut);text-transform:uppercase;letter-spacing:1.2px}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:8px}.seg button:nth-child(3){grid-column:1/-1}
+.seg button{all:unset;cursor:pointer;border:1px solid var(--line);border-radius:13px;padding:10px;background:#0b0d19;display:flex;gap:9px;align-items:center}
+.seg button b{display:block;font-size:13.5px}.seg button span{font-size:11px;color:var(--mut)}
+.seg button i{font-style:normal;width:30px;height:30px;border-radius:9px;display:grid;place-items:center;background:#1b1e33;font-size:15px;flex:none}
+.seg button.on{border-color:#ff5fa880;background:linear-gradient(135deg,#ff5fa822,#38d6ff14);box-shadow:inset 0 0 0 1px #ff5fa840}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin-bottom:12px}
+.st{background:var(--card);border:1px solid var(--line);border-radius:13px;padding:9px 8px}
+.st span{display:block;font-size:10px;color:var(--mut);margin-bottom:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.st b{font-size:14px;white-space:nowrap}
+.scene{position:relative;height:min(72vh,560px);min-height:380px;border-radius:20px;overflow:hidden;border:1px solid var(--line);background:radial-gradient(ellipse at 50% 30%,#171a35,#090a14 70%)}
+#c{display:block;width:100%;height:100%;touch-action:none}
+.ov{position:absolute;pointer-events:none;font-size:11px;color:#c9ccef}
+.hint{top:10px;left:10px;background:#0a0b16b8;border:1px solid #2a2e4a;padding:6px 9px;border-radius:10px;backdrop-filter:blur(6px)}
+.reset{top:10px;right:10px;pointer-events:auto;all:unset;position:absolute;cursor:pointer;background:#0a0b16cc;border:1px solid #3a3f66;padding:7px 11px;border-radius:10px;font-size:12px;font-weight:600}
+.roomtag{bottom:10px;left:10px;background:#0a0b16b8;border:1px solid #2a2e4a;padding:6px 9px;border-radius:10px}
+.load{position:absolute;inset:0;display:grid;place-items:center;color:var(--mut);font-size:13px;background:#090a14;transition:opacity .6s}
+.chips{display:flex;gap:7px;overflow-x:auto;padding:11px 1px 4px;scrollbar-width:none}.chips::-webkit-scrollbar{display:none}
+.chip{all:unset;cursor:pointer;flex:none;display:flex;align-items:center;gap:7px;border:1px solid var(--line);background:var(--card);padding:6px 11px 6px 6px;border-radius:999px;font-size:12.5px}
+.chip .av{width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font-size:11px;font-weight:800;color:#0b0b16}
+.chip .sd{width:7px;height:7px;border-radius:50%}
+.chip.on{border-color:var(--c);box-shadow:0 0 0 1px var(--c) inset,0 0 16px -4px var(--c)}
+.panel{margin-top:8px}
+.ph{display:flex;align-items:center;gap:11px;margin-bottom:10px}
+.ph .av{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;font-weight:900;font-size:18px;color:#0b0b16}
+.ph h3{font-size:17px}.ph p{font-size:12px;color:var(--mut)}
+.badge{display:inline-flex;align-items:center;gap:6px;font-size:11.5px;padding:4px 9px;border-radius:999px;background:#1a1d33;border:1px solid var(--line);margin-bottom:9px}
+.kv{display:grid;grid-template-columns:1fr auto;gap:7px 10px;font-size:13px}
+.kv span{color:var(--mut)}.kv b{text-align:right;font-weight:650}
+.note{margin-top:10px;font-size:12.5px;color:#c6c9ea;line-height:1.45;background:#0b0d19;border:1px dashed #2c3050;padding:9px 10px;border-radius:11px}
+h2{font-size:14px;margin:16px 2px 8px;color:#dfe2ff}
+.tr{display:grid;grid-template-columns:28px 1fr auto;gap:8px;align-items:center;padding:8px 2px;border-bottom:1px solid #1d2036;font-size:12.5px}
+.tr:last-child{border:0}.tr small{display:block;color:var(--mut);font-size:11px}
+.pos{color:var(--green)}.neg{color:var(--red)}.mut{color:var(--mut)}
+.rt{display:flex;justify-content:space-between;padding:7px 2px;font-size:12.5px;border-bottom:1px solid #1d2036}.rt:last-child{border:0}
+.tag{font-size:11px;padding:2px 8px;border-radius:999px}.tag.on{background:#3ee6a022;color:var(--green)}.tag.off{background:#ffbf3c22;color:var(--amber)}
+footer{margin-top:16px;font-size:11px;color:var(--mut);line-height:1.5;text-align:center}
+</style>
+<script type="importmap">{"imports":{"three":"./three.module.min.js"}}</script>
+</head>
+<body>
+<header>
+  <div class="brand"><div class="logo">N</div><div>Nobi HQ<small>Syra LP · Meteora DLMM</small></div></div>
+  <div class="pill" id="pill"><span class="dot"></span><span id="pillt">Menghubungkan…</span></div>
+</header>
+<h1>Kantor Nobi<span class="g">LP &amp; Trading</span></h1>
+<p class="sub">Tim agen anime yang menjaga dompet LP kamu. Semua angka diambil langsung dari dompet Syra, tanpa data rekaan.</p>
+<div class="card rooms">
+  <div class="lbl">Pilih ruangan</div>
+  <div class="seg">
+    <button id="r-lp" class="on"><i>🏢</i><div><b>Lantai LP</b><span>6 agen alur LP</span></div></button>
+    <button id="r-tr"><i>📈</i><div><b>Ruang Trading</b><span>Dompet &amp; riwayat</span></div></button>
+    <button id="r-meme"><i>🚀</i><div><b>Ruang Trading Meme</b><span>Nobitradememe · 4 agen</span></div></button>
+  </div>
+</div>
+<div class="stats">
+  <div class="st"><span>Posisi aktif</span><b id="s-pos">–</b></div>
+  <div class="st"><span>Total saldo</span><b id="s-usd">–</b></div>
+  <div class="st"><span>SOL</span><b id="s-sol">–</b></div>
+  <div class="st"><span>PnL 30 hari</span><b id="s-pnl">–</b></div>
+</div>
+<div class="scene">
+  <canvas id="c"></canvas>
+  <div class="ov hint">Ketuk agen · geser untuk putar · cubit/scroll untuk zoom</div>
+  <button class="reset" id="reset">⟲ Reset</button>
+  <div class="ov roomtag" id="roomtag">Lantai LP</div>
+  <div class="load" id="load">Menyiapkan kantor…</div>
+</div>
+<div class="chips" id="chips"></div>
+<div class="card panel" id="panel"></div>
+<h2>Trading meme (Nobitradememe)</h2>
+<div class="card" id="meme"></div>
+<h2>Riwayat trade LP terakhir</h2>
+<div class="card" id="trades"></div>
+<h2>Status rutinitas</h2>
+<div class="card" id="routines"></div>
+<footer id="foot">Data diperbarui otomatis. Halaman ini hanya membaca data publik tanpa rahasia (tanpa token atau kunci).</footer>
+<script type="module" src="app.js?v=robot1"></script>
+</body>
+</html>
