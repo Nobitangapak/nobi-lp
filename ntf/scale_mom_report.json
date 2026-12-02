@@ -1,6 +1,6 @@
 {
  "label": "PAPER ONLY. Lane scale_mom: entri hanya jika kuotasi SOL, aktif >=11/15 menit, ret_pre15>=0; exit SL -50%, jual 50% di +50%, sisa trailing 30%, time stop 8 jam, aturan dasar OFF atas izin t202u. Hipotesis belum terbukti. Bukan trading nyata.",
- "updated": "2026-12-03 06:54:49 WIB",
+ "updated": "2026-12-03 06:56:46 WIB",
  "alive": true,
  "pid": 978350,
  "config": {
@@ -44,48 +44,48 @@
    "time": 0,
    "other": 0
   },
-  "breakeven_wr_note": "TP +100% vs SL -50% needs WR > ~35% before costs (about 36-40% after fees/slippage) to break even"
+  "breakeven_wr_note": "Syarat live: >=20 trade asli, WR>=60%, net positif setelah biaya, bukan dari satu trade"
  },
  "open": [
   {
    "ca": "AzeZdSxF6g7BxDiemMmzKhfiSXXdoD3MALGqeJNR9Rrp",
    "sym": "FWIP",
-   "age_min": 28,
-   "pct": 18.1,
+   "age_min": 30,
+   "pct": 27.1,
    "peak_pct": 36.5,
-   "mark_age_s": 1
+   "mark_age_s": 3
   },
   {
    "ca": "FXwqWNqXnWitXU2w2CUgK8PQnSwEq3LGjgqiZKuTpump",
    "sym": "PETRYK",
-   "age_min": 1,
-   "pct": -14.3,
+   "age_min": 2,
+   "pct": -10.7,
    "peak_pct": -2.9,
-   "mark_age_s": 1
+   "mark_age_s": 3
   },
   {
    "ca": "HgVL68JBHMsAcAtjKJUCd8vNLQXJzadAznpdh5fwpump",
    "sym": "0x",
-   "age_min": 0,
-   "pct": -15.6,
-   "peak_pct": -2.9,
-   "mark_age_s": 1
+   "age_min": 2,
+   "pct": -17.1,
+   "peak_pct": 0.9,
+   "mark_age_s": 3
   },
   {
    "ca": "7o7rvSETpdDpVwPEPLUAUseS1pzMZL92yCe39JMppump",
    "sym": "Doxxed",
-   "age_min": 37,
-   "pct": -19.7,
+   "age_min": 38,
+   "pct": -24.8,
    "peak_pct": 35.8,
-   "mark_age_s": 1
+   "mark_age_s": 3
   },
   {
    "ca": "h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump",
    "sym": "LIANG",
-   "age_min": 21,
-   "pct": -26.1,
+   "age_min": 23,
+   "pct": -29.1,
    "peak_pct": -1.6,
-   "mark_age_s": 1
+   "mark_age_s": 3
   }
  ],
  "closed": [
