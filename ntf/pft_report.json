@@ -276,13 +276,13 @@
    }
   ],
   "decisions": {
-   "REJECT": 785,
+   "REJECT": 793,
    "SCALP": 15,
    "NORMAL": 7
   },
   "rejects": {
    "MCAP": 15,
-   "GOLDEN": 708,
+   "GOLDEN": 716,
    "B2": 14,
    "TIANG:": 8,
    "B1": 23,
@@ -357,8 +357,8 @@
    "(b) B2 untuk quote non-SOL pada kurva = tidak diketahui -> tolak (bukan pelonggaran, lebih ketat); ambang likuiditas $4000 base tetap"
   ]
  },
- "updated": "2026-12-03 03:21:22 WIB",
- "updated_epoch": 1796242882,
+ "updated": "2026-12-03 03:27:22 WIB",
+ "updated_epoch": 1796243242,
  "label": "PAPER ONLY, aturan dasar OFF atas izin Nobita (t202u). Bukan trading nyata.",
  "lane": {
   "name": "pft_off",
@@ -366,7 +366,7 @@
   "alive": true,
   "pid": 274517,
   "supervisor_alive": true,
-  "newest_mark_age_s": 13
+  "newest_mark_age_s": 15
  },
  "config": {
   "size_sol": 0.1,
@@ -380,48 +380,20 @@
   "priority_fee_sol": 0.001
  },
  "summary": {
-  "closed": 120,
-  "open": 3,
+  "closed": 122,
+  "open": 1,
   "wins": 29,
-  "losses": 91,
-  "wr_pct": 24.2,
-  "net_sol": -1.90111,
-  "bal_cash_sol": 0.7959,
+  "losses": 93,
+  "wr_pct": 23.8,
+  "net_sol": -1.92293,
+  "bal_cash_sol": 0.97608,
   "start_balance_sol": 3.0,
-  "open_mtm_sol": -0.02359,
-  "avg_pnl_pct": -15.7,
+  "open_mtm_sol": -0.002,
+  "avg_pnl_pct": -15.6,
   "best_trade_share": null,
   "go_live_ok": false
  },
  "open": [
-  {
-   "sym": "GROKAMI",
-   "ca": "5eLSVApzjQ9Ged6kzynLMWD9Uxg9tFg3RtEaj5Tcpump",
-   "entry_time": "2026-12-03 01:26:50 WIB",
-   "entry_px_sol": 3.1858206737166076e-08,
-   "base_pass": false,
-   "signal_time": "2026-12-03 01:26:00 WIB",
-   "mark_px_sol": 3.052877995042688e-08,
-   "mark_time": "2026-12-03 03:21:09 WIB",
-   "mark_age_s": 13,
-   "pnl_pct_mark": -4.2,
-   "peak_pct": -2.8,
-   "mtm_pnl_sol": -0.01136
-  },
-  {
-   "sym": "Rocky",
-   "ca": "5WstS38XvphK3fvUtNt3yAZLMtYz8JEShqyFMV9jpump",
-   "entry_time": "2026-12-03 01:26:51 WIB",
-   "entry_px_sol": 2.8839759668669423e-08,
-   "base_pass": false,
-   "signal_time": "2026-12-03 01:26:00 WIB",
-   "mark_px_sol": 2.7953731754337646e-08,
-   "mark_time": "2026-12-03 03:21:09 WIB",
-   "mark_age_s": 13,
-   "pnl_pct_mark": -3.1,
-   "peak_pct": -2.6,
-   "mtm_pnl_sol": -0.01032
-  },
   {
    "sym": "MOTION",
    "ca": "DsWfGqkBQGHiHPqrkC297Ka85xod5BCvehDAzdRspump",
@@ -429,15 +401,39 @@
    "entry_px_sol": 3.036416184971098e-08,
    "base_pass": false,
    "signal_time": "2026-12-03 02:46:00 WIB",
-   "mark_px_sol": 3.212613605067474e-08,
-   "mark_time": "2026-12-03 03:21:09 WIB",
-   "mark_age_s": 13,
-   "pnl_pct_mark": 5.8,
+   "mark_px_sol": 3.2099614749587225e-08,
+   "mark_time": "2026-12-03 03:27:07 WIB",
+   "mark_age_s": 15,
+   "pnl_pct_mark": 5.7,
    "peak_pct": 10.4,
-   "mtm_pnl_sol": -0.00192
+   "mtm_pnl_sol": -0.002
   }
  ],
  "closed": [
+  {
+   "time": "2026-12-03 03:26:52 WIB",
+   "sym": "Rocky",
+   "ca": "5WstS38XvphK3fvUtNt3yAZLMtYz8JEShqyFMV9jpump",
+   "pnl_sol": -0.010392,
+   "pnl_pct": -10.3,
+   "reason": "time stop",
+   "base_pass": false,
+   "entry_time": "2026-12-03 01:26:51 WIB",
+   "hold_min": 120.0,
+   "signal_time": "2026-12-03 01:26:00"
+  },
+  {
+   "time": "2026-12-03 03:26:52 WIB",
+   "sym": "GROKAMI",
+   "ca": "5eLSVApzjQ9Ged6kzynLMWD9Uxg9tFg3RtEaj5Tcpump",
+   "pnl_sol": -0.011432,
+   "pnl_pct": -11.3,
+   "reason": "time stop",
+   "base_pass": false,
+   "entry_time": "2026-12-03 01:26:50 WIB",
+   "hold_min": 120.0,
+   "signal_time": "2026-12-03 01:26:00"
+  },
   {
    "time": "2026-12-03 03:18:51 WIB",
    "sym": "RACCOIN",
@@ -1613,30 +1609,6 @@
    "entry_time": "2026-12-02 13:15:10 WIB",
    "hold_min": 17.3,
    "signal_time": "2026-12-02 13:14:00"
-  },
-  {
-   "time": "2026-12-02 13:32:27 WIB",
-   "sym": "PIMP",
-   "ca": "ANzBTCwwmyDovDKZfbMvPzpYHyUbLWK8sCAnbKQVpump",
-   "pnl_sol": -0.048955,
-   "pnl_pct": -48.5,
-   "reason": "SL -20%",
-   "base_pass": false,
-   "entry_time": "2026-12-02 13:15:05 WIB",
-   "hold_min": 17.4,
-   "signal_time": "2026-12-02 13:14:00"
-  },
-  {
-   "time": "2026-12-02 13:32:27 WIB",
-   "sym": "HARDHAT",
-   "ca": "CfCE5XyiJtSaMNzJZUaRNyd5ZPsANZhQP3BvMGVopump",
-   "pnl_sol": -0.007837,
-   "pnl_pct": -7.8,
-   "reason": "time stop",
-   "base_pass": false,
-   "entry_time": "2026-12-02 11:22:54 WIB",
-   "hold_min": 129.6,
-   "signal_time": "2026-12-02 11:22:00"
   }
  ],
  "equity_closed_cum_sol": [
@@ -1759,7 +1731,9 @@
   -1.85414,
   -1.8701,
   -1.88214,
-  -1.90111
+  -1.90111,
+  -1.91254,
+  -1.92293
  ],
  "compare": {
   "base_pass": {
@@ -1772,41 +1746,41 @@
    "open_mtm_sol": 0
   },
   "base_fail": {
-   "closed": 109,
+   "closed": 111,
    "wins": 25,
-   "wr_pct": 22.9,
-   "net_sol": -1.95907,
-   "avg_pnl_pct": -17.8,
-   "open": 3,
-   "open_mtm_sol": -0.0236
+   "wr_pct": 22.5,
+   "net_sol": -1.98089,
+   "avg_pnl_pct": -17.7,
+   "open": 1,
+   "open_mtm_sol": -0.002
   },
   "note": "base_pass = hasil aturan dasar (B1-B5 + bundle) saat entry; hanya informasi, tidak dipakai untuk memfilter."
  },
  "milestones": {
   "m50": {
    "target": 50,
-   "done": 120,
+   "done": 122,
    "pct": 100,
-   "wr_pct_so_far": 24.2,
-   "net_sol_so_far": -1.90111
+   "wr_pct_so_far": 23.8,
+   "net_sol_so_far": -1.92293
   },
   "m100": {
    "target": 100,
-   "done": 120,
+   "done": 122,
    "pct": 100,
-   "wr_pct_so_far": 24.2,
-   "net_sol_so_far": -1.90111
+   "wr_pct_so_far": 23.8,
+   "net_sol_so_far": -1.92293
   }
  },
  "signals": {
-  "batches": 108,
-  "tokens_evaluated": 263,
+  "batches": 109,
+  "tokens_evaluated": 264,
   "entered": 123,
   "not_entered": {
    "unknown liquidity (impact not computable)": 1,
    "DATA no market price (fail-closed)": 10,
    "untradeable: modelled impact 177% > 25% for 0.1 SOL": 1,
-   "daily loss limit": 128
+   "daily loss limit": 129
   }
  },
  "notes": [
