@@ -357,8 +357,8 @@
    "(b) B2 untuk quote non-SOL pada kurva = tidak diketahui -> tolak (bukan pelonggaran, lebih ketat); ambang likuiditas $4000 base tetap"
   ]
  },
- "updated": "2026-12-03 04:04:19 WIB",
- "updated_epoch": 1796245459,
+ "updated": "2026-12-03 04:09:27 WIB",
+ "updated_epoch": 1796245767,
  "label": "PAPER ONLY, aturan dasar OFF atas izin Nobita (t202u). Bukan trading nyata.",
  "lane": {
   "name": "pft_off",
@@ -366,7 +366,7 @@
   "alive": true,
   "pid": 274517,
   "supervisor_alive": true,
-  "newest_mark_age_s": 15
+  "newest_mark_age_s": 11
  },
  "config": {
   "size_sol": 0.1,
@@ -388,7 +388,7 @@
   "net_sol": -1.92293,
   "bal_cash_sol": 0.97608,
   "start_balance_sol": 3.0,
-  "open_mtm_sol": -0.00146,
+  "open_mtm_sol": -0.00124,
   "avg_pnl_pct": -15.6,
   "best_trade_share": null,
   "go_live_ok": false
@@ -401,12 +401,12 @@
    "entry_px_sol": 3.036416184971098e-08,
    "base_pass": false,
    "signal_time": "2026-12-03 02:46:00 WIB",
-   "mark_px_sol": 3.227366966136835e-08,
-   "mark_time": "2026-12-03 04:04:04 WIB",
-   "mark_age_s": 15,
-   "pnl_pct_mark": 6.3,
+   "mark_px_sol": 3.234520016622801e-08,
+   "mark_time": "2026-12-03 04:09:16 WIB",
+   "mark_age_s": 11,
+   "pnl_pct_mark": 6.5,
    "peak_pct": 10.4,
-   "mtm_pnl_sol": -0.00146
+   "mtm_pnl_sol": -0.00124
   }
  ],
  "closed": [
@@ -1752,7 +1752,7 @@
    "net_sol": -1.98089,
    "avg_pnl_pct": -17.7,
    "open": 1,
-   "open_mtm_sol": -0.00146
+   "open_mtm_sol": -0.00124
   },
   "note": "base_pass = hasil aturan dasar (B1-B5 + bundle) saat entry; hanya informasi, tidak dipakai untuk memfilter."
  },
