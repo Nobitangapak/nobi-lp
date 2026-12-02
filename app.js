@@ -529,7 +529,35 @@ function renderMeme() {
   const age = M.ts ? Math.round(Date.now() / 1000 - M.ts) : null;
   el.innerHTML = `<div class="badge"><span class="sd" style="width:7px;height:7px;border-radius:50%;background:${M.alive ? '#3ee6a0' : '#ff5f6d'}"></span>Mode PAPER (simulasi) · bot ${M.alive ? 'hidup' : 'mati'}${age != null ? ' · ' + (age < 120 ? age + ' dtk' : Math.round(age / 60) + ' mnt') + ' lalu' : ''}</div>` +
     kv([['Saldo paper', nf(mp.balance) + ' SOL'], ['PnL total', sgn(mp.pnlSol) + ' SOL', cls(mp.pnlSol)], ['PnL hari ini', sgn(mp.dayPnl) + ' SOL', cls(mp.dayPnl)], ['Win rate', (mp.wr ?? '–') + '% (' + (mp.wins ?? 0) + '/' + (mp.closed ?? 0) + ')'], ['Posisi terbuka', (M.open || []).length], ['Live trading', lv.enabled ? 'Aktif' : 'Belum aktif (dompet live ' + nf(lv.walletSol) + ' SOL)', lv.enabled ? 'pos' : 'mut']]) +
-    '<div style="margin-top:8px">' + ((M.trades || []).slice(0, 6).map((t) => `<div class="tr"><b class="mut">🪙</b><div>${t.sym}<small>${(t.opened || '').slice(5, 16)} → ${(t.closed || '').slice(11, 16)} · ${t.reason}</small></div><b class="${cls(t.pnlSol)}">${sgn(t.pnlSol)} SOL</b></div>`).join('') || '<div class="mut" style="padding:8px 2px">Belum ada trade meme yang ditutup.</div>') + '</div>';
+    '<div style="margin-top:8px">' + ((M.trades || []).slice(0, 6).map((t) => `<div class="tr"><b class="mut">🪙</b><div>${t.sym}<small>${(t.opened || '').slice(5, 16)} → ${(t.closed || '').slice(11, 16)} · ${t.reason}</small></div><b class="${cls(t.pnlSol)}">${sgn(t.pnlSol)} SOL</b></div>`).join('') || '<div class="mut" style="padding:8px 2px">Belum ada trade meme yang ditutup.</div>') + '</div>' + '<div id="uji">' + ujiHtml() + '</div>';
+  loadUji();
+}
+/* ---- Uji trade (backtest v2 + lane /pft), tambahan data-only di kartu meme ---- */
+let UJI = null, PFT = null, ujiT = 0;
+function ujiHtml() {
+  if (!UJI && !PFT) return '';
+  let h = '<div class="badge" style="margin-top:12px">Uji trade · PAPER/uji, bukan trade live</div>';
+  if (UJI) {
+    const k = UJI.kandidat || {}, tf = UJI.tanpaFilter || {};
+    h += kv([['Koin diuji (backtest v2)', nf(UJI.koin, 0) + ' (train ' + nf(UJI.train, 0) + ' / uji ' + nf(UJI.uji, 0) + ')'], ['Tanpa filter', 'Rugi di ' + tf.rugi + ' dari ' + tf.varian + ' tes (EV uji ' + nf(tf.evUjiMin, 1) + '% s/d ' + nf(tf.evUjiMax, 1) + '%)', 'neg'], ['Kandidat terbaik (train)', 'n=' + k.train?.n + ' · win ' + nf(k.train?.wr, 0) + '% · EV ' + sgn(k.train?.ev, 1) + '%'], ['Kandidat terbaik (uji)', 'n=' + k.uji?.n + ' · win ' + nf(k.uji?.wr, 0) + '% · EV ' + sgn(k.uji?.ev, 1) + '%', 'mut'], ['Walk-forward', (UJI.walkForward || []).map((w) => sgn(w.ev, 1) + '%').join(' / ') + ' (semua negatif)', 'neg'], ['Kebetulan murni', 'win rate bisa ' + nf(UJI.kebetulan?.wrMaksAcak, 0) + '% dari ' + nf(UJI.kebetulan?.kombinasi, 0) + ' kombinasi']]) +
+      `<div class="mut" style="font-size:12px;margin:6px 2px">Kandidat: ${k.aturan || ''}. Hanya ${k.uji?.n} trade uji, belum terbukti.</div>` +
+      `<div style="font-size:12px;margin:6px 2px"><b>Kesimpulan:</b> ${UJI.kesimpulan || ''}</div>`;
+  }
+  if (PFT && PFT.summary) {
+    const m = PFT.summary, c = PFT.config || {};
+    h += '<div class="badge" style="margin-top:10px">Lane /pft (paper, aturan dasar OFF)</div>' +
+      kv([['Trade ditutup', nf(m.closed, 0) + ' (menang ' + nf(m.wins, 0) + ', kalah ' + nf(m.losses, 0) + ')'], ['Win rate', nf(m.wr_pct, 1) + '%'], ['PnL bersih', sgn(m.net_sol, 4) + ' SOL', cls(m.net_sol)], ['Rata-rata PnL/trade', sgn(m.avg_pnl_pct, 1) + '%', cls(m.avg_pnl_pct)], ['Posisi terbuka', nf(m.open, 0)], ['Saldo kas paper', nf(m.bal_cash_sol, 3) + ' SOL (awal ' + nf(m.start_balance_sol, 1) + ')'], ['TP / SL', '+' + Math.round((c.tp_pct || 0) * 100) + '% / -' + Math.round((c.sl_pct || 0) * 100) + '%'], ['Siap live?', m.go_live_ok ? 'Ya' : 'Belum', m.go_live_ok ? 'pos' : 'neg']]) +
+      `<div class="mut" style="font-size:12px;margin:6px 2px">Diperbarui ${PFT.updated || '–'}. Angka dari buku besar paper, bukan uang sungguhan.</div>`;
+  }
+  return h;
+}
+async function loadUji() {
+  if (Date.now() - ujiT < 40000) return; ujiT = Date.now();
+  try {
+    if (!UJI) { const r = await fetch('uji_trade.json?t=' + Date.now(), { cache: 'no-store' }); if (r.ok) UJI = await r.json(); }
+  } catch (e) { }
+  try { const r = await fetch('ntf/pft_report.json?t=' + Date.now(), { cache: 'no-store' }); if (r.ok) PFT = await r.json(); } catch (e) { }
+  const u = $('uji'); if (u) u.innerHTML = ujiHtml();
 }
 function renderLists() {
   renderMeme();
