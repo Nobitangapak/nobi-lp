@@ -1,0 +1,124 @@
+{
+ "label": "PAPER ONLY. Lane quick100: entri langsung saat sinyal /pft, TP +100%, SL -50% (t226u), time stop 8 jam, aturan dasar OFF atas izin t202u. Bukan trading nyata.",
+ "updated": "2026-12-02 21:03:23 WIB",
+ "alive": true,
+ "pid": 596014,
+ "config": {
+  "size_sol": 0.1,
+  "tp": 1.0,
+  "sl": 0.5,
+  "time_stop_h": 8.0,
+  "daily_loss_limit_sol": -0.8,
+  "max_open": 25,
+  "fee": 0.0125,
+  "slippage_floor": 0.03,
+  "priority_fee_sol": 0.001
+ },
+ "balance_sol": 3.99,
+ "summary": {
+  "closed": 0,
+  "target": 100,
+  "wins": 0,
+  "losses": 0,
+  "wr_pct": null,
+  "net_sol": 0,
+  "avg_win_sol": null,
+  "avg_loss_sol": null,
+  "payoff": null,
+  "best_trade_sol": null,
+  "net_ex_best": null,
+  "net_ex_best2": null,
+  "profit_from_single_trade": null,
+  "exits": {
+   "TP": 0,
+   "SL": 0,
+   "time": 0,
+   "other": 0
+  },
+  "breakeven_wr_note": "TP +100% vs SL -50% needs WR > ~35% before costs (about 36-40% after fees/slippage) to break even"
+ },
+ "open": [
+  {
+   "ca": "CiL2qAH9USWEugW144NTUxoSEYt7wPVWXzKBQtvovWhp",
+   "sym": "KVANTO",
+   "age_min": 2,
+   "pct": -2.9,
+   "peak_pct": -2.9,
+   "mark_age_s": 2
+  },
+  {
+   "ca": "GiZcRdSHYewzy93r86rc2AXfMXYDMFBfHDPLUokTHMXN",
+   "sym": "Bob",
+   "age_min": 2,
+   "pct": -2.9,
+   "peak_pct": -2.9,
+   "mark_age_s": 2
+  },
+  {
+   "ca": "DpMt916VfVZ9yoCTGdAGfWtBMepR6H87uo5KMBhipump",
+   "sym": "REP",
+   "age_min": 2,
+   "pct": -2.9,
+   "peak_pct": -2.9,
+   "mark_age_s": 2
+  },
+  {
+   "ca": "FiZoArfghnSgPHbzbTSFtBJnn9nWEYZc4uJAp8vmpump",
+   "sym": "SIE",
+   "age_min": 2,
+   "pct": -9.1,
+   "peak_pct": 2.3,
+   "mark_age_s": 2
+  },
+  {
+   "ca": "7MdsoQPNZ6WjwAGcyuwsha2JEzTGfuyveRxRZc83uACQ",
+   "sym": "WRAPPED",
+   "age_min": 2,
+   "pct": -13.9,
+   "peak_pct": -2.9,
+   "mark_age_s": 2
+  },
+  {
+   "ca": "GPNscy43JpcKGG4S9GkCFw2PtQcDF78VDG4krEqTceMA",
+   "sym": "KVT",
+   "age_min": 2,
+   "pct": -17.0,
+   "peak_pct": -2.9,
+   "mark_age_s": 2
+  },
+  {
+   "ca": "JLLY6ishjBMG5TSyzA1wGfBDgFxZhQ8U31r6At7VSKt",
+   "sym": "JELLYPAD",
+   "age_min": 2,
+   "pct": -25.2,
+   "peak_pct": -2.9,
+   "mark_age_s": 2
+  },
+  {
+   "ca": "Dx5g7Qh1994QYyyEdCdzHepPc7q6GC7T7nrh2swppump",
+   "sym": "ARS",
+   "age_min": 2,
+   "pct": -28.0,
+   "peak_pct": -2.3,
+   "mark_age_s": 2
+  },
+  {
+   "ca": "B1ssNeW3GjEfSsNfvukku6P96PTcKsfZjXvE3HNCpump",
+   "sym": "ESP32AI",
+   "age_min": 2,
+   "pct": -36.4,
+   "peak_pct": -2.9,
+   "mark_age_s": 2
+  },
+  {
+   "ca": "526dVJZxPj6JtRSM9Bt9KUJSMWoXRRr9bD76qZrP1LvX",
+   "sym": "DERP",
+   "age_min": 2,
+   "pct": -38.7,
+   "peak_pct": -2.9,
+   "mark_age_s": 2
+  }
+ ],
+ "closed": [],
+ "verdict": "belum final: 0/100 trade selesai"
+}
