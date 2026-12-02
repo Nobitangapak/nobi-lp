@@ -1,0 +1,36 @@
+<!doctype html><html lang=id><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
+<title>pft_off · Rick /pft paper</title><style>
+body{margin:0;padding:12px;background:#05060f;color:#e6f1ff;font:14px/1.4 system-ui,sans-serif}h1{font-size:17px;margin:0}h2{font-size:15px;margin:14px 0 6px}
+.card{background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.1);border-radius:12px;padding:10px;margin:8px 0;overflow-x:auto}.m{color:#8a9bb8;font-size:12px}
+table{width:100%;border-collapse:collapse;font-size:12px}td,th{padding:4px 6px;text-align:right;border-bottom:1px solid rgba(255,255,255,.08);white-space:nowrap}th:first-child,td:first-child{text-align:left}
+.g{color:#22c55e}.r{color:#f43f5e}.y{color:#facc15}.tag{display:inline-block;padding:1px 6px;border-radius:6px;font-size:11px;background:#334155;margin-right:4px}.warn{background:#7c2d12}.ok{background:#047857}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px}.k{background:rgba(255,255,255,.04);border-radius:8px;padding:8px}.k b{display:block;font-size:17px}
+.bar{height:8px;background:#1e293b;border-radius:4px;overflow:hidden}.bar i{display:block;height:100%;background:#22d3ee}svg{width:100%;height:130px;background:#0b1220;border-radius:8px}a{color:#7dd3fc}
+</style></head><body>
+<h1>pft_off <span class="tag warn">PAPER ONLY</span><span class="tag warn">ATURAN DASAR OFF atas izin Nobita</span></h1>
+<div class=m id=gen>memuat…</div><div id=app></div>
+<script>
+const f=(x,d=3)=>x==null?'-':(x>=0?'+':'')+Number(x).toFixed(d),p1=x=>x==null?'-':(x>=0?'+':'')+Number(x).toFixed(1)+'%',cl=x=>x==null?'':(x>=0?'g':'r'),bpx=v=>v===true?'<span class=g>lolos</span>':v===false?'<span class=r>gagal</span>':'-';
+const sh=c=>c?c.slice(0,4)+'…'+c.slice(-4):'';
+function line(ys){if(!ys.length)return '<div class=m style="padding:10px">belum ada trade tertutup</div>';const w=300,h=130,mn=Math.min(0,...ys),mx=Math.max(0,...ys),sp=(mx-mn)||1;
+const pts=ys.map((y,i)=>[ys.length>1?i/(ys.length-1)*w:w/2,h-8-(y-mn)/sp*(h-16)]);const z=h-8-(0-mn)/sp*(h-16);
+return `<svg viewBox="0 0 ${w} ${h}" preserveAspectRatio=none><line x1=0 x2=${w} y1=${z} y2=${z} stroke=#64748b stroke-width=.5 /><polyline fill=none stroke=#22d3ee stroke-width=1.5 points="${pts.map(q=>q.join(',')).join(' ')}"/></svg>`}
+function grp(n,g){return `<tr><td>${n}</td><td>${g.closed}</td><td>${g.wr_pct==null?'-':g.wr_pct+'%'}</td><td class=${cl(g.net_sol)}>${f(g.net_sol)}</td><td>${p1(g.avg_pnl_pct)}</td><td>${g.open}</td><td class=${cl(g.open_mtm_sol)}>${f(g.open_mtm_sol)}</td></tr>`}
+function ms(k,m){return `<div class=m>Milestone ${k}: ${m.done}/${m.target} trade (${m.pct}%) · WR sementara ${m.wr_pct_so_far==null?'-':m.wr_pct_so_far+'%'} · net ${f(m.net_sol_so_far)} SOL</div><div class=bar><i style="width:${m.pct}%"></i></div>`}
+async function load(){try{
+const R=await (await fetch('pft_report.json?'+Date.now(),{cache:'no-store'})).json();const S=R.summary,L=R.lane,age=Math.round(Date.now()/1000-R.updated_epoch);
+const stale=age>600||!L.alive;
+document.getElementById('gen').innerHTML=`Update data ${R.updated} (${age<90?age+' dtk lalu':Math.round(age/60)+' mnt lalu'}) · semua angka dari ledger/harga asli · halaman refresh tiap 45 dtk `+(stale?`<span class="tag warn">${L.alive?'DATA BASI':'LANE MATI'}</span>`:`<span class="tag ok">lane hidup</span>`);
+let h=`<div class=card><div class=m>${R.label} Sumber: balasan /pft Rick; exit: SL −${R.config.sl_pct*100}%, trailing aktif ≥+${R.config.trail_arm_pct*100}% (give-back ${R.config.trail_giveback*100}%), TP +${R.config.tp_pct*100}%, time stop ${R.config.time_stop_h} jam; ${R.config.size_sol} SOL/trade; fee ${R.config.fee_per_side*100}%/sisi + slippage ${R.config.slippage} + priority ${R.config.priority_fee_sol} SOL.</div></div>`;
+h+=`<div class=card><div class=grid><div class=k>Tertutup<b>${S.closed}</b></div><div class=k>Terbuka<b>${S.open}</b></div><div class=k>Menang<b>${S.wins}</b></div><div class=k>WR<b class=${S.wr_pct==null?'':S.wr_pct>=60?'g':'r'}>${S.wr_pct==null?'-':S.wr_pct+'%'}</b></div><div class=k>Net (tertutup)<b class=${cl(S.net_sol)}>${f(S.net_sol)} SOL</b></div><div class=k>Mark terbuka (MTM)<b class=${cl(S.open_mtm_sol)}>${f(S.open_mtm_sol)} SOL</b></div><div class=k>Kas<b>${S.bal_cash_sol} SOL</b></div><div class=k>Lolos syarat live?<b class=${S.go_live_ok?'g':'r'}>${S.go_live_ok?'YA':'BELUM'}</b></div></div>
+<div class=m style="margin-top:6px">Syarat live (butuh persetujuan Nobita): ≥20 trade, WR ≥60%, net>0 setelah biaya, bukan dari satu trade.</div></div>`;
+h+=`<div class=card><h2>Progres milestone</h2>${ms('50',R.milestones.m50)}<div style="height:8px"></div>${ms('100',R.milestones.m100)}</div>`;
+h+=`<div class=card><h2>Kurva net kumulatif (trade tertutup)</h2>${line(R.equity_closed_cum_sol)}</div>`;
+h+=`<div class=card><h2>Posisi terbuka (${R.open.length})</h2>`+(R.open.length?`<table><tr><th>koin<th>masuk<th>mark<th>PnL% mark<th>puncak<th>MTM SOL<th>aturan</tr>${R.open.map(o=>`<tr><td title="${o.ca}">${o.sym||''} <span class=m>${sh(o.ca)}</span><td>${(o.entry_time||'').slice(11,19)}<td>${o.mark_age_s==null?'-':o.mark_age_s+'s'}<td class=${cl(o.pnl_pct_mark)}>${p1(o.pnl_pct_mark)}<td>${p1(o.peak_pct)}<td class=${cl(o.mtm_pnl_sol)}>${f(o.mtm_pnl_sol,4)}<td>${bpx(o.base_pass)}${o.note?' <span class=y>'+o.note+'</span>':''}</tr>`).join('')}</table><div class=m>kolom "mark" = umur harga saat data dibuat. PnL% sudah termasuk slippage masuk; MTM = perkiraan setelah biaya keluar.</div>`:'<div class=m>tidak ada posisi terbuka</div>')+`</div>`;
+h+=`<div class=card><h2>Trade selesai (terbaru ${R.closed.length})</h2>`+(R.closed.length?`<table><tr><th>waktu keluar<th>koin<th>PnL SOL<th>PnL%<th>alasan<th>aturan dasar</tr>${R.closed.map(c=>`<tr><td>${c.time.slice(5,19)}<td title="${c.ca}">${c.sym||''}<td class=${cl(c.pnl_sol)}>${f(c.pnl_sol,4)}<td class=${cl(c.pnl_pct)}>${p1(c.pnl_pct)}<td style="text-align:left">${c.reason}<td>${bpx(c.base_pass)}</tr>`).join('')}</table>`:'<div class=m>belum ada trade tertutup — belum ada data</div>')+`</div>`;
+h+=`<div class=card><h2>Lolos vs gagal aturan dasar (INFO, tidak memfilter)</h2><table><tr><th>kelompok<th>tertutup<th>WR<th>net SOL<th>rata² PnL%<th>terbuka<th>MTM terbuka</tr>${grp('lolos',R.compare.base_pass)}${grp('gagal',R.compare.base_fail)}</table><div class=m>${R.compare.note} n kecil: belum bisa disimpulkan.</div></div>`;
+const sg=R.signals;h+=`<div class=card><h2>Sinyal /pft</h2><div class=m>${sg.batches} balasan diproses · ${sg.tokens_evaluated} koin dievaluasi · ${sg.entered} masuk paper${Object.keys(sg.not_entered).length?' · tidak masuk: '+Object.entries(sg.not_entered).map(([k,v])=>v+'× '+k).join('; '):''}</div></div>`;
+h+=`<div class=card><div class=m>${R.notes.join('<br>')}<br>Halaman terkait: <a href="viewer.html">nobitatradefinal</a></div></div>`;
+document.getElementById('app').innerHTML=h}catch(e){document.getElementById('gen').textContent='pft_report.json belum tersedia / gagal dimuat ('+e.message+') — coba lagi otomatis'}}
+load();setInterval(load,45000);
+</script></body></html>
