@@ -684,10 +684,17 @@ const rvPct = (v, d = 1) => v == null ? '–' : (v > 0 ? '+' : '') + Number(v).t
 const rvHm = (t) => (t || '').slice(11, 16) || '–';
 const rvCol = (v) => v == null ? '#8d92b8' : v > 0 ? '#3ee6a0' : v < 0 ? '#ff5f6d' : '#c9ccef';
 async function rvFetch(url) { const r = await fetch(url + '?t=' + Date.now() + Math.floor(Math.random() * 1e4), { cache: 'no-store' }); if (!r.ok) throw new Error(r.status); return r.json(); }
+const RV_API = 'https://api.github.com/repos/Nobitangapak/nobi-lp/contents/rick_monitor.json?ref=live';
+async function rvApi() { // sumber tercepat (tanpa cache CDN), dibatasi 1x/75 dtk karena kuota publik GitHub 60/jam
+  RV.apiNext = Date.now() + 75000;
+  const r = await fetch(RV_API + '&t=' + Date.now(), { cache: 'no-store', headers: { Accept: 'application/vnd.github.raw+json' } });
+  if (r.status === 403 || r.status === 429) { RV.apiNext = Date.now() + 10 * 60000; throw new Error('limit'); }
+  if (!r.ok) throw new Error(r.status); return r.json();
+}
 async function rvLoad() {
   const t0 = Date.now();
-  const res = await Promise.allSettled([rvFetch(RV_PAGES), rvFetch(RV_RAW)]);
-  const cands = [['pages', res[0]], ['raw', res[1]]].filter(([, x]) => x.status === 'fulfilled' && x.value && x.value.updated_epoch).map(([s, x]) => [s, x.value]);
+  const res = await Promise.allSettled([rvFetch(RV_PAGES), rvFetch(RV_RAW), Date.now() >= (RV.apiNext || 0) ? rvApi() : Promise.reject(new Error('skip'))]);
+  const cands = [['pages', res[0]], ['raw', res[1]], ['api', res[2]]].filter(([, x]) => x.status === 'fulfilled' && x.value && x.value.updated_epoch).map(([s, x]) => [s, x.value]);
   RV.fetchedAt = Date.now();
   if (!cands.length) { RV.err = true; rvRedraw(); return; }
   cands.sort((a, b) => b[1].updated_epoch - a[1].updated_epoch);
