@@ -1,6 +1,129 @@
 {
- "updated": "2026-12-02 13:02:33 WIB",
- "updated_epoch": 1796191353,
+ "materi": {
+  "label": "PAPER ONLY. Lane materi: ilmu channel \"materi bot\" + aturan dasar Nobita ON (2 pelonggaran terbatas, lihat LOOSENINGS_materi.md).",
+  "alive": true,
+  "pid": 343397,
+  "config": {
+   "size_sol": 0.1,
+   "scalp_size_sol": 0.05,
+   "scalp_tp": 0.15,
+   "scalp_sl": 0.1,
+   "scalp_time_stop_min": 10.0,
+   "mcap_pref_max_usd": 60000,
+   "golden": "umur(menit) < mcap(ribu $)",
+   "weekend_ban": true,
+   "bundle_scalp_cap": 10
+  },
+  "summary": {
+   "closed": 0,
+   "open": 0,
+   "wins": 0,
+   "wr_pct": null,
+   "net_sol": 0,
+   "bal_cash_sol": 3.0,
+   "open_mtm_sol": 0.0,
+   "go_live_ok": false
+  },
+  "by_mode": {
+   "NORMAL": {
+    "closed": 0,
+    "wins": 0,
+    "wr_pct": null,
+    "net_sol": 0
+   },
+   "SCALP": {
+    "closed": 0,
+    "wins": 0,
+    "wr_pct": null,
+    "net_sol": 0
+   }
+  },
+  "by_hour": {
+   "goodhour": {
+    "closed": 0,
+    "wins": 0,
+    "wr_pct": null,
+    "net_sol": 0
+   },
+   "offhour": {
+    "closed": 0,
+    "wins": 0,
+    "wr_pct": null,
+    "net_sol": 0
+   }
+  },
+  "open": [],
+  "closed": [],
+  "decisions": {},
+  "rejects": {},
+  "milestones": {
+   "50": {
+    "target": 50,
+    "done": 0,
+    "pct": 0.0
+   },
+   "100": {
+    "target": 100,
+    "done": 0,
+    "pct": 0.0
+   }
+  },
+  "retro": {
+   "generated": "2026-12-02 13:03:13 WIB",
+   "listings": 60,
+   "unique_tokens": 25,
+   "entries": 22,
+   "groups": {
+    "NORMAL": {
+     "n_entries": 0,
+     "closed": 0,
+     "wins": 0,
+     "wr_pct": null,
+     "net_closed_sol": 0,
+     "avg_closed_sol": null,
+     "open": 0,
+     "open_mtm_sol": 0
+    },
+    "SCALP": {
+     "n_entries": 1,
+     "closed": 1,
+     "wins": 1,
+     "wr_pct": 100.0,
+     "net_closed_sol": 0.0054,
+     "avg_closed_sol": 0.0054,
+     "open": 0,
+     "open_mtm_sol": 0
+    },
+    "REJECT": {
+     "n_entries": 21,
+     "closed": 19,
+     "wins": 5,
+     "wr_pct": 26.3,
+     "net_closed_sol": -0.0573,
+     "avg_closed_sol": -0.003,
+     "open": 2,
+     "open_mtm_sol": -0.0215
+    }
+   },
+   "scalp_replay": {
+    "n": 1,
+    "wins": 0,
+    "net_sol": -0.0094,
+    "closed": 1
+   },
+   "golden_all_listings": {
+    "parsed": 60,
+    "pass_": 6
+   },
+   "note": "retro memakai hasil pft_off (non-scalp); n sangat kecil; bukan bukti."
+  },
+  "loosenings": [
+   "(a) token ber-bundle (>=3 tx / flag RugCheck, tx slot pembuatan diketahui <=10) hanya mode SCALP (0,05 SOL, TP +15%, SL -10%, time stop 10 mnt) dan hanya bila semua aturan dasar lain lulus",
+   "(b) B2 untuk quote non-SOL pada kurva = tidak diketahui -> tolak (bukan pelonggaran, lebih ketat); ambang likuiditas $4000 base tetap"
+  ]
+ },
+ "updated": "2026-12-02 13:04:40 WIB",
+ "updated_epoch": 1796191480,
  "label": "PAPER ONLY, aturan dasar OFF atas izin Nobita (t202u). Bukan trading nyata.",
  "lane": {
   "name": "pft_off",
@@ -8,7 +131,7 @@
   "alive": true,
   "pid": 274517,
   "supervisor_alive": true,
-  "newest_mark_age_s": 9
+  "newest_mark_age_s": 15
  },
  "config": {
   "size_sol": 0.1,
@@ -30,7 +153,7 @@
   "net_sol": -0.0519,
   "bal_cash_sol": 2.7461,
   "start_balance_sol": 3.0,
-  "open_mtm_sol": -0.02151,
+  "open_mtm_sol": -0.02159,
   "avg_pnl_pct": -2.6,
   "best_trade_share": null,
   "go_live_ok": false
@@ -43,12 +166,12 @@
    "entry_px_sol": 4.393210301611349e-08,
    "base_pass": false,
    "signal_time": "2026-12-02 11:22:00 WIB",
-   "mark_px_sol": 4.371539313399779e-08,
-   "mark_time": "2026-12-02 13:02:24 WIB",
-   "mark_age_s": 9,
+   "mark_px_sol": 4.369724643697247e-08,
+   "mark_time": "2026-12-02 13:04:26 WIB",
+   "mark_age_s": 15,
    "pnl_pct_mark": -0.5,
    "peak_pct": -0.5,
-   "mtm_pnl_sol": -0.00788
+   "mtm_pnl_sol": -0.00792
   },
   {
    "sym": "NESSUS",
@@ -57,12 +180,12 @@
    "entry_px_sol": 3.2792127071823203e-08,
    "base_pass": false,
    "signal_time": "2026-12-02 12:50:00 WIB",
-   "mark_px_sol": 3.0633997785160576e-08,
-   "mark_time": "2026-12-02 13:02:24 WIB",
-   "mark_age_s": 9,
+   "mark_px_sol": 3.0621281306212813e-08,
+   "mark_time": "2026-12-02 13:04:26 WIB",
+   "mark_age_s": 15,
    "pnl_pct_mark": -6.6,
    "peak_pct": -2.9,
-   "mtm_pnl_sol": -0.01364
+   "mtm_pnl_sol": -0.01367
   }
  ],
  "closed": [
@@ -346,7 +469,7 @@
    "net_sol": 0.05167,
    "avg_pnl_pct": 2.8,
    "open": 2,
-   "open_mtm_sol": -0.02152
+   "open_mtm_sol": -0.02159
   },
   "note": "base_pass = hasil aturan dasar (B1-B5 + bundle) saat entry; hanya informasi, tidak dipakai untuk memfilter."
  },
