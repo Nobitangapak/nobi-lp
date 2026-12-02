@@ -1,6 +1,6 @@
 {
  "label": "PAPER ONLY. Lane quick100: entri langsung saat sinyal /pft, TP +100%, SL -50% (t226u), time stop 8 jam, aturan dasar OFF atas izin t202u. Bukan trading nyata.",
- "updated": "2026-12-02 21:12:26 WIB",
+ "updated": "2026-12-02 21:15:27 WIB",
  "alive": true,
  "pid": 596014,
  "config": {
@@ -14,24 +14,24 @@
   "slippage_floor": 0.03,
   "priority_fee_sol": 0.001
  },
- "balance_sol": 3.7536,
+ "balance_sol": 3.7913,
  "summary": {
-  "closed": 3,
+  "closed": 4,
   "target": 100,
   "wins": 1,
-  "losses": 2,
-  "wr_pct": 33.3,
-  "net_sol": -0.0344,
+  "losses": 3,
+  "wr_pct": 25.0,
+  "net_sol": -0.0977,
   "avg_win_sol": 0.0876,
-  "avg_loss_sol": -0.061,
-  "payoff": 1.44,
+  "avg_loss_sol": -0.0618,
+  "payoff": 1.42,
   "best_trade_sol": 0.0876,
-  "net_ex_best": -0.122,
-  "net_ex_best2": -0.0672,
+  "net_ex_best": -0.1853,
+  "net_ex_best2": -0.1305,
   "profit_from_single_trade": false,
   "exits": {
    "TP": 1,
-   "SL": 2,
+   "SL": 3,
    "time": 0,
    "other": 0
   },
@@ -39,100 +39,92 @@
  },
  "open": [
   {
-   "ca": "GiZcRdSHYewzy93r86rc2AXfMXYDMFBfHDPLUokTHMXN",
-   "sym": "Bob",
-   "age_min": 11,
-   "pct": -2.2,
-   "peak_pct": -2.2,
-   "mark_age_s": 3
+   "ca": "4Fm4zFnZfZrLv9VDZ3G4QLUbRpsNPnQknZWFTnrcpump",
+   "sym": "DONATE",
+   "age_min": 4,
+   "pct": 29.9,
+   "peak_pct": 29.9,
+   "mark_age_s": 4
   },
   {
-   "ca": "CiL2qAH9USWEugW144NTUxoSEYt7wPVWXzKBQtvovWhp",
-   "sym": "KVANTO",
-   "age_min": 11,
-   "pct": -2.4,
-   "peak_pct": -2.4,
-   "mark_age_s": 3
+   "ca": "GiZcRdSHYewzy93r86rc2AXfMXYDMFBfHDPLUokTHMXN",
+   "sym": "Bob",
+   "age_min": 14,
+   "pct": -2.2,
+   "peak_pct": -2.2,
+   "mark_age_s": 4
   },
   {
    "ca": "DpMt916VfVZ9yoCTGdAGfWtBMepR6H87uo5KMBhipump",
    "sym": "REP",
-   "age_min": 11,
+   "age_min": 14,
    "pct": -2.5,
    "peak_pct": -2.5,
-   "mark_age_s": 3
+   "mark_age_s": 4
+  },
+  {
+   "ca": "CiL2qAH9USWEugW144NTUxoSEYt7wPVWXzKBQtvovWhp",
+   "sym": "KVANTO",
+   "age_min": 14,
+   "pct": -2.9,
+   "peak_pct": -2.4,
+   "mark_age_s": 4
   },
   {
    "ca": "EFBAAXqYd2WKhriigWuvZvihPE11f8tSXGk3teEeNpcq",
    "sym": "EPEPE",
-   "age_min": 8,
+   "age_min": 11,
    "pct": -5.5,
    "peak_pct": -2.7,
-   "mark_age_s": 3
-  },
-  {
-   "ca": "7MdsoQPNZ6WjwAGcyuwsha2JEzTGfuyveRxRZc83uACQ",
-   "sym": "WRAPPED",
-   "age_min": 11,
-   "pct": -5.8,
-   "peak_pct": 0.1,
-   "mark_age_s": 3
-  },
-  {
-   "ca": "4Fm4zFnZfZrLv9VDZ3G4QLUbRpsNPnQknZWFTnrcpump",
-   "sym": "DONATE",
-   "age_min": 1,
-   "pct": -6.7,
-   "peak_pct": -2.9,
-   "mark_age_s": 3
+   "mark_age_s": 4
   },
   {
    "ca": "HYgRRvvHHjwmT1nfnEcZ6DV8yHwqcPR9oaQKR84tpump",
    "sym": "Elf",
-   "age_min": 8,
-   "pct": -12.5,
+   "age_min": 11,
+   "pct": -7.1,
    "peak_pct": 10.8,
-   "mark_age_s": 3
-  },
-  {
-   "ca": "JLLY6ishjBMG5TSyzA1wGfBDgFxZhQ8U31r6At7VSKt",
-   "sym": "JELLYPAD",
-   "age_min": 11,
-   "pct": -17.1,
-   "peak_pct": -2.9,
-   "mark_age_s": 3
-  },
-  {
-   "ca": "Dx5g7Qh1994QYyyEdCdzHepPc7q6GC7T7nrh2swppump",
-   "sym": "ARS",
-   "age_min": 11,
-   "pct": -25.1,
-   "peak_pct": 27.7,
-   "mark_age_s": 3
+   "mark_age_s": 4
   },
   {
    "ca": "GPNscy43JpcKGG4S9GkCFw2PtQcDF78VDG4krEqTceMA",
    "sym": "KVT",
-   "age_min": 11,
-   "pct": -26.0,
+   "age_min": 14,
+   "pct": -26.3,
    "peak_pct": -2.9,
-   "mark_age_s": 3
+   "mark_age_s": 4
+  },
+  {
+   "ca": "Dx5g7Qh1994QYyyEdCdzHepPc7q6GC7T7nrh2swppump",
+   "sym": "ARS",
+   "age_min": 14,
+   "pct": -33.5,
+   "peak_pct": 27.7,
+   "mark_age_s": 4
+  },
+  {
+   "ca": "7MdsoQPNZ6WjwAGcyuwsha2JEzTGfuyveRxRZc83uACQ",
+   "sym": "WRAPPED",
+   "age_min": 14,
+   "pct": -34.2,
+   "peak_pct": 0.1,
+   "mark_age_s": 4
+  },
+  {
+   "ca": "JLLY6ishjBMG5TSyzA1wGfBDgFxZhQ8U31r6At7VSKt",
+   "sym": "JELLYPAD",
+   "age_min": 14,
+   "pct": -38.3,
+   "peak_pct": -2.9,
+   "mark_age_s": 4
   },
   {
    "ca": "GjnwMsqKHfwubDKKwFCwQmuxJ82KgNTYvh1yrpJAmMzY",
    "sym": "Blueberry",
-   "age_min": 8,
-   "pct": -41.0,
-   "peak_pct": 1.5,
-   "mark_age_s": 3
-  },
-  {
-   "ca": "B1ssNeW3GjEfSsNfvukku6P96PTcKsfZjXvE3HNCpump",
-   "sym": "ESP32AI",
    "age_min": 11,
-   "pct": -41.5,
-   "peak_pct": -2.9,
-   "mark_age_s": 3
+   "pct": -42.6,
+   "peak_pct": 1.5,
+   "mark_age_s": 4
   }
  ],
  "closed": [
@@ -168,7 +160,18 @@
    "entry": "2026-12-02T21:04:40",
    "delay_s": "40",
    "base_pass": null
+  },
+  {
+   "time": "2026-12-02T21:13:07",
+   "ca": "B1ssNeW3GjEfSsNfvukku6P96PTcKsfZjXvE3HNCpump",
+   "sym": "ESP32AI",
+   "pnl": -0.0633,
+   "kind": "SL",
+   "reason": "SL -50% (mark -59.1% vs entry incl. costs; peak -2.9%)",
+   "entry": "2026-12-02T21:01:38",
+   "delay_s": "578",
+   "base_pass": null
   }
  ],
- "verdict": "belum final: 3/100 trade selesai"
+ "verdict": "belum final: 4/100 trade selesai"
 }
