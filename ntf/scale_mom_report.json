@@ -1,6 +1,6 @@
 {
  "label": "PAPER ONLY. Lane scale_mom: entri hanya jika kuotasi SOL, aktif >=11/15 menit, ret_pre15>=0; exit SL -50%, jual 50% di +50%, sisa trailing 30%, time stop 8 jam, aturan dasar OFF atas izin t202u. Hipotesis belum terbukti. Bukan trading nyata.",
- "updated": "2026-12-03 06:40:32 WIB",
+ "updated": "2026-12-03 06:44:33 WIB",
  "alive": true,
  "pid": 978350,
  "config": {
@@ -50,26 +50,26 @@
   {
    "ca": "AzeZdSxF6g7BxDiemMmzKhfiSXXdoD3MALGqeJNR9Rrp",
    "sym": "FWIP",
-   "age_min": 13,
-   "pct": 20.6,
-   "peak_pct": 20.6,
-   "mark_age_s": 1
-  },
-  {
-   "ca": "7o7rvSETpdDpVwPEPLUAUseS1pzMZL92yCe39JMppump",
-   "sym": "Doxxed",
-   "age_min": 22,
-   "pct": -19.8,
-   "peak_pct": 35.8,
-   "mark_age_s": 1
+   "age_min": 17,
+   "pct": 25.5,
+   "peak_pct": 36.5,
+   "mark_age_s": 5
   },
   {
    "ca": "h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump",
    "sym": "LIANG",
-   "age_min": 7,
-   "pct": -30.6,
+   "age_min": 11,
+   "pct": -11.4,
    "peak_pct": -1.6,
-   "mark_age_s": 1
+   "mark_age_s": 5
+  },
+  {
+   "ca": "7o7rvSETpdDpVwPEPLUAUseS1pzMZL92yCe39JMppump",
+   "sym": "Doxxed",
+   "age_min": 26,
+   "pct": -30.3,
+   "peak_pct": 35.8,
+   "mark_age_s": 5
   }
  ],
  "closed": [
