@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02 12:46:26 WIB",
- "updated_epoch": 1796190386,
+ "updated": "2026-12-02 12:51:27 WIB",
+ "updated_epoch": 1796190687,
  "label": "PAPER ONLY, aturan dasar OFF atas izin Nobita (t202u). Bukan trading nyata.",
  "lane": {
   "name": "pft_off",
@@ -8,7 +8,7 @@
   "alive": true,
   "pid": 274517,
   "supervisor_alive": true,
-  "newest_mark_age_s": 11
+  "newest_mark_age_s": 25
  },
  "config": {
   "size_sol": 0.1,
@@ -23,14 +23,14 @@
  },
  "summary": {
   "closed": 18,
-  "open": 1,
+  "open": 3,
   "wins": 5,
   "losses": 13,
   "wr_pct": 27.8,
   "net_sol": -0.04776,
-  "bal_cash_sol": 2.85124,
+  "bal_cash_sol": 2.64924,
   "start_balance_sol": 3.0,
-  "open_mtm_sol": -0.00818,
+  "open_mtm_sol": -0.00808,
   "avg_pnl_pct": -2.6,
   "best_trade_share": null,
   "go_live_ok": false
@@ -43,12 +43,36 @@
    "entry_px_sol": 4.393210301611349e-08,
    "base_pass": false,
    "signal_time": "2026-12-02 11:22:00 WIB",
-   "mark_px_sol": 4.3576652407892926e-08,
-   "mark_time": "2026-12-02 12:46:15 WIB",
-   "mark_age_s": 11,
-   "pnl_pct_mark": -0.8,
+   "mark_px_sol": 4.361878453038674e-08,
+   "mark_time": "2026-12-02 12:51:03 WIB",
+   "mark_age_s": 25,
+   "pnl_pct_mark": -0.7,
    "peak_pct": -0.7,
-   "mtm_pnl_sol": -0.00818
+   "mtm_pnl_sol": -0.00808
+  },
+  {
+   "sym": "HOLD",
+   "ca": "Ai8AhTWXzEnfVGTPs7hKJoNkVV2PHp9r9qqAdjoupump",
+   "entry_time": "2026-12-02 12:51:23 WIB",
+   "entry_px_sol": 3.0473204419889504e-07,
+   "base_pass": false,
+   "signal_time": "2026-12-02 12:50:00 WIB",
+   "mark_px_sol": null,
+   "pnl_pct_mark": null,
+   "mtm_pnl_sol": null,
+   "note": "belum ada mark"
+  },
+  {
+   "sym": "NESSUS",
+   "ca": "B2vRyNudWmDKxTkXPopCjysmWBt4t8x9jLh8PLkjpump",
+   "entry_time": "2026-12-02 12:51:27 WIB",
+   "entry_px_sol": 3.2792127071823203e-08,
+   "base_pass": false,
+   "signal_time": "2026-12-02 12:50:00 WIB",
+   "mark_px_sol": null,
+   "pnl_pct_mark": null,
+   "mtm_pnl_sol": null,
+   "note": "belum ada mark"
   }
  ],
  "closed": [
@@ -305,8 +329,8 @@
    "wr_pct": 31.2,
    "net_sol": 0.05581,
    "avg_pnl_pct": 3.5,
-   "open": 1,
-   "open_mtm_sol": -0.00818
+   "open": 3,
+   "open_mtm_sol": -0.00808
   },
   "note": "base_pass = hasil aturan dasar (B1-B5 + bundle) saat entry; hanya informasi, tidak dipakai untuk memfilter."
  },
@@ -327,11 +351,13 @@
   }
  },
  "signals": {
-  "batches": 6,
-  "tokens_evaluated": 20,
-  "entered": 19,
+  "batches": 7,
+  "tokens_evaluated": 24,
+  "entered": 21,
   "not_entered": {
-   "unknown liquidity (impact not computable)": 1
+   "unknown liquidity (impact not computable)": 1,
+   "DATA no market price (fail-closed)": 1,
+   "untradeable: modelled impact 177% > 25% for 0.1 SOL": 1
   }
  },
  "notes": [
