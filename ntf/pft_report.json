@@ -276,15 +276,15 @@
    }
   ],
   "decisions": {
-   "REJECT": 842,
+   "REJECT": 851,
    "SCALP": 15,
    "NORMAL": 7
   },
   "rejects": {
    "MCAP": 15,
-   "GOLDEN": 761,
+   "GOLDEN": 769,
    "B2": 16,
-   "TIANG:": 10,
+   "TIANG:": 11,
    "B1": 23,
    "B5": 6,
    "T4": 1,
@@ -357,8 +357,8 @@
    "(b) B2 untuk quote non-SOL pada kurva = tidak diketahui -> tolak (bukan pelonggaran, lebih ketat); ambang likuiditas $4000 base tetap"
   ]
  },
- "updated": "2026-12-03 04:09:29 WIB",
- "updated_epoch": 1796245769,
+ "updated": "2026-12-03 04:15:29 WIB",
+ "updated_epoch": 1796246129,
  "label": "PAPER ONLY, aturan dasar OFF atas izin Nobita (t202u). Bukan trading nyata.",
  "lane": {
   "name": "pft_off",
@@ -366,7 +366,7 @@
   "alive": true,
   "pid": 274517,
   "supervisor_alive": true,
-  "newest_mark_age_s": 14
+  "newest_mark_age_s": 13
  },
  "config": {
   "size_sol": 0.1,
@@ -388,7 +388,7 @@
   "net_sol": -1.92293,
   "bal_cash_sol": 0.97608,
   "start_balance_sol": 3.0,
-  "open_mtm_sol": -0.00124,
+  "open_mtm_sol": -0.00136,
   "avg_pnl_pct": -15.6,
   "best_trade_share": null,
   "go_live_ok": false
@@ -401,12 +401,12 @@
    "entry_px_sol": 3.036416184971098e-08,
    "base_pass": false,
    "signal_time": "2026-12-03 02:46:00 WIB",
-   "mark_px_sol": 3.234520016622801e-08,
-   "mark_time": "2026-12-03 04:09:16 WIB",
-   "mark_age_s": 14,
-   "pnl_pct_mark": 6.5,
+   "mark_px_sol": 3.2304925290536804e-08,
+   "mark_time": "2026-12-03 04:15:15 WIB",
+   "mark_age_s": 13,
+   "pnl_pct_mark": 6.4,
    "peak_pct": 10.4,
-   "mtm_pnl_sol": -0.00124
+   "mtm_pnl_sol": -0.00136
   }
  ],
  "closed": [
@@ -1752,7 +1752,7 @@
    "net_sol": -1.98089,
    "avg_pnl_pct": -17.7,
    "open": 1,
-   "open_mtm_sol": -0.00124
+   "open_mtm_sol": -0.00136
   },
   "note": "base_pass = hasil aturan dasar (B1-B5 + bundle) saat entry; hanya informasi, tidak dipakai untuk memfilter."
  },
@@ -1773,14 +1773,14 @@
   }
  },
  "signals": {
-  "batches": 115,
-  "tokens_evaluated": 275,
+  "batches": 116,
+  "tokens_evaluated": 277,
   "entered": 123,
   "not_entered": {
    "unknown liquidity (impact not computable)": 1,
    "DATA no market price (fail-closed)": 10,
    "untradeable: modelled impact 177% > 25% for 0.1 SOL": 1,
-   "daily loss limit": 140
+   "daily loss limit": 142
   }
  },
  "notes": [
