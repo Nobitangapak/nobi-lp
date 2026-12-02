@@ -387,8 +387,8 @@
    "(b) B2 untuk quote non-SOL pada kurva = tidak diketahui -> tolak (bukan pelonggaran, lebih ketat); ambang likuiditas $4000 base tetap"
   ]
  },
- "updated": "2026-12-03 05:52:55 WIB",
- "updated_epoch": 1796251975,
+ "updated": "2026-12-03 05:52:59 WIB",
+ "updated_epoch": 1796251979,
  "label": "PAPER ONLY, aturan dasar OFF atas izin Nobita (t202u). Bukan trading nyata.",
  "lane": {
   "name": "pft_off",
