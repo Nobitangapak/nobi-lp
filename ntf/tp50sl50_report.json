@@ -1,6 +1,6 @@
 {
  "label": "PAPER ONLY. Lane tp50sl50: entri hanya koin /pft layak (kuotasi SOL, aktif >=11/15 menit, ret_pre15>=0); exit TP +50% jual semua, SL -50%, time stop 8 jam, aturan dasar OFF atas izin t202u. Hipotesis belum terbukti. Bukan trading nyata.",
- "updated": "2026-12-03 06:19:00 WIB",
+ "updated": "2026-12-03 06:22:01 WIB",
  "alive": true,
  "pid": 1017064,
  "config": {
@@ -48,20 +48,20 @@
  },
  "open": [
   {
-   "ca": "2NKSnoNPoysEdBop4xpYZtkXTWXhPJYaVaRmKuRapump",
-   "sym": "MoonMan",
-   "age_min": 7,
-   "pct": 21.6,
-   "peak_pct": 48.3,
-   "mark_age_s": 7
-  },
-  {
    "ca": "7o7rvSETpdDpVwPEPLUAUseS1pzMZL92yCe39JMppump",
    "sym": "Doxxed",
-   "age_min": 1,
-   "pct": -16.7,
-   "peak_pct": -2.9,
-   "mark_age_s": 7
+   "age_min": 4,
+   "pct": -12.9,
+   "peak_pct": -1.4,
+   "mark_age_s": 3
+  },
+  {
+   "ca": "2NKSnoNPoysEdBop4xpYZtkXTWXhPJYaVaRmKuRapump",
+   "sym": "MoonMan",
+   "age_min": 10,
+   "pct": -24.0,
+   "peak_pct": 48.3,
+   "mark_age_s": 3
   }
  ],
  "closed": [
