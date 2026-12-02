@@ -1,6 +1,6 @@
 {
  "label": "PAPER ONLY. Lane tp50sl50: entri hanya koin /pft layak (kuotasi SOL, aktif >=11/15 menit, ret_pre15>=0); exit TP +50% jual semua, SL -50%, time stop 8 jam, aturan dasar OFF atas izin t202u. Hipotesis belum terbukti. Bukan trading nyata.",
- "updated": "2026-12-03 05:44:24 WIB",
+ "updated": "2026-12-03 05:49:55 WIB",
  "alive": true,
  "pid": 1017064,
  "config": {
@@ -22,40 +22,31 @@
   "slippage_floor": 0.03,
   "priority_fee_sol": 0.001
  },
- "balance_sol": 4.784,
+ "balance_sol": 4.7862,
  "summary": {
-  "closed": 2,
+  "closed": 3,
   "target": 100,
   "wins": 0,
-  "losses": 2,
+  "losses": 3,
   "wr_pct": 0.0,
-  "net_sol": -0.115,
+  "net_sol": -0.2138,
   "avg_win_sol": null,
-  "avg_loss_sol": -0.0575,
+  "avg_loss_sol": -0.0713,
   "payoff": null,
   "best_trade_sol": -0.0561,
-  "net_ex_best": -0.0589,
-  "net_ex_best2": 0.0,
+  "net_ex_best": -0.1576,
+  "net_ex_best2": -0.0988,
   "profit_from_single_trade": false,
   "exits": {
    "TP": 0,
    "trail": 0,
-   "SL": 2,
+   "SL": 3,
    "time": 0,
    "other": 0
   },
   "breakeven_wr_note": "Syarat live: >=20 trade asli, WR>=60%, net positif setelah biaya, bukan dari satu trade"
  },
- "open": [
-  {
-   "ca": "9DVBiWRPAsbcKVzRbM3RPHxxW4KpAmByJvFUoVSQpump",
-   "sym": "DONTCALL",
-   "age_min": 1,
-   "pct": 6.2,
-   "peak_pct": 6.2,
-   "mark_age_s": 4
-  }
- ],
+ "open": [],
  "closed": [
   {
    "time": "2026-12-03T05:15:55",
@@ -78,7 +69,18 @@
    "entry": "2026-12-03T05:01:55",
    "delay_s": "115",
    "base_pass": null
+  },
+  {
+   "time": "2026-12-03T05:49:40",
+   "ca": "9DVBiWRPAsbcKVzRbM3RPHxxW4KpAmByJvFUoVSQpump",
+   "sym": "DONTCALL",
+   "pnl": -0.098785,
+   "kind": "SL",
+   "reason": "SL -50% (mark -96.6% vs entry incl. costs; peak +17.1%; partial no; total proceeds 0.0022 ",
+   "entry": "2026-12-03T05:43:37",
+   "delay_s": "97",
+   "base_pass": null
   }
  ],
- "verdict": "belum final: 2/100 trade selesai"
+ "verdict": "belum final: 3/100 trade selesai"
 }
