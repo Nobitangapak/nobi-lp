@@ -16,12 +16,12 @@
   },
   "summary": {
    "closed": 10,
-   "open": 0,
+   "open": 1,
    "wins": 4,
    "wr_pct": 40.0,
    "net_sol": -0.17967,
-   "bal_cash_sol": 2.82033,
-   "open_mtm_sol": 0.0,
+   "bal_cash_sol": 2.76933,
+   "open_mtm_sol": -0.00379,
    "go_live_ok": false
   },
   "by_mode": {
@@ -52,7 +52,19 @@
     "net_sol": -0.0706
    }
   },
-  "open": [],
+  "open": [
+   {
+    "sym": "OpenFile",
+    "ca": "mz8Z8mcL9CbpiVNMW5q2uuMb4woZpq7jEiRX3qepump",
+    "mode": "SCALP",
+    "size_sol": 0.05,
+    "entry_time": "2026-12-02 19:35:23 WIB",
+    "signal_time": "2026-12-02 19:34:00 WIB",
+    "mark_age_s": 14,
+    "pnl_pct_mark": 1.9,
+    "mtm_pnl_sol": -0.00379
+   }
+  ],
   "closed": [
    {
     "time": "2026-12-02 19:16:43 WIB",
@@ -156,13 +168,13 @@
    }
   ],
   "decisions": {
-   "REJECT": 278,
-   "SCALP": 7,
+   "REJECT": 286,
+   "SCALP": 8,
    "NORMAL": 3
   },
   "rejects": {
    "MCAP": 5,
-   "GOLDEN": 265,
+   "GOLDEN": 273,
    "B2": 1,
    "TIANG:": 4,
    "B1": 2,
@@ -234,8 +246,8 @@
    "(b) B2 untuk quote non-SOL pada kurva = tidak diketahui -> tolak (bukan pelonggaran, lebih ketat); ambang likuiditas $4000 base tetap"
   ]
  },
- "updated": "2026-12-02 19:30:05 WIB",
- "updated_epoch": 1796214605,
+ "updated": "2026-12-02 19:36:07 WIB",
+ "updated_epoch": 1796214967,
  "label": "PAPER ONLY, aturan dasar OFF atas izin Nobita (t202u). Bukan trading nyata.",
  "lane": {
   "name": "pft_off",
@@ -1184,14 +1196,14 @@
   }
  },
  "signals": {
-  "batches": 39,
-  "tokens_evaluated": 104,
+  "batches": 40,
+  "tokens_evaluated": 106,
   "entered": 67,
   "not_entered": {
    "unknown liquidity (impact not computable)": 1,
    "DATA no market price (fail-closed)": 3,
    "untradeable: modelled impact 177% > 25% for 0.1 SOL": 1,
-   "daily loss limit": 32
+   "daily loss limit": 34
   }
  },
  "notes": [
