@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-02 17:34:40 WIB",
- "generated_ts": 1796207680,
+ "generated": "2026-12-02 18:35:28 WIB",
+ "generated_ts": 1796211328,
  "strategy": "nobitatradefinal",
  "mode": "PAPER_ONLY",
  "forward": {
@@ -10,16 +10,16 @@
    "pid": 176008,
    "log_age_s": 2,
    "balance": 2.867753816737204,
-   "scans_total": 2256,
+   "scans_total": 2517,
    "first_scan": "2026-12-02 05:34:10 WIB",
    "open": [],
    "reasons_hour": {
-    "PRE mcap outside band": 17578,
-    "S5 dev already sold": 2991,
-    "PRE buySOL60 outside band": 333,
-    "T1 on-chain dev holding >5%": 245,
-    "B4 liq (pre)": 30,
-    "B5 danger risk:": 15
+    "PRE mcap outside band": 21324,
+    "S5 dev already sold": 5735,
+    "PRE buySOL60 outside band": 476,
+    "PRE feed not from birth (fail-closed)": 356,
+    "T1 on-chain dev holding >5%": 217,
+    "B4 liq (pre)": 39
    }
   },
   "total": {
@@ -540,6 +540,6 @@
  "state": {
   "last_reported_trade_count": 10,
   "last_reported_blocks": 0,
-  "marked_at": "2026-12-02 16:27:25 WIB"
+  "marked_at": "2026-12-02 17:34:44 WIB"
  }
 }
