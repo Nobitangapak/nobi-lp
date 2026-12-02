@@ -1,6 +1,6 @@
 {
  "label": "PAPER ONLY. Lane quick100: entri langsung saat sinyal /pft, TP +100%, SL -50% (t226u), time stop 8 jam, aturan dasar OFF atas izin t202u. Bukan trading nyata.",
- "updated": "2026-12-02 21:33:35 WIB",
+ "updated": "2026-12-02 21:36:39 WIB",
  "alive": true,
  "pid": 596014,
  "config": {
@@ -39,116 +39,116 @@
  },
  "open": [
   {
-   "ca": "4Fm4zFnZfZrLv9VDZ3G4QLUbRpsNPnQknZWFTnrcpump",
-   "sym": "DONATE",
-   "age_min": 22,
-   "pct": 58.6,
-   "peak_pct": 99.8,
-   "mark_age_s": 4
-  },
-  {
    "ca": "8gj4dLJ9xFR1Z1gzw2FEvYHgfYSVUnuxpmtkCFDFvu1S",
    "sym": "GALCREMIE",
-   "age_min": 3,
-   "pct": 25.5,
-   "peak_pct": 25.5,
-   "mark_age_s": 4
-  },
-  {
-   "ca": "92yhzdmUpdtsxs26MP4JFBY9Bc9D5nVJKcYeNPpQpump",
-   "sym": "DEGENKIT",
    "age_min": 6,
-   "pct": -3.3,
-   "peak_pct": -2.9,
-   "mark_age_s": 4
+   "pct": 33.3,
+   "peak_pct": 35.3,
+   "mark_age_s": 0
   },
   {
-   "ca": "GiZcRdSHYewzy93r86rc2AXfMXYDMFBfHDPLUokTHMXN",
-   "sym": "Bob",
-   "age_min": 32,
-   "pct": -3.7,
-   "peak_pct": -2.0,
-   "mark_age_s": 4
-  },
-  {
-   "ca": "DpMt916VfVZ9yoCTGdAGfWtBMepR6H87uo5KMBhipump",
-   "sym": "REP",
-   "age_min": 32,
-   "pct": -4.1,
-   "peak_pct": -2.4,
-   "mark_age_s": 4
-  },
-  {
-   "ca": "CiL2qAH9USWEugW144NTUxoSEYt7wPVWXzKBQtvovWhp",
-   "sym": "KVANTO",
-   "age_min": 32,
-   "pct": -7.0,
-   "peak_pct": -2.4,
-   "mark_age_s": 4
-  },
-  {
-   "ca": "EFBAAXqYd2WKhriigWuvZvihPE11f8tSXGk3teEeNpcq",
-   "sym": "EPEPE",
-   "age_min": 29,
-   "pct": -8.1,
-   "peak_pct": -2.7,
-   "mark_age_s": 4
-  },
-  {
-   "ca": "DpD8p9Gi56RYWAn6UxH1XvJ9NQtFvgoDmzUAuJ8Mpump",
-   "sym": "GALCREMIE",
-   "age_min": 3,
-   "pct": -8.1,
-   "peak_pct": 2.1,
-   "mark_age_s": 4
+   "ca": "4Fm4zFnZfZrLv9VDZ3G4QLUbRpsNPnQknZWFTnrcpump",
+   "sym": "DONATE",
+   "age_min": 25,
+   "pct": 18.5,
+   "peak_pct": 99.8,
+   "mark_age_s": 0
   },
   {
    "ca": "BqqMCxdiV8MPSnYSnTZieooZzrd7YnG4vA7mVw3wpump",
    "sym": "TÈHI",
-   "age_min": 11,
-   "pct": -11.5,
+   "age_min": 14,
+   "pct": 7.8,
    "peak_pct": 17.7,
-   "mark_age_s": 4
+   "mark_age_s": 0
+  },
+  {
+   "ca": "GiZcRdSHYewzy93r86rc2AXfMXYDMFBfHDPLUokTHMXN",
+   "sym": "Bob",
+   "age_min": 35,
+   "pct": -3.4,
+   "peak_pct": -2.0,
+   "mark_age_s": 0
+  },
+  {
+   "ca": "92yhzdmUpdtsxs26MP4JFBY9Bc9D5nVJKcYeNPpQpump",
+   "sym": "DEGENKIT",
+   "age_min": 9,
+   "pct": -3.8,
+   "peak_pct": -2.9,
+   "mark_age_s": 0
+  },
+  {
+   "ca": "DpMt916VfVZ9yoCTGdAGfWtBMepR6H87uo5KMBhipump",
+   "sym": "REP",
+   "age_min": 35,
+   "pct": -3.9,
+   "peak_pct": -2.4,
+   "mark_age_s": 0
+  },
+  {
+   "ca": "DpD8p9Gi56RYWAn6UxH1XvJ9NQtFvgoDmzUAuJ8Mpump",
+   "sym": "GALCREMIE",
+   "age_min": 6,
+   "pct": -4.9,
+   "peak_pct": 2.1,
+   "mark_age_s": 0
+  },
+  {
+   "ca": "CiL2qAH9USWEugW144NTUxoSEYt7wPVWXzKBQtvovWhp",
+   "sym": "KVANTO",
+   "age_min": 35,
+   "pct": -6.6,
+   "peak_pct": -2.4,
+   "mark_age_s": 0
+  },
+  {
+   "ca": "EFBAAXqYd2WKhriigWuvZvihPE11f8tSXGk3teEeNpcq",
+   "sym": "EPEPE",
+   "age_min": 32,
+   "pct": -7.6,
+   "peak_pct": -2.7,
+   "mark_age_s": 0
   },
   {
    "ca": "GPNscy43JpcKGG4S9GkCFw2PtQcDF78VDG4krEqTceMA",
    "sym": "KVT",
-   "age_min": 32,
-   "pct": -28.1,
+   "age_min": 35,
+   "pct": -29.7,
    "peak_pct": -2.9,
-   "mark_age_s": 4
-  },
-  {
-   "ca": "43VNhm13vikJgiQhon15PzXokZPBgH8sfNKBDkNHpump",
-   "sym": "SALT",
-   "age_min": 11,
-   "pct": -31.0,
-   "peak_pct": 10.0,
-   "mark_age_s": 4
+   "mark_age_s": 0
   },
   {
    "ca": "JLLY6ishjBMG5TSyzA1wGfBDgFxZhQ8U31r6At7VSKt",
    "sym": "JELLYPAD",
-   "age_min": 32,
+   "age_min": 35,
    "pct": -32.8,
    "peak_pct": -2.9,
-   "mark_age_s": 4
+   "mark_age_s": 0
+  },
+  {
+   "ca": "43VNhm13vikJgiQhon15PzXokZPBgH8sfNKBDkNHpump",
+   "sym": "SALT",
+   "age_min": 14,
+   "pct": -36.1,
+   "peak_pct": 10.0,
+   "mark_age_s": 0
   },
   {
    "ca": "G5VVnRyS1jh1QfSGZmxKBsAhEtrLaFV4bUPNynHypump",
    "sym": "AUTO",
-   "age_min": 17,
-   "pct": -36.3,
+   "age_min": 20,
+   "pct": -40.3,
    "peak_pct": -2.9,
-   "mark_age_s": 4
+   "mark_age_s": 0
   },
   {
    "ca": "GjnwMsqKHfwubDKKwFCwQmuxJ82KgNTYvh1yrpJAmMzY",
    "sym": "Blueberry",
-   "age_min": 29,
-   "pct": -43.7,
+   "age_min": 32,
+   "pct": -43.3,
    "peak_pct": 1.5,
-   "mark_age_s": 4
+   "mark_age_s": 0
   }
  ],
  "closed": [
