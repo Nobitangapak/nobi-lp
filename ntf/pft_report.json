@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02 12:41:25 WIB",
- "updated_epoch": 1796190085,
+ "updated": "2026-12-02 12:46:26 WIB",
+ "updated_epoch": 1796190386,
  "label": "PAPER ONLY, aturan dasar OFF atas izin Nobita (t202u). Bukan trading nyata.",
  "lane": {
   "name": "pft_off",
@@ -8,7 +8,7 @@
   "alive": true,
   "pid": 274517,
   "supervisor_alive": true,
-  "newest_mark_age_s": 13
+  "newest_mark_age_s": 11
  },
  "config": {
   "size_sol": 0.1,
@@ -30,7 +30,7 @@
   "net_sol": -0.04776,
   "bal_cash_sol": 2.85124,
   "start_balance_sol": 3.0,
-  "open_mtm_sol": -0.00835,
+  "open_mtm_sol": -0.00818,
   "avg_pnl_pct": -2.6,
   "best_trade_share": null,
   "go_live_ok": false
@@ -43,12 +43,12 @@
    "entry_px_sol": 4.393210301611349e-08,
    "base_pass": false,
    "signal_time": "2026-12-02 11:22:00 WIB",
-   "mark_px_sol": 4.3496271748135873e-08,
-   "mark_time": "2026-12-02 12:41:12 WIB",
-   "mark_age_s": 13,
-   "pnl_pct_mark": -1.0,
-   "peak_pct": -1.0,
-   "mtm_pnl_sol": -0.00835
+   "mark_px_sol": 4.3576652407892926e-08,
+   "mark_time": "2026-12-02 12:46:15 WIB",
+   "mark_age_s": 11,
+   "pnl_pct_mark": -0.8,
+   "peak_pct": -0.7,
+   "mtm_pnl_sol": -0.00818
   }
  ],
  "closed": [
@@ -306,7 +306,7 @@
    "net_sol": 0.05581,
    "avg_pnl_pct": 3.5,
    "open": 1,
-   "open_mtm_sol": -0.00835
+   "open_mtm_sol": -0.00818
   },
   "note": "base_pass = hasil aturan dasar (B1-B5 + bundle) saat entry; hanya informasi, tidak dipakai untuk memfilter."
  },
