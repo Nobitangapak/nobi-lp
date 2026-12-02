@@ -317,8 +317,8 @@
    "(b) B2 untuk quote non-SOL pada kurva = tidak diketahui -> tolak (bukan pelonggaran, lebih ketat); ambang likuiditas $4000 base tetap"
   ]
  },
- "updated": "2026-12-02 23:34:11 WIB",
- "updated_epoch": 1796229251,
+ "updated": "2026-12-02 23:36:11 WIB",
+ "updated_epoch": 1796229371,
  "label": "PAPER ONLY, aturan dasar OFF atas izin Nobita (t202u). Bukan trading nyata.",
  "lane": {
   "name": "pft_off",
@@ -1267,14 +1267,14 @@
   }
  },
  "signals": {
-  "batches": 72,
-  "tokens_evaluated": 185,
+  "batches": 73,
+  "tokens_evaluated": 186,
   "entered": 67,
   "not_entered": {
    "unknown liquidity (impact not computable)": 1,
    "DATA no market price (fail-closed)": 9,
    "untradeable: modelled impact 177% > 25% for 0.1 SOL": 1,
-   "daily loss limit": 107
+   "daily loss limit": 108
   }
  },
  "notes": [
