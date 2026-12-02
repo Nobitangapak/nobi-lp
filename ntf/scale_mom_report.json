@@ -1,6 +1,6 @@
 {
  "label": "PAPER ONLY. Lane scale_mom: entri hanya jika kuotasi SOL, aktif >=11/15 menit, ret_pre15>=0; exit SL -50%, jual 50% di +50%, sisa trailing 30%, time stop 8 jam, aturan dasar OFF atas izin t202u. Hipotesis belum terbukti. Bukan trading nyata.",
- "updated": "2026-12-03 05:16:20 WIB",
+ "updated": "2026-12-03 05:26:24 WIB",
  "alive": true,
  "pid": 978350,
  "config": {
@@ -22,40 +22,31 @@
   "slippage_floor": 0.03,
   "priority_fee_sol": 0.001
  },
- "balance_sol": 4.8002,
+ "balance_sol": 4.8451,
  "summary": {
-  "closed": 3,
+  "closed": 4,
   "target": 100,
   "wins": 1,
-  "losses": 2,
-  "wr_pct": 33.3,
-  "net_sol": -0.0988,
+  "losses": 3,
+  "wr_pct": 25.0,
+  "net_sol": -0.1549,
   "avg_win_sol": 0.0187,
-  "avg_loss_sol": -0.0588,
+  "avg_loss_sol": -0.0579,
   "payoff": 0.32,
   "best_trade_sol": 0.0187,
-  "net_ex_best": -0.1175,
-  "net_ex_best2": -0.0589,
+  "net_ex_best": -0.1736,
+  "net_ex_best2": -0.1175,
   "profit_from_single_trade": false,
   "exits": {
    "TP": 0,
    "trail": 1,
-   "SL": 2,
+   "SL": 3,
    "time": 0,
    "other": 0
   },
   "breakeven_wr_note": "TP +100% vs SL -50% needs WR > ~35% before costs (about 36-40% after fees/slippage) to break even"
  },
- "open": [
-  {
-   "ca": "termZV4rJCKzrsK6bTqt64NaGsbyYzeK7jVdskFHeWw",
-   "sym": "Term",
-   "age_min": 14,
-   "pct": -19.9,
-   "peak_pct": 22.4,
-   "mark_age_s": 4
-  }
- ],
+ "open": [],
  "closed": [
   {
    "time": "2026-12-03T04:27:47",
@@ -89,7 +80,18 @@
    "entry": "2026-12-03T05:07:41",
    "delay_s": "101",
    "base_pass": null
+  },
+  {
+   "time": "2026-12-03T05:25:50",
+   "ca": "termZV4rJCKzrsK6bTqt64NaGsbyYzeK7jVdskFHeWw",
+   "sym": "Term",
+   "pnl": -0.056139,
+   "kind": "SL",
+   "reason": "SL -50% (mark -51.5% vs entry incl. costs; peak +22.4%; partial no; total proceeds 0.0449 ",
+   "entry": "2026-12-03T05:01:51",
+   "delay_s": "111",
+   "base_pass": null
   }
  ],
- "verdict": "belum final: 3/100 trade selesai"
+ "verdict": "belum final: 4/100 trade selesai"
 }
