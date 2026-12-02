@@ -1,0 +1,52 @@
+{
+ "label": "PAPER ONLY. Lane tp50sl50: entri hanya koin /pft layak (kuotasi SOL, aktif >=11/15 menit, ret_pre15>=0); exit TP +50% jual semua, SL -50%, time stop 8 jam, aturan dasar OFF atas izin t202u. Hipotesis belum terbukti. Bukan trading nyata.",
+ "updated": "2026-12-03 04:58:24 WIB",
+ "alive": true,
+ "pid": 1017064,
+ "config": {
+  "size_sol": 0.1,
+  "exit": {
+   "sl_pct": 0.5,
+   "partial_at": null,
+   "partial_frac": 0.0,
+   "rest": "tp",
+   "trail_gb": 0.0,
+   "tp_pct": 0.5,
+   "note": "Nobita t237u: TP +50% full exit, SL -50% full exit; fixed in advance"
+  },
+  "sl": 0.5,
+  "time_stop_h": 8.0,
+  "daily_loss_limit_sol": -0.8,
+  "max_open": 25,
+  "fee": 0.0125,
+  "slippage_floor": 0.03,
+  "priority_fee_sol": 0.001
+ },
+ "balance_sol": 5.0,
+ "summary": {
+  "closed": 0,
+  "target": 100,
+  "wins": 0,
+  "losses": 0,
+  "wr_pct": null,
+  "net_sol": 0,
+  "avg_win_sol": null,
+  "avg_loss_sol": null,
+  "payoff": null,
+  "best_trade_sol": null,
+  "net_ex_best": null,
+  "net_ex_best2": null,
+  "profit_from_single_trade": null,
+  "exits": {
+   "TP": 0,
+   "trail": 0,
+   "SL": 0,
+   "time": 0,
+   "other": 0
+  },
+  "breakeven_wr_note": "Syarat live: >=20 trade asli, WR>=60%, net positif setelah biaya, bukan dari satu trade"
+ },
+ "open": [],
+ "closed": [],
+ "verdict": "belum final: 0/100 trade selesai"
+}
