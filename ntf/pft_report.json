@@ -327,8 +327,8 @@
    "(b) B2 untuk quote non-SOL pada kurva = tidak diketahui -> tolak (bukan pelonggaran, lebih ketat); ambang likuiditas $4000 base tetap"
   ]
  },
- "updated": "2026-12-03 00:24:17 WIB",
- "updated_epoch": 1796232257,
+ "updated": "2026-12-03 00:29:50 WIB",
+ "updated_epoch": 1796232590,
  "label": "PAPER ONLY, aturan dasar OFF atas izin Nobita (t202u). Bukan trading nyata.",
  "lane": {
   "name": "pft_off",
@@ -336,7 +336,7 @@
   "alive": true,
   "pid": 274517,
   "supervisor_alive": true,
-  "newest_mark_age_s": 7
+  "newest_mark_age_s": 143
  },
  "config": {
   "size_sol": 0.1,
@@ -358,7 +358,7 @@
   "net_sol": -1.04411,
   "bal_cash_sol": 1.75389,
   "start_balance_sol": 3.0,
-  "open_mtm_sol": -0.0297,
+  "open_mtm_sol": 0.01348,
   "avg_pnl_pct": -14.0,
   "best_trade_share": null,
   "go_live_ok": false
@@ -371,12 +371,12 @@
    "entry_px_sol": 9.197041190185412e-08,
    "base_pass": false,
    "signal_time": "2026-12-03 00:15:00 WIB",
-   "mark_px_sol": 8.635418111218971e-08,
-   "mark_time": "2026-12-03 00:24:09 WIB",
-   "mark_age_s": 7,
-   "pnl_pct_mark": -6.1,
+   "mark_px_sol": 8.64235196227985e-08,
+   "mark_time": "2026-12-03 00:27:27 WIB",
+   "mark_age_s": 143,
+   "pnl_pct_mark": -6.0,
    "peak_pct": 0.1,
-   "mtm_pnl_sol": -0.01319
+   "mtm_pnl_sol": -0.01311
   },
   {
    "sym": "Mouse",
@@ -385,12 +385,12 @@
    "entry_px_sol": 1.7554708084870338e-07,
    "base_pass": false,
    "signal_time": "2026-12-03 00:22:00 WIB",
-   "mark_px_sol": 1.5864651227291638e-07,
-   "mark_time": "2026-12-03 00:24:09 WIB",
-   "mark_age_s": 7,
-   "pnl_pct_mark": -9.6,
-   "peak_pct": -2.9,
-   "mtm_pnl_sol": -0.01652
+   "mark_px_sol": 2.386631535154625e-07,
+   "mark_time": "2026-12-03 00:27:27 WIB",
+   "mark_age_s": 143,
+   "pnl_pct_mark": 36.0,
+   "peak_pct": 36.0,
+   "mtm_pnl_sol": 0.0266
   }
  ],
  "closed": [
@@ -1376,7 +1376,7 @@
    "net_sol": -1.16364,
    "avg_pnl_pct": -17.5,
    "open": 2,
-   "open_mtm_sol": -0.02971
+   "open_mtm_sol": 0.01349
   },
   "note": "base_pass = hasil aturan dasar (B1-B5 + bundle) saat entry; hanya informasi, tidak dipakai untuk memfilter."
  },
