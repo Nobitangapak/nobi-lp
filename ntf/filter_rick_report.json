@@ -1,6 +1,6 @@
 {
  "label": "PAPER ONLY. Lane filter_rick: entri HANYA jika lolos filter data (kuotasi SOL, top10<=20%, >=14/15 menit aktif), TP +100%, SL -50%, time stop 8 jam, aturan dasar OFF atas izin t202u. Hipotesis belum terbukti. Bukan trading nyata.",
- "updated": "2026-12-02 23:01:05 WIB",
+ "updated": "2026-12-02 23:37:11 WIB",
  "alive": true,
  "pid": 652519,
  "config": {
@@ -14,7 +14,7 @@
   "slippage_floor": 0.03,
   "priority_fee_sol": 0.001
  },
- "balance_sol": 5.0096,
+ "balance_sol": 4.9086,
  "summary": {
   "closed": 2,
   "target": 100,
@@ -37,7 +37,16 @@
   },
   "breakeven_wr_note": "TP +100% vs SL -50% needs WR > ~35% before costs (about 36-40% after fees/slippage) to break even"
  },
- "open": [],
+ "open": [
+  {
+   "ca": "BLnVujy7YkktEoHVHyfE1VLuBJczptzrDUwXKevQpump",
+   "sym": "slopanion",
+   "age_min": 1,
+   "pct": -2.9,
+   "peak_pct": -2.9,
+   "mark_age_s": 5
+  }
+ ],
  "closed": [
   {
    "time": "2026-12-02T22:09:20",
