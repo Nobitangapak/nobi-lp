@@ -246,14 +246,14 @@
    }
   ],
   "decisions": {
-   "REJECT": 591,
+   "REJECT": 598,
    "SCALP": 13,
    "NORMAL": 6
   },
   "rejects": {
    "MCAP": 11,
-   "GOLDEN": 543,
-   "B2": 7,
+   "GOLDEN": 549,
+   "B2": 8,
    "TIANG:": 7,
    "B1": 10,
    "B5": 5,
@@ -327,8 +327,8 @@
    "(b) B2 untuk quote non-SOL pada kurva = tidak diketahui -> tolak (bukan pelonggaran, lebih ketat); ambang likuiditas $4000 base tetap"
   ]
  },
- "updated": "2026-12-03 00:33:51 WIB",
- "updated_epoch": 1796232831,
+ "updated": "2026-12-03 00:37:55 WIB",
+ "updated_epoch": 1796233075,
  "label": "PAPER ONLY, aturan dasar OFF atas izin Nobita (t202u). Bukan trading nyata.",
  "lane": {
   "name": "pft_off",
@@ -336,7 +336,7 @@
   "alive": true,
   "pid": 274517,
   "supervisor_alive": true,
-  "newest_mark_age_s": null
+  "newest_mark_age_s": 10
  },
  "config": {
   "size_sol": 0.1,
@@ -350,21 +350,48 @@
   "priority_fee_sol": 0.001
  },
  "summary": {
-  "closed": 78,
-  "open": 0,
+  "closed": 79,
+  "open": 1,
   "wins": 20,
-  "losses": 58,
-  "wr_pct": 25.6,
-  "net_sol": -1.15643,
-  "bal_cash_sol": 1.84358,
+  "losses": 59,
+  "wr_pct": 25.3,
+  "net_sol": -1.18911,
+  "bal_cash_sol": 1.70989,
   "start_balance_sol": 3.0,
-  "open_mtm_sol": 0.0,
-  "avg_pnl_pct": -14.7,
+  "open_mtm_sol": -0.01787,
+  "avg_pnl_pct": -14.9,
   "best_trade_share": null,
   "go_live_ok": false
  },
- "open": [],
+ "open": [
+  {
+   "sym": "Mog",
+   "ca": "AqNCPcA9gEZtrBNxzysiqW7FCr6FdZdQVFuJ4TUxFQuJ",
+   "entry_time": "2026-12-03 00:36:44 WIB",
+   "entry_px_sol": 6.275270008307948e-08,
+   "base_pass": false,
+   "signal_time": "2026-12-03 00:35:00 WIB",
+   "mark_px_sol": 5.5815563555801716e-08,
+   "mark_time": "2026-12-03 00:37:45 WIB",
+   "mark_age_s": 10,
+   "pnl_pct_mark": -11.1,
+   "peak_pct": -2.9,
+   "mtm_pnl_sol": -0.01787
+  }
+ ],
  "closed": [
+  {
+   "time": "2026-12-03 00:37:30 WIB",
+   "sym": "RUNNER",
+   "ca": "CnHRVgjyXQf26v2Fmq2cF7h6d4RQ1p9kU4P1CsNZZuC6",
+   "pnl_sol": -0.032684,
+   "pnl_pct": -32.4,
+   "reason": "SL -20%",
+   "base_pass": false,
+   "entry_time": "2026-12-03 00:36:39 WIB",
+   "hold_min": 0.8,
+   "signal_time": "2026-12-03 00:35:00"
+  },
   {
    "time": "2026-12-03 00:33:18 WIB",
    "sym": "Area51kitty",
@@ -1380,7 +1407,8 @@
   -1.03745,
   -1.07533,
   -1.12812,
-  -1.15643
+  -1.15643,
+  -1.18911
  ],
  "compare": {
   "base_pass": {
@@ -1393,36 +1421,36 @@
    "open_mtm_sol": 0
   },
   "base_fail": {
-   "closed": 70,
+   "closed": 71,
    "wins": 17,
-   "wr_pct": 24.3,
-   "net_sol": -1.27596,
-   "avg_pnl_pct": -18.0,
-   "open": 0,
-   "open_mtm_sol": 0
+   "wr_pct": 23.9,
+   "net_sol": -1.30864,
+   "avg_pnl_pct": -18.2,
+   "open": 1,
+   "open_mtm_sol": -0.01787
   },
   "note": "base_pass = hasil aturan dasar (B1-B5 + bundle) saat entry; hanya informasi, tidak dipakai untuk memfilter."
  },
  "milestones": {
   "m50": {
    "target": 50,
-   "done": 78,
+   "done": 79,
    "pct": 100,
-   "wr_pct_so_far": 25.6,
-   "net_sol_so_far": -1.15643
+   "wr_pct_so_far": 25.3,
+   "net_sol_so_far": -1.18911
   },
   "m100": {
    "target": 100,
-   "done": 78,
-   "pct": 78.0,
-   "wr_pct_so_far": 25.6,
-   "net_sol_so_far": -1.15643
+   "done": 79,
+   "pct": 79.0,
+   "wr_pct_so_far": 25.3,
+   "net_sol_so_far": -1.18911
   }
  },
  "signals": {
-  "batches": 81,
-  "tokens_evaluated": 205,
-  "entered": 78,
+  "batches": 82,
+  "tokens_evaluated": 207,
+  "entered": 80,
   "not_entered": {
    "unknown liquidity (impact not computable)": 1,
    "DATA no market price (fail-closed)": 10,
