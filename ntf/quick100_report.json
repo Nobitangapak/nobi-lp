@@ -1,6 +1,6 @@
 {
  "label": "PAPER ONLY. Lane quick100: entri langsung saat sinyal /pft, TP +100%, SL -50% (t226u), time stop 8 jam, aturan dasar OFF atas izin t202u. Bukan trading nyata.",
- "updated": "2026-12-02 21:21:30 WIB",
+ "updated": "2026-12-02 21:24:31 WIB",
  "alive": true,
  "pid": 596014,
  "config": {
@@ -14,24 +14,24 @@
   "slippage_floor": 0.03,
   "priority_fee_sol": 0.001
  },
- "balance_sol": 3.6264,
+ "balance_sol": 3.4925,
  "summary": {
-  "closed": 7,
+  "closed": 9,
   "target": 100,
   "wins": 1,
-  "losses": 6,
-  "wr_pct": 14.3,
-  "net_sol": -0.2626,
+  "losses": 8,
+  "wr_pct": 11.1,
+  "net_sol": -0.3965,
   "avg_win_sol": 0.0876,
-  "avg_loss_sol": -0.0584,
-  "payoff": 1.5,
+  "avg_loss_sol": -0.0605,
+  "payoff": 1.45,
   "best_trade_sol": 0.0876,
-  "net_ex_best": -0.3502,
-  "net_ex_best2": -0.2954,
+  "net_ex_best": -0.484,
+  "net_ex_best2": -0.4293,
   "profit_from_single_trade": false,
   "exits": {
    "TP": 1,
-   "SL": 6,
+   "SL": 8,
    "time": 0,
    "other": 0
   },
@@ -41,90 +41,90 @@
   {
    "ca": "4Fm4zFnZfZrLv9VDZ3G4QLUbRpsNPnQknZWFTnrcpump",
    "sym": "DONATE",
-   "age_min": 10,
-   "pct": 69.9,
+   "age_min": 13,
+   "pct": 51.6,
    "peak_pct": 99.8,
-   "mark_age_s": 3
+   "mark_age_s": 7
+  },
+  {
+   "ca": "43VNhm13vikJgiQhon15PzXokZPBgH8sfNKBDkNHpump",
+   "sym": "SALT",
+   "age_min": 2,
+   "pct": 2.1,
+   "peak_pct": 8.2,
+   "mark_age_s": 7
   },
   {
    "ca": "GiZcRdSHYewzy93r86rc2AXfMXYDMFBfHDPLUokTHMXN",
    "sym": "Bob",
-   "age_min": 20,
-   "pct": -3.0,
+   "age_min": 23,
+   "pct": -2.8,
    "peak_pct": -2.0,
-   "mark_age_s": 3
+   "mark_age_s": 7
+  },
+  {
+   "ca": "BqqMCxdiV8MPSnYSnTZieooZzrd7YnG4vA7mVw3wpump",
+   "sym": "TÈHI",
+   "age_min": 2,
+   "pct": -3.1,
+   "peak_pct": 0.8,
+   "mark_age_s": 7
   },
   {
    "ca": "DpMt916VfVZ9yoCTGdAGfWtBMepR6H87uo5KMBhipump",
    "sym": "REP",
-   "age_min": 20,
-   "pct": -3.3,
+   "age_min": 23,
+   "pct": -3.2,
    "peak_pct": -2.4,
-   "mark_age_s": 3
+   "mark_age_s": 7
   },
   {
    "ca": "CiL2qAH9USWEugW144NTUxoSEYt7wPVWXzKBQtvovWhp",
    "sym": "KVANTO",
-   "age_min": 20,
-   "pct": -5.3,
+   "age_min": 23,
+   "pct": -5.0,
    "peak_pct": -2.4,
-   "mark_age_s": 3
+   "mark_age_s": 7
   },
   {
    "ca": "EFBAAXqYd2WKhriigWuvZvihPE11f8tSXGk3teEeNpcq",
    "sym": "EPEPE",
-   "age_min": 17,
-   "pct": -7.9,
+   "age_min": 20,
+   "pct": -7.7,
    "peak_pct": -2.7,
-   "mark_age_s": 3
-  },
-  {
-   "ca": "9RH8ur5SgFbWowT985sNoAAhWW49g4Labt5au19Mpump",
-   "sym": "Moon",
-   "age_min": 5,
-   "pct": -10.9,
-   "peak_pct": 25.8,
-   "mark_age_s": 3
-  },
-  {
-   "ca": "HYgRRvvHHjwmT1nfnEcZ6DV8yHwqcPR9oaQKR84tpump",
-   "sym": "Elf",
-   "age_min": 17,
-   "pct": -20.5,
-   "peak_pct": 10.8,
-   "mark_age_s": 3
+   "mark_age_s": 7
   },
   {
    "ca": "GPNscy43JpcKGG4S9GkCFw2PtQcDF78VDG4krEqTceMA",
    "sym": "KVT",
-   "age_min": 20,
-   "pct": -26.0,
+   "age_min": 23,
+   "pct": -16.5,
    "peak_pct": -2.9,
-   "mark_age_s": 3
+   "mark_age_s": 7
   },
   {
    "ca": "G5VVnRyS1jh1QfSGZmxKBsAhEtrLaFV4bUPNynHypump",
    "sym": "AUTO",
-   "age_min": 5,
-   "pct": -30.2,
+   "age_min": 8,
+   "pct": -30.7,
    "peak_pct": -2.9,
-   "mark_age_s": 3
+   "mark_age_s": 7
   },
   {
    "ca": "JLLY6ishjBMG5TSyzA1wGfBDgFxZhQ8U31r6At7VSKt",
    "sym": "JELLYPAD",
-   "age_min": 20,
-   "pct": -42.2,
+   "age_min": 23,
+   "pct": -41.7,
    "peak_pct": -2.9,
-   "mark_age_s": 3
+   "mark_age_s": 7
   },
   {
    "ca": "GjnwMsqKHfwubDKKwFCwQmuxJ82KgNTYvh1yrpJAmMzY",
    "sym": "Blueberry",
-   "age_min": 17,
-   "pct": -43.4,
+   "age_min": 20,
+   "pct": -43.3,
    "peak_pct": 1.5,
-   "mark_age_s": 3
+   "mark_age_s": 7
   }
  ],
  "closed": [
@@ -204,7 +204,29 @@
    "entry": "2026-12-02T21:16:43",
    "delay_s": "103",
    "base_pass": null
+  },
+  {
+   "time": "2026-12-02T21:22:51",
+   "ca": "HYgRRvvHHjwmT1nfnEcZ6DV8yHwqcPR9oaQKR84tpump",
+   "sym": "Elf",
+   "pnl": -0.055758,
+   "kind": "SL",
+   "reason": "SL -50% (mark -51.1% vs entry incl. costs; peak +10.8%)",
+   "entry": "2026-12-02T21:04:43",
+   "delay_s": "43",
+   "base_pass": null
+  },
+  {
+   "time": "2026-12-02T21:24:03",
+   "ca": "9RH8ur5SgFbWowT985sNoAAhWW49g4Labt5au19Mpump",
+   "sym": "Moon",
+   "pnl": -0.078118,
+   "kind": "SL",
+   "reason": "SL -50% (mark -74.8% vs entry incl. costs; peak +25.8%)",
+   "entry": "2026-12-02T21:16:43",
+   "delay_s": "103",
+   "base_pass": null
   }
  ],
- "verdict": "belum final: 7/100 trade selesai"
+ "verdict": "belum final: 9/100 trade selesai"
 }
