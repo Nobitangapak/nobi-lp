@@ -1,6 +1,6 @@
 {
  "label": "PAPER ONLY. Lane scale_mom: entri hanya jika kuotasi SOL, aktif >=11/15 menit, ret_pre15>=0; exit SL -50%, jual 50% di +50%, sisa trailing 30%, time stop 8 jam, aturan dasar OFF atas izin t202u. Hipotesis belum terbukti. Bukan trading nyata.",
- "updated": "2026-12-03 04:28:20 WIB",
+ "updated": "2026-12-03 04:41:21 WIB",
  "alive": true,
  "pid": 978350,
  "config": {
@@ -22,7 +22,7 @@
   "slippage_floor": 0.03,
   "priority_fee_sol": 0.001
  },
- "balance_sol": 5.0187,
+ "balance_sol": 4.9177,
  "summary": {
   "closed": 1,
   "target": 100,
@@ -46,7 +46,16 @@
   },
   "breakeven_wr_note": "TP +100% vs SL -50% needs WR > ~35% before costs (about 36-40% after fees/slippage) to break even"
  },
- "open": [],
+ "open": [
+  {
+   "ca": "BbqEgmYhqLMMFU4koZ2SG4wQoofQkbsawLTwoYvPpump",
+   "sym": "COTY",
+   "age_min": 0,
+   "pct": -15.3,
+   "peak_pct": -2.9,
+   "mark_age_s": 1
+  }
+ ],
  "closed": [
   {
    "time": "2026-12-03T04:27:47",
