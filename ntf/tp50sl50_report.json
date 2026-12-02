@@ -1,6 +1,6 @@
 {
  "label": "PAPER ONLY. Lane tp50sl50: entri hanya koin /pft layak (kuotasi SOL, aktif >=11/15 menit, ret_pre15>=0); exit TP +50% jual semua, SL -50%, time stop 8 jam, aturan dasar OFF atas izin t202u. Hipotesis belum terbukti. Bukan trading nyata.",
- "updated": "2026-12-03 05:08:26 WIB",
+ "updated": "2026-12-03 05:16:22 WIB",
  "alive": true,
  "pid": 1017064,
  "config": {
@@ -22,25 +22,25 @@
   "slippage_floor": 0.03,
   "priority_fee_sol": 0.001
  },
- "balance_sol": 4.798,
+ "balance_sol": 4.8401,
  "summary": {
-  "closed": 0,
+  "closed": 1,
   "target": 100,
   "wins": 0,
-  "losses": 0,
-  "wr_pct": null,
-  "net_sol": 0,
+  "losses": 1,
+  "wr_pct": 0.0,
+  "net_sol": -0.0589,
   "avg_win_sol": null,
-  "avg_loss_sol": null,
+  "avg_loss_sol": -0.0589,
   "payoff": null,
-  "best_trade_sol": null,
-  "net_ex_best": null,
+  "best_trade_sol": -0.0589,
+  "net_ex_best": 0.0,
   "net_ex_best2": null,
-  "profit_from_single_trade": null,
+  "profit_from_single_trade": false,
   "exits": {
    "TP": 0,
    "trail": 0,
-   "SL": 0,
+   "SL": 1,
    "time": 0,
    "other": 0
   },
@@ -50,20 +50,24 @@
   {
    "ca": "termZV4rJCKzrsK6bTqt64NaGsbyYzeK7jVdskFHeWw",
    "sym": "Term",
-   "age_min": 7,
-   "pct": -19.1,
-   "peak_pct": 15.2,
-   "mark_age_s": 6
-  },
-  {
-   "ca": "BX3ZnAV5bnRiNU7Xkr9mYjWfwbub6TUod4oFALoupump",
-   "sym": "Jello",
-   "age_min": 1,
-   "pct": -23.3,
-   "peak_pct": -2.9,
+   "age_min": 14,
+   "pct": -19.9,
+   "peak_pct": 22.4,
    "mark_age_s": 6
   }
  ],
- "closed": [],
- "verdict": "belum final: 0/100 trade selesai"
+ "closed": [
+  {
+   "time": "2026-12-03T05:15:55",
+   "ca": "BX3ZnAV5bnRiNU7Xkr9mYjWfwbub6TUod4oFALoupump",
+   "sym": "Jello",
+   "pnl": -0.058862,
+   "kind": "SL",
+   "reason": "SL -50% (mark -54.4% vs entry incl. costs; peak -2.9%; partial no; total proceeds 0.0421 S",
+   "entry": "2026-12-03T05:07:42",
+   "delay_s": "102",
+   "base_pass": null
+  }
+ ],
+ "verdict": "belum final: 1/100 trade selesai"
 }
