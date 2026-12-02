@@ -15,12 +15,12 @@
    "bundle_scalp_cap": 10
   },
   "summary": {
-   "closed": 17,
+   "closed": 18,
    "open": 0,
-   "wins": 5,
-   "wr_pct": 29.4,
-   "net_sol": -0.28432,
-   "bal_cash_sol": 2.71568,
+   "wins": 6,
+   "wr_pct": 33.3,
+   "net_sol": -0.28173,
+   "bal_cash_sol": 2.71827,
    "open_mtm_sol": 0.0,
    "go_live_ok": false
   },
@@ -32,18 +32,18 @@
     "net_sol": -0.20163
    },
    "SCALP": {
-    "closed": 11,
-    "wins": 3,
-    "wr_pct": 27.3,
-    "net_sol": -0.0827
+    "closed": 12,
+    "wins": 4,
+    "wr_pct": 33.3,
+    "net_sol": -0.0801
    }
   },
   "by_hour": {
    "goodhour": {
-    "closed": 3,
-    "wins": 0,
-    "wr_pct": 0.0,
-    "net_sol": -0.11937
+    "closed": 4,
+    "wins": 1,
+    "wr_pct": 25.0,
+    "net_sol": -0.11678
    },
    "offhour": {
     "closed": 14,
@@ -54,6 +54,16 @@
   },
   "open": [],
   "closed": [
+   {
+    "time": "2026-12-02 23:33:03 WIB",
+    "sym": "KINDNESS",
+    "ca": "AvasxEyFZ9vY7UYt8e483JFYonDzij9Bv67K3iZXJaRp",
+    "mode": "SCALP",
+    "pnl_sol": 0.002598,
+    "pnl_pct": 5.1,
+    "reason": "TP +15%",
+    "tag": "MATERI_SCALP|Wed|h23|goodhour"
+   },
    {
     "time": "2026-12-02 22:17:28 WIB",
     "sym": "FAIL",
@@ -226,17 +236,17 @@
    }
   ],
   "decisions": {
-   "REJECT": 530,
-   "SCALP": 11,
+   "REJECT": 535,
+   "SCALP": 12,
    "NORMAL": 6
   },
   "rejects": {
    "MCAP": 10,
-   "GOLDEN": 491,
+   "GOLDEN": 495,
    "B2": 5,
    "TIANG:": 5,
    "B1": 7,
-   "B5": 4,
+   "B5": 5,
    "T4": 1,
    "B4": 3,
    "DATA": 4
@@ -244,13 +254,13 @@
   "milestones": {
    "50": {
     "target": 50,
-    "done": 17,
-    "pct": 34.0
+    "done": 18,
+    "pct": 36.0
    },
    "100": {
     "target": 100,
-    "done": 17,
-    "pct": 17.0
+    "done": 18,
+    "pct": 18.0
    }
   },
   "retro": {
@@ -307,8 +317,8 @@
    "(b) B2 untuk quote non-SOL pada kurva = tidak diketahui -> tolak (bukan pelonggaran, lebih ketat); ambang likuiditas $4000 base tetap"
   ]
  },
- "updated": "2026-12-02 23:23:53 WIB",
- "updated_epoch": 1796228633,
+ "updated": "2026-12-02 23:34:11 WIB",
+ "updated_epoch": 1796229251,
  "label": "PAPER ONLY, aturan dasar OFF atas izin Nobita (t202u). Bukan trading nyata.",
  "lane": {
   "name": "pft_off",
@@ -1257,14 +1267,14 @@
   }
  },
  "signals": {
-  "batches": 71,
-  "tokens_evaluated": 181,
+  "batches": 72,
+  "tokens_evaluated": 185,
   "entered": 67,
   "not_entered": {
    "unknown liquidity (impact not computable)": 1,
-   "DATA no market price (fail-closed)": 8,
+   "DATA no market price (fail-closed)": 9,
    "untradeable: modelled impact 177% > 25% for 0.1 SOL": 1,
-   "daily loss limit": 104
+   "daily loss limit": 107
   }
  },
  "notes": [
