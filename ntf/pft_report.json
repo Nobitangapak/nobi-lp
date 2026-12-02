@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02 12:57:29 WIB",
- "updated_epoch": 1796191049,
+ "updated": "2026-12-02 13:02:33 WIB",
+ "updated_epoch": 1796191353,
  "label": "PAPER ONLY, aturan dasar OFF atas izin Nobita (t202u). Bukan trading nyata.",
  "lane": {
   "name": "pft_off",
@@ -30,7 +30,7 @@
   "net_sol": -0.0519,
   "bal_cash_sol": 2.7461,
   "start_balance_sol": 3.0,
-  "open_mtm_sol": -0.0215,
+  "open_mtm_sol": -0.02151,
   "avg_pnl_pct": -2.6,
   "best_trade_share": null,
   "go_live_ok": false
@@ -43,12 +43,12 @@
    "entry_px_sol": 4.393210301611349e-08,
    "base_pass": false,
    "signal_time": "2026-12-02 11:22:00 WIB",
-   "mark_px_sol": 4.361276066841597e-08,
-   "mark_time": "2026-12-02 12:57:20 WIB",
+   "mark_px_sol": 4.371539313399779e-08,
+   "mark_time": "2026-12-02 13:02:24 WIB",
    "mark_age_s": 9,
-   "pnl_pct_mark": -0.7,
-   "peak_pct": -0.6,
-   "mtm_pnl_sol": -0.0081
+   "pnl_pct_mark": -0.5,
+   "peak_pct": -0.5,
+   "mtm_pnl_sol": -0.00788
   },
   {
    "sym": "NESSUS",
@@ -57,12 +57,12 @@
    "entry_px_sol": 3.2792127071823203e-08,
    "base_pass": false,
    "signal_time": "2026-12-02 12:50:00 WIB",
-   "mark_px_sol": 3.071398978041707e-08,
-   "mark_time": "2026-12-02 12:57:20 WIB",
+   "mark_px_sol": 3.0633997785160576e-08,
+   "mark_time": "2026-12-02 13:02:24 WIB",
    "mark_age_s": 9,
-   "pnl_pct_mark": -6.3,
+   "pnl_pct_mark": -6.6,
    "peak_pct": -2.9,
-   "mtm_pnl_sol": -0.0134
+   "mtm_pnl_sol": -0.01364
   }
  ],
  "closed": [
@@ -346,7 +346,7 @@
    "net_sol": 0.05167,
    "avg_pnl_pct": 2.8,
    "open": 2,
-   "open_mtm_sol": -0.0215
+   "open_mtm_sol": -0.02152
   },
   "note": "base_pass = hasil aturan dasar (B1-B5 + bundle) saat entry; hanya informasi, tidak dipakai untuk memfilter."
  },
