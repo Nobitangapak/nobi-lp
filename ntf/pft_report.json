@@ -15,13 +15,13 @@
    "bundle_scalp_cap": 10
   },
   "summary": {
-   "closed": 13,
-   "open": 1,
+   "closed": 14,
+   "open": 0,
    "wins": 5,
-   "wr_pct": 38.5,
-   "net_sol": -0.20788,
-   "bal_cash_sol": 2.74112,
-   "open_mtm_sol": -0.00702,
+   "wr_pct": 35.7,
+   "net_sol": -0.21833,
+   "bal_cash_sol": 2.78167,
+   "open_mtm_sol": 0.0,
    "go_live_ok": false
   },
   "by_mode": {
@@ -32,10 +32,10 @@
     "net_sol": -0.15814
    },
    "SCALP": {
-    "closed": 8,
+    "closed": 9,
     "wins": 3,
-    "wr_pct": 37.5,
-    "net_sol": -0.04974
+    "wr_pct": 33.3,
+    "net_sol": -0.06019
    }
   },
   "by_hour": {
@@ -46,26 +46,24 @@
     "net_sol": -0.10907
    },
    "offhour": {
-    "closed": 11,
+    "closed": 12,
     "wins": 5,
-    "wr_pct": 45.5,
-    "net_sol": -0.09881
+    "wr_pct": 41.7,
+    "net_sol": -0.10926
    }
   },
-  "open": [
+  "open": [],
+  "closed": [
    {
+    "time": "2026-12-02 20:32:42 WIB",
     "sym": "KVT",
     "ca": "GPNscy43JpcKGG4S9GkCFw2PtQcDF78VDG4krEqTceMA",
     "mode": "SCALP",
-    "size_sol": 0.05,
-    "entry_time": "2026-12-02 20:31:26 WIB",
-    "signal_time": "2026-12-02 20:30:00 WIB",
-    "mark_age_s": 7,
-    "pnl_pct_mark": -4.9,
-    "mtm_pnl_sol": -0.00702
-   }
-  ],
-  "closed": [
+    "pnl_sol": -0.010451,
+    "pnl_pct": -20.5,
+    "reason": "SL -10%",
+    "tag": "MATERI_SCALP|Wed|h20|offhour"
+   },
    {
     "time": "2026-12-02 19:59:46 WIB",
     "sym": "CKIT",
@@ -214,13 +212,13 @@
   "milestones": {
    "50": {
     "target": 50,
-    "done": 13,
-    "pct": 26.0
+    "done": 14,
+    "pct": 28.0
    },
    "100": {
     "target": 100,
-    "done": 13,
-    "pct": 13.0
+    "done": 14,
+    "pct": 14.0
    }
   },
   "retro": {
@@ -277,8 +275,8 @@
    "(b) B2 untuk quote non-SOL pada kurva = tidak diketahui -> tolak (bukan pelonggaran, lebih ketat); ambang likuiditas $4000 base tetap"
   ]
  },
- "updated": "2026-12-02 20:31:48 WIB",
- "updated_epoch": 1796218308,
+ "updated": "2026-12-02 20:34:49 WIB",
+ "updated_epoch": 1796218489,
  "label": "PAPER ONLY, aturan dasar OFF atas izin Nobita (t202u). Bukan trading nyata.",
  "lane": {
   "name": "pft_off",
