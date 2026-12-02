@@ -327,8 +327,8 @@
    "(b) B2 untuk quote non-SOL pada kurva = tidak diketahui -> tolak (bukan pelonggaran, lebih ketat); ambang likuiditas $4000 base tetap"
   ]
  },
- "updated": "2026-12-03 00:20:14 WIB",
- "updated_epoch": 1796232014,
+ "updated": "2026-12-03 00:20:16 WIB",
+ "updated_epoch": 1796232016,
  "label": "PAPER ONLY, aturan dasar OFF atas izin Nobita (t202u). Bukan trading nyata.",
  "lane": {
   "name": "pft_off",
@@ -336,7 +336,7 @@
   "alive": true,
   "pid": 274517,
   "supervisor_alive": true,
-  "newest_mark_age_s": 3
+  "newest_mark_age_s": 4
  },
  "config": {
   "size_sol": 0.1,
@@ -373,7 +373,7 @@
    "signal_time": "2026-12-03 00:15:00 WIB",
    "mark_px_sol": 2.115544472152951e-07,
    "mark_time": "2026-12-03 00:20:11 WIB",
-   "mark_age_s": 3,
+   "mark_age_s": 5,
    "pnl_pct_mark": 38.8,
    "peak_pct": 54.4,
    "mtm_pnl_sol": 0.02932
@@ -387,7 +387,7 @@
    "signal_time": "2026-12-03 00:15:00 WIB",
    "mark_px_sol": 7.655860349127181e-08,
    "mark_time": "2026-12-03 00:20:11 WIB",
-   "mark_age_s": 3,
+   "mark_age_s": 4,
    "pnl_pct_mark": -16.8,
    "peak_pct": 0.1,
    "mtm_pnl_sol": -0.02326
