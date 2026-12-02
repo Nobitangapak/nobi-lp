@@ -1,6 +1,6 @@
 {
  "label": "PAPER ONLY. Lane scale_mom: entri hanya jika kuotasi SOL, aktif >=11/15 menit, ret_pre15>=0; exit SL -50%, jual 50% di +50%, sisa trailing 30%, time stop 8 jam, aturan dasar OFF atas izin t202u. Hipotesis belum terbukti. Bukan trading nyata.",
- "updated": "2026-12-03 06:21:59 WIB",
+ "updated": "2026-12-03 06:27:28 WIB",
  "alive": true,
  "pid": 978350,
  "config": {
@@ -22,7 +22,7 @@
   "slippage_floor": 0.03,
   "priority_fee_sol": 0.001
  },
- "balance_sol": 4.5162,
+ "balance_sol": 4.4152,
  "summary": {
   "closed": 5,
   "target": 100,
@@ -50,26 +50,34 @@
   {
    "ca": "Btd66swtc91txbFcgaoSnsg5ueird2s8FPygFa7eDzVv",
    "sym": "뚝딱감자",
-   "age_min": 30,
-   "pct": 92.0,
+   "age_min": 36,
+   "pct": 72.9,
    "peak_pct": 126.2,
-   "mark_age_s": 2
-  },
-  {
-   "ca": "7o7rvSETpdDpVwPEPLUAUseS1pzMZL92yCe39JMppump",
-   "sym": "Doxxed",
-   "age_min": 4,
-   "pct": -13.0,
-   "peak_pct": -1.5,
-   "mark_age_s": 2
+   "mark_age_s": 5
   },
   {
    "ca": "2NKSnoNPoysEdBop4xpYZtkXTWXhPJYaVaRmKuRapump",
    "sym": "MoonMan",
-   "age_min": 10,
-   "pct": -23.9,
+   "age_min": 15,
+   "pct": -4.2,
    "peak_pct": 48.5,
-   "mark_age_s": 2
+   "mark_age_s": 5
+  },
+  {
+   "ca": "AzeZdSxF6g7BxDiemMmzKhfiSXXdoD3MALGqeJNR9Rrp",
+   "sym": "FWIP",
+   "age_min": 0,
+   "pct": -10.4,
+   "peak_pct": -2.9,
+   "mark_age_s": 5
+  },
+  {
+   "ca": "7o7rvSETpdDpVwPEPLUAUseS1pzMZL92yCe39JMppump",
+   "sym": "Doxxed",
+   "age_min": 9,
+   "pct": -11.0,
+   "peak_pct": 25.5,
+   "mark_age_s": 5
   }
  ],
  "closed": [
