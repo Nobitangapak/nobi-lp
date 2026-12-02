@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-02 08:30:39 WIB",
- "generated_ts": 1796175039,
+ "generated": "2026-12-02 09:29:41 WIB",
+ "generated_ts": 1796178581,
  "strategy": "nobitatradefinal",
  "mode": "PAPER_ONLY",
  "forward": {
@@ -8,36 +8,36 @@
   "lane": {
    "alive": true,
    "pid": 176008,
-   "log_age_s": 2,
-   "balance": 4.011309932617559,
-   "scans_total": 460,
+   "log_age_s": 3,
+   "balance": 3.8410770097350806,
+   "scans_total": 537,
    "first_scan": "2026-12-02 05:34:10 WIB",
    "open": [],
    "reasons_hour": {
-    "PRE mcap outside band": 558,
-    "S5 dev already sold": 183,
-    "PRE buySOL60 outside band": 43,
-    "cooldown/one trade per coin": 13,
-    "B4 liq (pre)": 5,
-    "PRE feed not from birth (fail-closed)": 4
+    "PRE mcap outside band": 4461,
+    "S5 dev already sold": 1337,
+    "PRE buySOL60 outside band": 199,
+    "cooldown/one trade per coin": 85,
+    "T1 on-chain dev holding >5%": 75,
+    "PRE feed not from birth (fail-closed)": 34
    }
   },
   "total": {
-   "n": 4,
-   "wr": 0.25,
-   "avg": -0.2471725,
-   "net": -0.98869,
-   "dd": 1.086925,
+   "n": 6,
+   "wr": 0.3333333333333333,
+   "avg": -0.19315383333333333,
+   "net": -1.158923,
+   "dd": 1.333907,
    "top": null
   },
-  "since_last_report": 1,
+  "since_last_report": 2,
   "blocks_complete": [],
   "block_in_progress": {
-   "n": 4,
-   "wr": 0.25,
-   "avg": -0.2471725,
-   "net": -0.98869,
-   "dd": 1.086925,
+   "n": 6,
+   "wr": 0.3333333333333333,
+   "avg": -0.19315383333333333,
+   "net": -1.158923,
+   "dd": 1.333907,
    "top": null
   },
   "pass_bar": {
@@ -70,13 +70,25 @@
     "time": "2026-12-02T07:59:30",
     "pnl": -0.36326,
     "reason": "SL -40%"
+   },
+   {
+    "time": "2026-12-02T08:50:15",
+    "pnl": -0.24698,
+    "reason": "SL -40%"
+   },
+   {
+    "time": "2026-12-02T08:52:09",
+    "pnl": 0.07675,
+    "reason": "TP +15%"
    }
   ],
   "equity": [
    0.09824,
    -0.19622,
    -0.62543,
-   -0.98869
+   -0.98869,
+   -1.23567,
+   -1.15892
   ]
  },
  "backtest": {
@@ -502,8 +514,8 @@
   ]
  },
  "state": {
-  "last_reported_trade_count": 3,
+  "last_reported_trade_count": 4,
   "last_reported_blocks": 0,
-  "marked_at": "2026-12-02 07:29:46 WIB"
+  "marked_at": "2026-12-02 08:30:42 WIB"
  }
 }
