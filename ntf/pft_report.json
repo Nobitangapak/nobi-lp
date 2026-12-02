@@ -256,15 +256,15 @@
    }
   ],
   "decisions": {
-   "REJECT": 614,
+   "REJECT": 622,
    "SCALP": 13,
    "NORMAL": 7
   },
   "rejects": {
    "MCAP": 11,
-   "GOLDEN": 565,
+   "GOLDEN": 572,
    "B2": 8,
-   "TIANG:": 7,
+   "TIANG:": 8,
    "B1": 10,
    "B5": 5,
    "T4": 1,
@@ -337,8 +337,8 @@
    "(b) B2 untuk quote non-SOL pada kurva = tidak diketahui -> tolak (bukan pelonggaran, lebih ketat); ambang likuiditas $4000 base tetap"
   ]
  },
- "updated": "2026-12-03 00:50:02 WIB",
- "updated_epoch": 1796233802,
+ "updated": "2026-12-03 00:56:00 WIB",
+ "updated_epoch": 1796234160,
  "label": "PAPER ONLY, aturan dasar OFF atas izin Nobita (t202u). Bukan trading nyata.",
  "lane": {
   "name": "pft_off",
@@ -346,7 +346,7 @@
   "alive": true,
   "pid": 274517,
   "supervisor_alive": true,
-  "newest_mark_age_s": 11
+  "newest_mark_age_s": 5
  },
  "config": {
   "size_sol": 0.1,
@@ -360,16 +360,16 @@
   "priority_fee_sol": 0.001
  },
  "summary": {
-  "closed": 82,
-  "open": 1,
+  "closed": 83,
+  "open": 2,
   "wins": 21,
-  "losses": 61,
-  "wr_pct": 25.6,
-  "net_sol": -1.23822,
-  "bal_cash_sol": 1.66079,
+  "losses": 62,
+  "wr_pct": 25.3,
+  "net_sol": -1.27524,
+  "bal_cash_sol": 1.52276,
   "start_balance_sol": 3.0,
-  "open_mtm_sol": -0.00735,
-  "avg_pnl_pct": -15.0,
+  "open_mtm_sol": -0.02739,
+  "avg_pnl_pct": -15.2,
   "best_trade_share": null,
   "go_live_ok": false
  },
@@ -381,15 +381,41 @@
    "entry_px_sol": 4.6095106058505476e-08,
    "base_pass": false,
    "signal_time": "2026-12-03 00:42:00 WIB",
-   "mark_px_sol": 4.6121883656509694e-08,
-   "mark_time": "2026-12-03 00:49:51 WIB",
-   "mark_age_s": 11,
-   "pnl_pct_mark": 0.1,
+   "mark_px_sol": 4.394842645223902e-08,
+   "mark_time": "2026-12-03 00:55:55 WIB",
+   "mark_age_s": 5,
+   "pnl_pct_mark": -4.7,
    "peak_pct": 0.3,
-   "mtm_pnl_sol": -0.00735
+   "mtm_pnl_sol": -0.01181
+  },
+  {
+   "sym": "TRENCH",
+   "ca": "ErveptMmcN3UUoFu6Vh6kRmtgstkxD9frTF5hrK6pump",
+   "entry_time": "2026-12-03 00:55:03 WIB",
+   "entry_px_sol": 1.993908023646305e-07,
+   "base_pass": true,
+   "signal_time": "2026-12-03 00:54:00 WIB",
+   "mark_px_sol": 1.8217107999445447e-07,
+   "mark_time": "2026-12-03 00:55:55 WIB",
+   "mark_age_s": 5,
+   "pnl_pct_mark": -8.6,
+   "peak_pct": -2.9,
+   "mtm_pnl_sol": -0.01558
   }
  ],
  "closed": [
+  {
+   "time": "2026-12-03 00:55:55 WIB",
+   "sym": "TIT",
+   "ca": "FcEgR6qoAVKtjUjV7JYgtaapXEiAHqFJhYWpJHRHjUc2",
+   "pnl_sol": -0.03702,
+   "pnl_pct": -36.7,
+   "reason": "SL -20%",
+   "base_pass": false,
+   "entry_time": "2026-12-03 00:55:09 WIB",
+   "hold_min": 0.8,
+   "signal_time": "2026-12-03 00:54:00"
+  },
   {
    "time": "2026-12-03 00:49:06 WIB",
    "sym": "GROKLET",
@@ -1457,7 +1483,8 @@
   -1.18911,
   -1.21691,
   -1.21127,
-  -1.23822
+  -1.23822,
+  -1.27524
  ],
  "compare": {
   "base_pass": {
@@ -1466,40 +1493,40 @@
    "wr_pct": 44.4,
    "net_sol": 0.12517,
    "avg_pnl_pct": 13.8,
-   "open": 0,
-   "open_mtm_sol": 0
+   "open": 1,
+   "open_mtm_sol": -0.01558
   },
   "base_fail": {
-   "closed": 73,
+   "closed": 74,
    "wins": 17,
-   "wr_pct": 23.3,
-   "net_sol": -1.36339,
-   "avg_pnl_pct": -18.5,
+   "wr_pct": 23.0,
+   "net_sol": -1.40041,
+   "avg_pnl_pct": -18.7,
    "open": 1,
-   "open_mtm_sol": -0.00735
+   "open_mtm_sol": -0.01181
   },
   "note": "base_pass = hasil aturan dasar (B1-B5 + bundle) saat entry; hanya informasi, tidak dipakai untuk memfilter."
  },
  "milestones": {
   "m50": {
    "target": 50,
-   "done": 82,
+   "done": 83,
    "pct": 100,
-   "wr_pct_so_far": 25.6,
-   "net_sol_so_far": -1.23822
+   "wr_pct_so_far": 25.3,
+   "net_sol_so_far": -1.27524
   },
   "m100": {
    "target": 100,
-   "done": 82,
-   "pct": 82.0,
-   "wr_pct_so_far": 25.6,
-   "net_sol_so_far": -1.23822
+   "done": 83,
+   "pct": 83.0,
+   "wr_pct_so_far": 25.3,
+   "net_sol_so_far": -1.27524
   }
  },
  "signals": {
-  "batches": 84,
-  "tokens_evaluated": 210,
-  "entered": 83,
+  "batches": 85,
+  "tokens_evaluated": 212,
+  "entered": 85,
   "not_entered": {
    "unknown liquidity (impact not computable)": 1,
    "DATA no market price (fail-closed)": 10,
