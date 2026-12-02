@@ -15,21 +15,21 @@
    "bundle_scalp_cap": 10
   },
   "summary": {
-   "closed": 12,
-   "open": 1,
+   "closed": 13,
+   "open": 0,
    "wins": 5,
-   "wr_pct": 41.7,
-   "net_sol": -0.15312,
-   "bal_cash_sol": 2.74588,
-   "open_mtm_sol": -0.01016,
+   "wr_pct": 38.5,
+   "net_sol": -0.20788,
+   "bal_cash_sol": 2.79212,
+   "open_mtm_sol": 0.0,
    "go_live_ok": false
   },
   "by_mode": {
    "NORMAL": {
-    "closed": 4,
+    "closed": 5,
     "wins": 2,
-    "wr_pct": 50.0,
-    "net_sol": -0.10337
+    "wr_pct": 40.0,
+    "net_sol": -0.15814
    },
    "SCALP": {
     "closed": 8,
@@ -46,26 +46,24 @@
     "net_sol": -0.10907
    },
    "offhour": {
-    "closed": 10,
+    "closed": 11,
     "wins": 5,
-    "wr_pct": 50.0,
-    "net_sol": -0.04405
+    "wr_pct": 45.5,
+    "net_sol": -0.09881
    }
   },
-  "open": [
+  "open": [],
+  "closed": [
    {
+    "time": "2026-12-02 19:59:46 WIB",
     "sym": "CKIT",
     "ca": "Gqr6EdyfKTxjVKGg2wMFEuWH4n45YtoFBWs5L4qupump",
     "mode": "NORMAL",
-    "size_sol": 0.1,
-    "entry_time": "2026-12-02 19:58:00 WIB",
-    "signal_time": "2026-12-02 19:57:00 WIB",
-    "mark_age_s": 12,
-    "pnl_pct_mark": -2.9,
-    "mtm_pnl_sol": -0.01016
-   }
-  ],
-  "closed": [
+    "pnl_sol": -0.054761,
+    "pnl_pct": -54.2,
+    "reason": "SL -20%",
+    "tag": "MATERI_NORMAL|Wed|h19|offhour"
+   },
    {
     "time": "2026-12-02 19:49:21 WIB",
     "sym": "ดุบ่",
@@ -203,13 +201,13 @@
   "milestones": {
    "50": {
     "target": 50,
-    "done": 12,
-    "pct": 24.0
+    "done": 13,
+    "pct": 26.0
    },
    "100": {
     "target": 100,
-    "done": 12,
-    "pct": 12.0
+    "done": 13,
+    "pct": 13.0
    }
   },
   "retro": {
@@ -266,8 +264,8 @@
    "(b) B2 untuk quote non-SOL pada kurva = tidak diketahui -> tolak (bukan pelonggaran, lebih ketat); ambang likuiditas $4000 base tetap"
   ]
  },
- "updated": "2026-12-02 19:58:13 WIB",
- "updated_epoch": 1796216293,
+ "updated": "2026-12-02 20:01:14 WIB",
+ "updated_epoch": 1796216474,
  "label": "PAPER ONLY, aturan dasar OFF atas izin Nobita (t202u). Bukan trading nyata.",
  "lane": {
   "name": "pft_off",
