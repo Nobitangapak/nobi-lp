@@ -286,16 +286,16 @@
    }
   ],
   "decisions": {
-   "REJECT": 884,
+   "REJECT": 893,
    "SCALP": 16,
    "NORMAL": 7
   },
   "rejects": {
    "MCAP": 17,
-   "GOLDEN": 793,
-   "B2": 22,
+   "GOLDEN": 799,
+   "B2": 24,
    "TIANG:": 11,
-   "B1": 23,
+   "B1": 24,
    "B5": 7,
    "T4": 1,
    "B4": 6,
@@ -367,8 +367,8 @@
    "(b) B2 untuk quote non-SOL pada kurva = tidak diketahui -> tolak (bukan pelonggaran, lebih ketat); ambang likuiditas $4000 base tetap"
   ]
  },
- "updated": "2026-12-03 04:44:22 WIB",
- "updated_epoch": 1796247862,
+ "updated": "2026-12-03 04:48:21 WIB",
+ "updated_epoch": 1796248101,
  "label": "PAPER ONLY, aturan dasar OFF atas izin Nobita (t202u). Bukan trading nyata.",
  "lane": {
   "name": "pft_off",
@@ -376,7 +376,7 @@
   "alive": true,
   "pid": 274517,
   "supervisor_alive": true,
-  "newest_mark_age_s": 12
+  "newest_mark_age_s": null
  },
  "config": {
   "size_sol": 0.1,
@@ -390,36 +390,33 @@
   "priority_fee_sol": 0.001
  },
  "summary": {
-  "closed": 122,
-  "open": 1,
+  "closed": 123,
+  "open": 0,
   "wins": 29,
-  "losses": 93,
-  "wr_pct": 23.8,
-  "net_sol": -1.92293,
-  "bal_cash_sol": 0.97608,
+  "losses": 94,
+  "wr_pct": 23.6,
+  "net_sol": -1.92335,
+  "bal_cash_sol": 1.07665,
   "start_balance_sol": 3.0,
-  "open_mtm_sol": -0.00056,
-  "avg_pnl_pct": -15.6,
+  "open_mtm_sol": 0.0,
+  "avg_pnl_pct": -15.5,
   "best_trade_share": null,
   "go_live_ok": false
  },
- "open": [
+ "open": [],
+ "closed": [
   {
+   "time": "2026-12-03 04:47:34 WIB",
    "sym": "MOTION",
    "ca": "DsWfGqkBQGHiHPqrkC297Ka85xod5BCvehDAzdRspump",
-   "entry_time": "2026-12-03 02:47:25 WIB",
-   "entry_px_sol": 3.036416184971098e-08,
+   "pnl_sol": -0.000422,
+   "pnl_pct": -0.4,
+   "reason": "time stop",
    "base_pass": false,
-   "signal_time": "2026-12-03 02:46:00 WIB",
-   "mark_px_sol": 3.256170687491285e-08,
-   "mark_time": "2026-12-03 04:44:10 WIB",
-   "mark_age_s": 12,
-   "pnl_pct_mark": 7.2,
-   "peak_pct": 10.4,
-   "mtm_pnl_sol": -0.00056
-  }
- ],
- "closed": [
+   "entry_time": "2026-12-03 02:47:25 WIB",
+   "hold_min": 120.2,
+   "signal_time": "2026-12-03 02:46:00"
+  },
   {
    "time": "2026-12-03 03:26:52 WIB",
    "sym": "Rocky",
@@ -1607,18 +1604,6 @@
    "entry_time": "2026-12-02 13:48:58 WIB",
    "hold_min": 10.7,
    "signal_time": "2026-12-02 13:48:00"
-  },
-  {
-   "time": "2026-12-02 13:32:27 WIB",
-   "sym": "DREW",
-   "ca": "EgzDGhNpoh5Nnv6421LY4mgXhddNqSsuYmh4es1ppump",
-   "pnl_sol": -0.08013,
-   "pnl_pct": -79.3,
-   "reason": "SL -20%",
-   "base_pass": false,
-   "entry_time": "2026-12-02 13:15:10 WIB",
-   "hold_min": 17.3,
-   "signal_time": "2026-12-02 13:14:00"
   }
  ],
  "equity_closed_cum_sol": [
@@ -1743,7 +1728,8 @@
   -1.88214,
   -1.90111,
   -1.91254,
-  -1.92293
+  -1.92293,
+  -1.92335
  ],
  "compare": {
   "base_pass": {
@@ -1756,41 +1742,41 @@
    "open_mtm_sol": 0
   },
   "base_fail": {
-   "closed": 111,
+   "closed": 112,
    "wins": 25,
-   "wr_pct": 22.5,
-   "net_sol": -1.98089,
-   "avg_pnl_pct": -17.7,
-   "open": 1,
-   "open_mtm_sol": -0.00056
+   "wr_pct": 22.3,
+   "net_sol": -1.98131,
+   "avg_pnl_pct": -17.5,
+   "open": 0,
+   "open_mtm_sol": 0
   },
   "note": "base_pass = hasil aturan dasar (B1-B5 + bundle) saat entry; hanya informasi, tidak dipakai untuk memfilter."
  },
  "milestones": {
   "m50": {
    "target": 50,
-   "done": 122,
+   "done": 123,
    "pct": 100,
-   "wr_pct_so_far": 23.8,
-   "net_sol_so_far": -1.92293
+   "wr_pct_so_far": 23.6,
+   "net_sol_so_far": -1.92335
   },
   "m100": {
    "target": 100,
-   "done": 122,
+   "done": 123,
    "pct": 100,
-   "wr_pct_so_far": 23.8,
-   "net_sol_so_far": -1.92293
+   "wr_pct_so_far": 23.6,
+   "net_sol_so_far": -1.92335
   }
  },
  "signals": {
-  "batches": 120,
-  "tokens_evaluated": 288,
+  "batches": 121,
+  "tokens_evaluated": 290,
   "entered": 123,
   "not_entered": {
    "unknown liquidity (impact not computable)": 1,
    "DATA no market price (fail-closed)": 10,
    "untradeable: modelled impact 177% > 25% for 0.1 SOL": 1,
-   "daily loss limit": 153
+   "daily loss limit": 155
   }
  },
  "notes": [
