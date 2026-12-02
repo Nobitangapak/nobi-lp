@@ -60,7 +60,7 @@
     "size_sol": 0.05,
     "entry_time": "2026-12-03 01:35:41 WIB",
     "signal_time": "2026-12-03 01:34:00 WIB",
-    "mark_age_s": 2,
+    "mark_age_s": 5,
     "pnl_pct_mark": 6.6,
     "mtm_pnl_sol": -0.00158
    }
@@ -359,8 +359,8 @@
    "(b) B2 untuk quote non-SOL pada kurva = tidak diketahui -> tolak (bukan pelonggaran, lebih ketat); ambang likuiditas $4000 base tetap"
   ]
  },
- "updated": "2026-12-03 01:39:59 WIB",
- "updated_epoch": 1796236799,
+ "updated": "2026-12-03 01:40:02 WIB",
+ "updated_epoch": 1796236802,
  "label": "PAPER ONLY, aturan dasar OFF atas izin Nobita (t202u). Bukan trading nyata.",
  "lane": {
   "name": "pft_off",
@@ -368,7 +368,7 @@
   "alive": true,
   "pid": 274517,
   "supervisor_alive": true,
-  "newest_mark_age_s": 9
+  "newest_mark_age_s": 12
  },
  "config": {
   "size_sol": 0.1,
@@ -405,7 +405,7 @@
    "signal_time": "2026-12-03 00:42:00 WIB",
    "mark_px_sol": 4.409306213429925e-08,
    "mark_time": "2026-12-03 01:39:50 WIB",
-   "mark_age_s": 10,
+   "mark_age_s": 13,
    "pnl_pct_mark": -4.3,
    "peak_pct": 0.3,
    "mtm_pnl_sol": -0.01152
@@ -419,7 +419,7 @@
    "signal_time": "2026-12-03 01:01:00 WIB",
    "mark_px_sol": 2.911674561159097e-08,
    "mark_time": "2026-12-03 01:39:50 WIB",
-   "mark_age_s": 10,
+   "mark_age_s": 13,
    "pnl_pct_mark": -2.4,
    "peak_pct": -2.4,
    "mtm_pnl_sol": -0.00967
@@ -433,7 +433,7 @@
    "signal_time": "2026-12-03 01:17:00 WIB",
    "mark_px_sol": 3.5957091111730285e-08,
    "mark_time": "2026-12-03 01:39:50 WIB",
-   "mark_age_s": 10,
+   "mark_age_s": 13,
    "pnl_pct_mark": 7.2,
    "peak_pct": 10.6,
    "mtm_pnl_sol": -0.00056
@@ -447,7 +447,7 @@
    "signal_time": "2026-12-03 01:17:00 WIB",
    "mark_px_sol": 2.946503204235163e-08,
    "mark_time": "2026-12-03 01:39:50 WIB",
-   "mark_age_s": 10,
+   "mark_age_s": 13,
    "pnl_pct_mark": -4.2,
    "peak_pct": -2.9,
    "mtm_pnl_sol": -0.01141
@@ -461,7 +461,7 @@
    "signal_time": "2026-12-03 01:17:00 WIB",
    "mark_px_sol": 4.2853162440791306e-08,
    "mark_time": "2026-12-03 01:39:50 WIB",
-   "mark_age_s": 10,
+   "mark_age_s": 13,
    "pnl_pct_mark": -11.3,
    "peak_pct": -2.9,
    "mtm_pnl_sol": -0.01806
@@ -475,7 +475,7 @@
    "signal_time": "2026-12-03 01:26:00 WIB",
    "mark_px_sol": 3.0886040679855115e-08,
    "mark_time": "2026-12-03 01:39:50 WIB",
-   "mark_age_s": 10,
+   "mark_age_s": 12,
    "pnl_pct_mark": -3.1,
    "peak_pct": -2.8,
    "mtm_pnl_sol": -0.0103
@@ -489,7 +489,7 @@
    "signal_time": "2026-12-03 01:26:00 WIB",
    "mark_px_sol": 2.8085817776539423e-08,
    "mark_time": "2026-12-03 01:39:50 WIB",
-   "mark_age_s": 10,
+   "mark_age_s": 12,
    "pnl_pct_mark": -2.6,
    "peak_pct": -2.6,
    "mtm_pnl_sol": -0.00988
@@ -503,7 +503,7 @@
    "signal_time": "2026-12-03 01:34:00 WIB",
    "mark_px_sol": 2.964614098634717e-07,
    "mark_time": "2026-12-03 01:39:50 WIB",
-   "mark_age_s": 9,
+   "mark_age_s": 12,
    "pnl_pct_mark": 43.6,
    "peak_pct": 43.6,
    "mtm_pnl_sol": 0.03383
@@ -517,7 +517,7 @@
    "signal_time": "2026-12-03 01:34:00 WIB",
    "mark_px_sol": 5.353859013652828e-07,
    "mark_time": "2026-12-03 01:39:50 WIB",
-   "mark_age_s": 9,
+   "mark_age_s": 12,
    "pnl_pct_mark": 6.6,
    "peak_pct": 8.7,
    "mtm_pnl_sol": -0.00118
