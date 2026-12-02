@@ -671,3 +671,103 @@ camera.position.copy(ROOMS[room].t.clone().add(fitOffset(ROOMS[room].off)).multi
 drawWall(0); drawBoard(); renderChips();
 renderer.setAnimationLoop(tick);
 setTimeout(() => { $('load').style.opacity = 0; setTimeout(() => $('load').remove(), 700); }, 400);
+
+/* ===== Rick /pft · PAPER LIVE: papan visual hidup (tambahan; data-only, tanpa rahasia) ===== */
+const RV = { d: null, src: '–', fetchedAt: 0, lastOk: 0, err: false };
+const RV_PAGES = 'rick_monitor.json', RV_RAW = 'https://raw.githubusercontent.com/Nobitangapak/nobi-lp/main/rick_monitor.json';
+const rvAge = () => RV.d ? Math.max(0, Date.now() / 1000 - (RV.d.updated_epoch || 0)) : null;
+const rvState = () => { const a = rvAge(); return a == null ? { c: '#8d92b8', t: 'MEMUAT…', k: 'wait' } : a <= 60 ? { c: '#3ee6a0', t: 'LIVE', k: 'live' } : a <= 180 ? { c: '#ffbf3c', t: 'LAMBAT', k: 'slow' } : { c: '#ff5f6d', t: 'TERTUNDA', k: 'stale' }; };
+const rvAgo = (s) => s == null ? '–' : s < 90 ? Math.round(s) + ' dtk' : Math.round(s / 60) + ' mnt';
+const rvMc = (v) => v == null ? '–' : v >= 1e6 ? '$' + (v / 1e6).toFixed(1) + 'M' : v >= 1000 ? '$' + (v / 1000).toFixed(1) + 'k' : '$' + v;
+const rvPct = (v, d = 1) => v == null ? '–' : (v > 0 ? '+' : '') + Number(v).toFixed(d) + '%';
+const rvHm = (t) => (t || '').slice(11, 16) || '–';
+const rvCol = (v) => v == null ? '#8d92b8' : v > 0 ? '#3ee6a0' : v < 0 ? '#ff5f6d' : '#c9ccef';
+async function rvFetch(url) { const r = await fetch(url + '?t=' + Date.now() + Math.floor(Math.random() * 1e4), { cache: 'no-store' }); if (!r.ok) throw new Error(r.status); return r.json(); }
+async function rvLoad() {
+  const t0 = Date.now();
+  const res = await Promise.allSettled([rvFetch(RV_PAGES), rvFetch(RV_RAW)]);
+  const cands = [['pages', res[0]], ['raw', res[1]]].filter(([, x]) => x.status === 'fulfilled' && x.value && x.value.updated_epoch).map(([s, x]) => [s, x.value]);
+  RV.fetchedAt = Date.now();
+  if (!cands.length) { RV.err = true; rvRedraw(); return; }
+  cands.sort((a, b) => b[1].updated_epoch - a[1].updated_epoch);
+  if (!RV.d || cands[0][1].updated_epoch >= RV.d.updated_epoch) { RV.d = cands[0][1]; RV.src = cands[0][0]; }
+  RV.err = false; RV.lastOk = Date.now(); RV.ms = Date.now() - t0; rvRedraw();
+}
+function rvPulse(g, x, y, t, col) { const r = 5 + (Math.sin(t / 250) + 1) * 2.2; g.fillStyle = col + '44'; g.beginPath(); g.arc(x, y, r + 4, 0, 7); g.fill(); g.fillStyle = col; g.beginPath(); g.arc(x, y, 5, 0, 7); g.fill(); }
+function rvBar(g, x, y, w, h, o, tp, sl, t) {
+  const lo = sl, hi = tp, X = (v) => x + w * (Math.max(lo, Math.min(hi, v)) - lo) / (hi - lo), z = X(0);
+  g.fillStyle = '#171a33'; rr(g, x, y, w, h, h / 2); g.fill();
+  const v = o.pct == null ? 0 : o.pct; const a = Math.min(z, X(v)), b = Math.max(z, X(v));
+  if (b - a > 0.5) { const gr = g.createLinearGradient(a, 0, b, 0); const c = v >= 0 ? ['#1f9d6a', '#3ee6a0'] : ['#ff5f6d', '#a8283a']; gr.addColorStop(0, c[0]); gr.addColorStop(1, c[1]); g.fillStyle = gr; rr(g, a, y, b - a, h, Math.min(h / 2, (b - a) / 2)); g.fill(); }
+  g.fillStyle = '#ffffff55'; g.fillRect(z - 0.5, y - 2, 1, h + 4);
+  if (o.peak_pct != null && o.peak_pct > 0) { const px = X(o.peak_pct); g.fillStyle = '#ffe14a'; g.beginPath(); g.moveTo(px, y - 3); g.lineTo(px - 3.5, y - 8); g.lineTo(px + 3.5, y - 8); g.closePath(); g.fill(); g.fillRect(px - 0.75, y - 3, 1.5, h + 6); }
+}
+function rvTag(g, x, y, txt, col) { g.font = '800 10px system-ui'; const w = g.measureText(txt).width + 12; g.fillStyle = col + '30'; rr(g, x, y, w, 16, 8); g.fill(); g.strokeStyle = col + '90'; g.lineWidth = 1; rr(g, x, y, w, 16, 8); g.stroke(); g.fillStyle = col; g.textBaseline = 'middle'; g.fillText(txt, x + 6, y + 8.5); g.textBaseline = 'alphabetic'; return w; }
+const rvTagCol = (s) => s === 'TP' ? '#3ee6a0' : s === 'SL' ? '#ff5f6d' : s === 'Trailing' ? '#38d6ff' : '#ffbf3c';
+function rvDraw(g, W, H, t, c) { // papan panel (tinggi dinamis)
+  const d = RV.d, st = rvState(), age = rvAge(); g.clearRect(0, 0, W, H);
+  const bg = g.createLinearGradient(0, 0, W, H); bg.addColorStop(0, '#0d1230'); bg.addColorStop(1, '#14102a'); g.fillStyle = bg; rr(g, 0, 0, W, H, 16); g.fill();
+  g.strokeStyle = st.c + '66'; g.lineWidth = 1.5; rr(g, 0.75, 0.75, W - 1.5, H - 1.5, 16); g.stroke();
+  g.fillStyle = '#ffd84a'; g.font = '900 16px system-ui'; g.fillText('RICK /pft · PAPER LIVE', 14, 28);
+  rvPulse(g, W - 112, 23, t, st.c); g.fillStyle = st.c; g.font = '800 12px system-ui'; g.textAlign = 'right'; g.fillText(st.t + ' · ' + (age == null ? '…' : rvAgo(age)), W - 14, 27); g.textAlign = 'left';
+  g.fillStyle = '#ffbf3c'; rr(g, 14, 38, 150, 16, 8); g.fill(); g.fillStyle = '#1a1000'; g.font = '800 10px system-ui'; g.fillText('PAPER · BUKAN TRADE LIVE', 22, 50);
+  if (!d) { g.fillStyle = '#c9ccef'; g.font = '700 14px system-ui'; g.fillText(RV.err ? 'Gagal memuat data, mencoba lagi…' : 'Memuat data real-time…', 14, 90); return; }
+  const m = d.summary || {}; let y = 66;
+  const tiles = [['Terbuka', m.open, '#38d6ff'], ['Ditutup', m.closed, '#c9ccef'], ['Menang', m.wins, '#3ee6a0'], ['Win rate', m.wr_pct == null ? '–' : m.wr_pct.toFixed(1) + '%', m.wr_pct >= 50 ? '#3ee6a0' : '#ff9f43'], ['Rata² PnL', rvPct(m.avg_pnl_pct), rvCol(m.avg_pnl_pct)], ['Net SOL', (m.net_sol > 0 ? '+' : '') + (m.net_sol ?? 0).toFixed(4), rvCol(m.net_sol)]];
+  const tw = (W - 28 - 12) / 3; tiles.forEach((tl, i) => { const x = 14 + (i % 3) * (tw + 6), yy = y + Math.floor(i / 3) * 52; g.fillStyle = '#ffffff0d'; rr(g, x, yy, tw, 46, 10); g.fill(); g.fillStyle = '#9aa0d0'; g.font = '600 10px system-ui'; g.fillText(tl[0], x + 9, yy + 16); g.fillStyle = tl[2]; g.font = '900 18px system-ui'; g.fillText(String(tl[1] ?? '–'), x + 9, yy + 37); });
+  y += 108;
+  (d.lanes || []).forEach((l) => { g.fillStyle = '#9aa0d0'; g.font = '600 10.5px system-ui'; g.fillText(`${l.label.replace(/ \(.*\)/, '')}: ${l.open} buka · ${l.closed} tutup · WR ${l.wr_pct == null ? '–' : l.wr_pct + '%'} · ${l.net_sol > 0 ? '+' : ''}${l.net_sol} SOL`, 14, y); y += 15; });
+  y += 8; g.fillStyle = '#ffffff'; g.font = '800 13px system-ui'; g.fillText('POSISI TERBUKA (' + (d.open || []).length + ')', 14, y); g.fillStyle = '#ffe14a'; g.font = '600 10px system-ui'; g.textAlign = 'right'; g.fillText('▲ = puncak · garis putih = 0%', W - 14, y); g.textAlign = 'left'; y += 12;
+  const op = d.open || [];
+  if (!op.length) { g.fillStyle = '#8d92b8'; g.font = '600 12px system-ui'; g.fillText('Tidak ada posisi terbuka sekarang.', 14, y + 18); y += 34; }
+  op.forEach((o) => {
+    const tp = 100, sl = o.lane === 'pft_off' ? -20 : -50, ma = o.mark_age_s == null ? null : o.mark_age_s + (age || 0), mcol = ma == null ? '#ff5f6d' : ma > 180 ? '#ff5f6d' : ma > 60 ? '#ffbf3c' : '#6f76a8';
+    g.fillStyle = '#fff'; g.font = '800 14px system-ui'; g.fillText((o.sym || '?').slice(0, 14), 14, y + 16); const sw = g.measureText((o.sym || '?').slice(0, 14)).width; g.fillStyle = '#6f76a8'; g.font = '500 10px system-ui'; g.fillText(o.ca || '', 20 + sw, y + 16);
+    g.fillStyle = rvCol(o.pct); g.font = '900 17px system-ui'; g.textAlign = 'right'; g.fillText(rvPct(o.pct), W - 14, y + 17); g.textAlign = 'left';
+    rvBar(g, 14, y + 29, W - 28, 11, o, tp, sl, t);
+    g.fillStyle = '#6f76a8'; g.font = '500 9.5px system-ui'; g.fillText(`SL ${sl}%`, 14, y + 53); g.textAlign = 'right'; g.fillText(`TP +${tp}%`, W - 14, y + 53); g.textAlign = 'center';
+    g.fillStyle = '#9aa0d0'; g.fillText(`masuk ${rvHm(o.entry)} · mcap ${rvMc(o.mcap)} · puncak ${rvPct(o.peak_pct)}`, W / 2, y + 53); g.textAlign = 'left';
+    g.fillStyle = mcol; g.font = '600 9.5px system-ui'; g.fillText('harga terakhir ' + (ma == null ? 'tidak ada' : rvAgo(ma) + ' lalu'), 14, y + 66); y += 76; });
+  y += 2; g.fillStyle = '#fff'; g.font = '800 13px system-ui'; g.fillText('TERAKHIR DITUTUP', 14, y); y += 8;
+  (d.closed || []).slice(0, 8).forEach((o) => { const yy = y + 12; g.fillStyle = '#ffffff08'; rr(g, 14, y, W - 28, 28, 8); g.fill(); g.fillStyle = '#fff'; g.font = '700 12.5px system-ui'; g.fillText((o.sym || '?').slice(0, 12), 22, yy + 5); rvTag(g, 112, y + 6, o.status === 'Time stop' ? 'TIME' : (o.status || '?').toUpperCase(), rvTagCol(o.status));
+    g.fillStyle = '#6f76a8'; g.font = '500 10px system-ui'; g.fillText((o.lane === 'pft_off' ? '/pft' : 'quick100') + ' · ' + rvHm(o.exit), 170, yy + 4); g.fillStyle = rvCol(o.pnl_pct); g.font = '900 13px system-ui'; g.textAlign = 'right'; g.fillText(rvPct(o.pnl_pct), W - 22, yy + 5); g.textAlign = 'left'; y += 32; });
+  y += 6; g.fillStyle = '#6f76a8'; g.font = '500 9.5px system-ui'; g.fillText('Ledger paper Nobitradememe (sinyal /pft bot Rick) · feed ' + RV.src, 14, y + 4); g.fillText('Data ' + (d.updated || '–') + ' · simulasi, bukan uang sungguhan · cek tiap 15 dtk', 14, y + 18);
+}
+function rvHeight(d) { if (!d) return 100; return 66 + 108 + (d.lanes || []).length * 15 + 8 + 12 + Math.max(1, (d.open || []).length) * 76 + 2 + 8 + Math.min(8, (d.closed || []).length) * 32 + 6 + 30; }
+const rvCard = document.createElement('div'); rvCard.className = 'card'; rvCard.id = 'rickviz'; rvCard.style.cssText = 'display:none;margin-bottom:12px;padding:8px';
+const rvCv = document.createElement('canvas'); rvCv.style.cssText = 'display:block;width:100%'; rvCard.appendChild(rvCv);
+{ const anchor = document.querySelector('.stats'); if (anchor && anchor.parentNode) anchor.parentNode.insertBefore(rvCard, anchor); }
+const RV_W = 340;
+function rvPaint(t) { const H = rvHeight(RV.d), dpr = Math.max(2, Math.min(3, window.devicePixelRatio || 2)); if (rvCv.width !== RV_W * dpr || rvCv.height !== H * dpr) { rvCv.width = RV_W * dpr; rvCv.height = H * dpr; } const g = rvCv.getContext('2d'); g.setTransform(dpr, 0, 0, dpr, 0, 0); rvDraw(g, RV_W, H, t); }
+// papan 3D di dinding kanan Ruang Trading Meme
+const rvBoard = canvasTex(1024, 512);
+{ const rvG = new THREE.Group(); rvG.position.set(15.1, 0, 3.9);
+  rvG.add(box(3.5, 1.8, 0.1, std('#101225', 0.3, 0.4), 0, 1.25, 0)); rvG.add(box(0.1, 0.45, 0.1, std('#101225'), -1.3, 0.22, -0.1)); rvG.add(box(0.1, 0.45, 0.1, std('#101225'), 1.3, 0.22, -0.1));
+  const m = new THREE.Mesh(new THREE.PlaneGeometry(3.4, 1.7), new THREE.MeshBasicMaterial({ map: rvBoard.t, toneMapped: false })); m.position.set(0, 1.25, 0.06); rvG.add(m); rvG.rotation.x = -0.22; office.add(rvG); }
+function rvDrawBoard(t) {
+  const g = rvBoard.g, W = 1024, H = 512, d = RV.d, st = rvState(), age = rvAge();
+  const bg = g.createLinearGradient(0, 0, W, H); bg.addColorStop(0, '#0d1230'); bg.addColorStop(1, '#1a0f2e'); g.fillStyle = bg; g.fillRect(0, 0, W, H);
+  g.strokeStyle = 'rgba(120,140,255,.10)'; g.lineWidth = 1; for (let x = 0; x < W; x += 40) { g.beginPath(); g.moveTo(x, 0); g.lineTo(x, H); g.stroke(); }
+  g.fillStyle = '#ffd84a'; g.font = '900 40px system-ui'; g.fillText('RICK /pft · PAPER LIVE', 28, 54);
+  rvPulse(g, W - 250, 40, t, st.c); g.fillStyle = st.c; g.font = '800 26px system-ui'; g.textAlign = 'right'; g.fillText(st.t + ' · ' + (age == null ? '…' : rvAgo(age)), W - 28, 50); g.textAlign = 'left';
+  if (!d) { g.fillStyle = '#c9ccef'; g.font = '700 34px system-ui'; g.fillText('Memuat…', 28, 140); rvBoard.t.needsUpdate = true; return; }
+  const m = d.summary || {}; g.font = '800 25px system-ui';
+  [['Buka ' + m.open, '#38d6ff'], ['Tutup ' + m.closed, '#c9ccef'], ['Menang ' + m.wins, '#3ee6a0'], ['WR ' + (m.wr_pct ?? '–') + '%', '#ff9f43'], [rvPct(m.avg_pnl_pct) + '/tr', rvCol(m.avg_pnl_pct)], [(m.net_sol > 0 ? '+' : '') + (m.net_sol ?? 0).toFixed(2) + ' SOL', rvCol(m.net_sol)]].reduce((x, [tx, c]) => { g.fillStyle = c; g.fillText(tx, x, 104); return x + g.measureText(tx).width + 20; }, 28);
+  const op = (d.open || []).slice(0, 7), rowH = 44, y0 = 128, lo = -50, hi = 100;
+  op.forEach((o, i) => { const y = y0 + i * rowH; g.fillStyle = '#fff'; g.font = '800 24px system-ui'; g.fillText((o.sym || '?').slice(0, 9), 28, y + 28);
+    const bx = 220, bw = 560, X = (v) => bx + bw * (Math.max(lo, Math.min(hi, v)) - lo) / (hi - lo), z = X(0), v = o.pct == null ? 0 : o.pct;
+    g.fillStyle = '#171a33'; rr(g, bx, y + 8, bw, 22, 11); g.fill(); const a = Math.min(z, X(v)), b = Math.max(z, X(v)); g.fillStyle = v >= 0 ? '#3ee6a0' : '#ff5f6d'; if (b - a > 1) { rr(g, a, y + 8, b - a, 22, Math.min(11, (b - a) / 2)); g.fill(); }
+    g.fillStyle = '#ffffff66'; g.fillRect(z - 1, y + 4, 2, 30); if (o.peak_pct > 0) { const px = X(o.peak_pct); g.fillStyle = '#ffe14a'; g.fillRect(px - 2, y + 2, 4, 34); }
+    g.fillStyle = rvCol(o.pct); g.font = '900 26px system-ui'; g.textAlign = 'right'; g.fillText(rvPct(o.pct), W - 28, y + 29); g.textAlign = 'left';
+    const ma = o.mark_age_s == null ? null : o.mark_age_s + (age || 0); g.fillStyle = ma == null || ma > 180 ? '#ff5f6d' : ma > 60 ? '#ffbf3c' : '#6f76a8'; g.font = '600 15px system-ui'; g.fillText(ma == null ? '–' : rvAgo(ma), 142, y + 28); });
+  if ((d.open || []).length > 7) { g.fillStyle = '#8d92b8'; g.font = '600 18px system-ui'; g.fillText('+' + ((d.open || []).length - 7) + ' posisi lain (lihat panel)', 28, y0 + 7 * rowH + 18); }
+  if (!op.length) { g.fillStyle = '#8d92b8'; g.font = '700 28px system-ui'; g.fillText('Tidak ada posisi terbuka', 28, 190); }
+  g.fillStyle = '#ffbf3c'; rr(g, W - 330, H - 52, 302, 34, 17); g.fill(); g.fillStyle = '#1a1000'; g.font = '900 20px system-ui'; g.fillText('PAPER · BUKAN TRADE LIVE', W - 316, H - 28);
+  g.fillStyle = '#6f76a8'; g.font = '600 18px system-ui'; g.fillText('Terakhir tutup: ' + ((d.closed || [])[0] ? d.closed[0].sym + ' ' + rvPct(d.closed[0].pnl_pct) + ' ' + d.closed[0].status : '–'), 28, H - 28);
+  rvBoard.t.needsUpdate = true;
+}
+let rvShown = null;
+function rvRedraw() { const t = performance.now(); const on = MEME || room === 'meme'; if (on !== rvShown) { rvShown = on; rvCard.style.display = on ? 'block' : 'none'; } if (on) rvPaint(t); rvDrawBoard(t); }
+['r-lp', 'r-tr', 'r-meme'].forEach((id) => { const b = $(id); b && b.addEventListener('click', () => setTimeout(rvRedraw, 50)); });
+rvLoad(); setInterval(() => { if (!document.hidden) rvLoad(); }, 15000); setInterval(() => { if (!document.hidden) rvRedraw(); }, 1000);
+document.addEventListener('visibilitychange', () => { if (!document.hidden) rvLoad(); });
