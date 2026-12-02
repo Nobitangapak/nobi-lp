@@ -106,13 +106,13 @@
    }
   ],
   "decisions": {
-   "REJECT": 67,
+   "REJECT": 74,
    "SCALP": 2,
    "NORMAL": 3
   },
   "rejects": {
    "MCAP": 5,
-   "GOLDEN": 60,
+   "GOLDEN": 67,
    "B2": 1,
    "TIANG:": 1
   },
@@ -182,8 +182,8 @@
    "(b) B2 untuk quote non-SOL pada kurva = tidak diketahui -> tolak (bukan pelonggaran, lebih ketat); ambang likuiditas $4000 base tetap"
   ]
  },
- "updated": "2026-12-02 15:33:35 WIB",
- "updated_epoch": 1796200415,
+ "updated": "2026-12-02 15:39:32 WIB",
+ "updated_epoch": 1796200772,
  "label": "PAPER ONLY, aturan dasar OFF atas izin Nobita (t202u). Bukan trading nyata.",
  "lane": {
   "name": "pft_off",
@@ -191,7 +191,7 @@
   "alive": true,
   "pid": 274517,
   "supervisor_alive": true,
-  "newest_mark_age_s": 0
+  "newest_mark_age_s": 28
  },
  "config": {
   "size_sol": 0.1,
@@ -206,14 +206,14 @@
  },
  "summary": {
   "closed": 43,
-  "open": 4,
+  "open": 5,
   "wins": 12,
   "losses": 31,
   "wr_pct": 27.9,
   "net_sol": -0.50301,
-  "bal_cash_sol": 2.09299,
+  "bal_cash_sol": 1.99199,
   "start_balance_sol": 3.0,
-  "open_mtm_sol": -0.05046,
+  "open_mtm_sol": -0.01697,
   "avg_pnl_pct": -11.6,
   "best_trade_share": null,
   "go_live_ok": false
@@ -226,12 +226,12 @@
    "entry_px_sol": 3.040558860146631e-08,
    "base_pass": false,
    "signal_time": "2026-12-02 13:48:00 WIB",
-   "mark_px_sol": 2.851487851487851e-08,
-   "mark_time": "2026-12-02 15:33:33 WIB",
-   "mark_age_s": 2,
-   "pnl_pct_mark": -6.2,
+   "mark_px_sol": 2.856166256494394e-08,
+   "mark_time": "2026-12-02 15:39:04 WIB",
+   "mark_age_s": 28,
+   "pnl_pct_mark": -6.1,
    "peak_pct": -2.9,
-   "mtm_pnl_sol": -0.01329
+   "mtm_pnl_sol": -0.01315
   },
   {
    "sym": "DIBBLER",
@@ -240,12 +240,12 @@
    "entry_px_sol": 4.423845728504285e-08,
    "base_pass": false,
    "signal_time": "2026-12-02 14:17:00 WIB",
-   "mark_px_sol": 4.180999180999181e-08,
-   "mark_time": "2026-12-02 15:33:35 WIB",
-   "mark_age_s": 0,
-   "pnl_pct_mark": -5.5,
+   "mark_px_sol": 4.18785890073831e-08,
+   "mark_time": "2026-12-02 15:39:04 WIB",
+   "mark_age_s": 28,
+   "pnl_pct_mark": -5.3,
    "peak_pct": 5.0,
-   "mtm_pnl_sol": -0.0126
+   "mtm_pnl_sol": -0.01246
   },
   {
    "sym": "JELLYKIT",
@@ -254,12 +254,12 @@
    "entry_px_sol": 3.306155329110438e-08,
    "base_pass": false,
    "signal_time": "2026-12-02 14:48:00 WIB",
-   "mark_px_sol": 3.266448266448266e-08,
-   "mark_time": "2026-12-02 15:33:35 WIB",
-   "mark_age_s": 0,
-   "pnl_pct_mark": -1.2,
-   "peak_pct": 10.0,
-   "mtm_pnl_sol": -0.00855
+   "mark_px_sol": 4.4216570959803115e-08,
+   "mark_time": "2026-12-02 15:39:04 WIB",
+   "mark_age_s": 28,
+   "pnl_pct_mark": 33.7,
+   "peak_pct": 33.7,
+   "mtm_pnl_sol": 0.02451
   },
   {
    "sym": "krooby",
@@ -268,12 +268,24 @@
    "entry_px_sol": 3.682015973561002e-08,
    "base_pass": false,
    "signal_time": "2026-12-02 14:48:00 WIB",
-   "mark_px_sol": 3.346983346983347e-08,
-   "mark_time": "2026-12-02 15:33:35 WIB",
-   "mark_age_s": 0,
-   "pnl_pct_mark": -9.1,
+   "mark_px_sol": 3.352474706043205e-08,
+   "mark_time": "2026-12-02 15:39:04 WIB",
+   "mark_age_s": 28,
+   "pnl_pct_mark": -9.0,
    "peak_pct": -2.9,
-   "mtm_pnl_sol": -0.01602
+   "mtm_pnl_sol": -0.01588
+  },
+  {
+   "sym": "QBot",
+   "ca": "5qtrFdnrzGAX9Aah5CjYBcQZN5iRg6zuFC5JWRKMpump",
+   "entry_time": "2026-12-02 15:39:32 WIB",
+   "entry_px_sol": 9.319852337981953e-08,
+   "base_pass": false,
+   "signal_time": "2026-12-02 15:38:00 WIB",
+   "mark_px_sol": null,
+   "pnl_pct_mark": null,
+   "mtm_pnl_sol": null,
+   "note": "belum ada mark"
   }
  ],
  "closed": [
@@ -855,8 +867,8 @@
    "wr_pct": 27.0,
    "net_sol": -0.60393,
    "avg_pnl_pct": -16.2,
-   "open": 4,
-   "open_mtm_sol": -0.05046
+   "open": 5,
+   "open_mtm_sol": -0.01698
   },
   "note": "base_pass = hasil aturan dasar (B1-B5 + bundle) saat entry; hanya informasi, tidak dipakai untuk memfilter."
  },
@@ -877,9 +889,9 @@
   }
  },
  "signals": {
-  "batches": 15,
-  "tokens_evaluated": 51,
-  "entered": 47,
+  "batches": 16,
+  "tokens_evaluated": 52,
+  "entered": 48,
   "not_entered": {
    "unknown liquidity (impact not computable)": 1,
    "DATA no market price (fail-closed)": 2,
