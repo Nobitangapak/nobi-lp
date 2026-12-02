@@ -1,6 +1,6 @@
 {
  "label": "PAPER ONLY. Lane filter_rick: entri HANYA jika lolos filter data (kuotasi SOL, top10<=20%, >=14/15 menit aktif), TP +100%, SL -50%, time stop 8 jam, aturan dasar OFF atas izin t202u. Hipotesis belum terbukti. Bukan trading nyata.",
- "updated": "2026-12-03 03:51:03 WIB",
+ "updated": "2026-12-03 04:12:13 WIB",
  "alive": true,
  "pid": 652519,
  "config": {
@@ -14,7 +14,7 @@
   "slippage_floor": 0.03,
   "priority_fee_sol": 0.001
  },
- "balance_sol": 4.7317,
+ "balance_sol": 4.6307,
  "summary": {
   "closed": 7,
   "target": 100,
@@ -41,10 +41,18 @@
   {
    "ca": "BLnVujy7YkktEoHVHyfE1VLuBJczptzrDUwXKevQpump",
    "sym": "slopanion",
-   "age_min": 255,
-   "pct": -42.0,
+   "age_min": 276,
+   "pct": -41.7,
    "peak_pct": -2.9,
-   "mark_age_s": 7
+   "mark_age_s": 18
+  },
+  {
+   "ca": "BbnBjP2YeNdh8aQ1jecV2w98xsNW31KRE53r9jaspump",
+   "sym": "chicken",
+   "age_min": 0,
+   "pct": null,
+   "peak_pct": -2.9,
+   "mark_age_s": null
   }
  ],
  "closed": [
