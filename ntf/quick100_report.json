@@ -1,6 +1,6 @@
 {
  "label": "PAPER ONLY. Lane quick100: entri langsung saat sinyal /pft, TP +100%, SL -50% (t226u), time stop 8 jam, aturan dasar OFF atas izin t202u. Bukan trading nyata.",
- "updated": "2026-12-03 06:51:49 WIB",
+ "updated": "2026-12-03 06:54:51 WIB",
  "alive": true,
  "pid": 596014,
  "config": {
@@ -39,17 +39,9 @@
  },
  "open": [
   {
-   "ca": "3R4onML8ReVBgNBPCp5cxK4Rqo5hBEPNS1JtfdNtpump",
-   "sym": "TRUMP",
-   "age_min": 350,
-   "pct": -0.1,
-   "peak_pct": 4.2,
-   "mark_age_s": 7
-  },
-  {
    "ca": "9f4mG6aMKEdjSYmPhYPvnpT2VbXowYavzf8oR3sypump",
    "sym": "VALERIE",
-   "age_min": 186,
+   "age_min": 189,
    "pct": -0.1,
    "peak_pct": -0.0,
    "mark_age_s": 7
@@ -57,7 +49,7 @@
   {
    "ca": "9FgyFB9Z7KeDLYB2nDtdMWBsj51Ga4gXYUsqD7uNpump",
    "sym": "BUFFETT",
-   "age_min": 461,
+   "age_min": 464,
    "pct": -9.9,
    "peak_pct": -2.9,
    "mark_age_s": 7
@@ -65,15 +57,15 @@
   {
    "ca": "6cLfCNiw51MBTV2Dy47xCJeqybBLsn84d48hHP7opump",
    "sym": "Appy",
-   "age_min": 334,
-   "pct": -12.4,
+   "age_min": 337,
+   "pct": -12.3,
    "peak_pct": 10.5,
    "mark_age_s": 7
   },
   {
    "ca": "44fH8uGUuyE7m2qLJ2u5dkD72v92iEAyoien3AZSpump",
    "sym": "LFG",
-   "age_min": 255,
+   "age_min": 258,
    "pct": -20.9,
    "peak_pct": -2.9,
    "mark_age_s": 7
@@ -81,15 +73,15 @@
   {
    "ca": "SoLY6UDwTEofVqVfqsnW9RskGz8GfHyRJE8P5NntFAi",
    "sym": "SOLAI",
-   "age_min": 467,
-   "pct": -34.9,
+   "age_min": 470,
+   "pct": -35.2,
    "peak_pct": 11.6,
    "mark_age_s": 7
   },
   {
    "ca": "HWxivaYKFL6k1gMRPKAUMMMp9vufLhpgpnruacVrpump",
    "sym": "S1",
-   "age_min": 457,
+   "age_min": 460,
    "pct": -36.8,
    "peak_pct": -2.9,
    "mark_age_s": 7
@@ -97,9 +89,17 @@
   {
    "ca": "4MBhBJnhAUdb2i81VrwDzcGxkokx4vxCn9kjeb81VQAt",
    "sym": "Cryptocat",
-   "age_min": 380,
+   "age_min": 383,
    "pct": -46.8,
    "peak_pct": 25.4,
+   "mark_age_s": 7
+  },
+  {
+   "ca": "3R4onML8ReVBgNBPCp5cxK4Rqo5hBEPNS1JtfdNtpump",
+   "sym": "TRUMP",
+   "age_min": 353,
+   "pct": -0.0,
+   "peak_pct": 4.2,
    "mark_age_s": 7
   }
  ],
