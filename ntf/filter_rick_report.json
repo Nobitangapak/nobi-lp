@@ -1,6 +1,6 @@
 {
  "label": "PAPER ONLY. Lane filter_rick: entri HANYA jika lolos filter data (kuotasi SOL, top10<=20%, >=14/15 menit aktif), TP +100%, SL -50%, time stop 8 jam, aturan dasar OFF atas izin t202u. Hipotesis belum terbukti. Bukan trading nyata.",
- "updated": "2026-12-03 01:10:51 WIB",
+ "updated": "2026-12-03 01:17:24 WIB",
  "alive": true,
  "pid": 652519,
  "config": {
@@ -14,24 +14,24 @@
   "slippage_floor": 0.03,
   "priority_fee_sol": 0.001
  },
- "balance_sol": 4.9054,
+ "balance_sol": 4.9335,
  "summary": {
-  "closed": 3,
+  "closed": 4,
   "target": 100,
   "wins": 2,
-  "losses": 1,
-  "wr_pct": 66.7,
-  "net_sol": 0.1074,
+  "losses": 2,
+  "wr_pct": 50.0,
+  "net_sol": 0.0345,
   "avg_win_sol": 0.1003,
-  "avg_loss_sol": -0.0933,
-  "payoff": 1.08,
+  "avg_loss_sol": -0.0831,
+  "payoff": 1.21,
   "best_trade_sol": 0.1029,
-  "net_ex_best": 0.0045,
-  "net_ex_best2": -0.0933,
-  "profit_from_single_trade": false,
+  "net_ex_best": -0.0683,
+  "net_ex_best2": -0.1661,
+  "profit_from_single_trade": true,
   "exits": {
    "TP": 2,
-   "SL": 1,
+   "SL": 2,
    "time": 0,
    "other": 0
   },
@@ -39,20 +39,12 @@
  },
  "open": [
   {
-   "ca": "4NuUE9BMwwUoSVgAahKMnoHCJbLb4DNTxDDthfQzpump",
-   "sym": "HEYCLAUDIA",
-   "age_min": 3,
-   "pct": -23.1,
-   "peak_pct": 28.4,
-   "mark_age_s": 1
-  },
-  {
    "ca": "BLnVujy7YkktEoHVHyfE1VLuBJczptzrDUwXKevQpump",
    "sym": "slopanion",
-   "age_min": 95,
+   "age_min": 101,
    "pct": -41.8,
    "peak_pct": -2.9,
-   "mark_age_s": 1
+   "mark_age_s": 5
   }
  ],
  "closed": [
@@ -88,7 +80,18 @@
    "entry": "2026-12-02T23:50:27",
    "delay_s": "87",
    "base_pass": null
+  },
+  {
+   "time": "2026-12-03T01:12:01",
+   "ca": "4NuUE9BMwwUoSVgAahKMnoHCJbLb4DNTxDDthfQzpump",
+   "sym": "HEYCLAUDIA",
+   "pnl": -0.072826,
+   "kind": "SL",
+   "reason": "SL -50% (mark -69.2% vs entry incl. costs; peak +28.4%)",
+   "entry": "2026-12-03T01:07:50",
+   "delay_s": "50",
+   "base_pass": null
   }
  ],
- "verdict": "belum final: 3/100 trade selesai"
+ "verdict": "belum final: 4/100 trade selesai"
 }
