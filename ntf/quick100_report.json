@@ -1,6 +1,6 @@
 {
  "label": "PAPER ONLY. Lane quick100: entri langsung saat sinyal /pft, TP +100%, SL -50% (t226u), time stop 8 jam, aturan dasar OFF atas izin t202u. Bukan trading nyata.",
- "updated": "2026-12-02 21:24:31 WIB",
+ "updated": "2026-12-02 21:27:32 WIB",
  "alive": true,
  "pid": 596014,
  "config": {
@@ -14,7 +14,7 @@
   "slippage_floor": 0.03,
   "priority_fee_sol": 0.001
  },
- "balance_sol": 3.4925,
+ "balance_sol": 3.3915,
  "summary": {
   "closed": 9,
   "target": 100,
@@ -41,90 +41,98 @@
   {
    "ca": "4Fm4zFnZfZrLv9VDZ3G4QLUbRpsNPnQknZWFTnrcpump",
    "sym": "DONATE",
-   "age_min": 13,
-   "pct": 51.6,
+   "age_min": 16,
+   "pct": 78.9,
    "peak_pct": 99.8,
-   "mark_age_s": 7
-  },
-  {
-   "ca": "43VNhm13vikJgiQhon15PzXokZPBgH8sfNKBDkNHpump",
-   "sym": "SALT",
-   "age_min": 2,
-   "pct": 2.1,
-   "peak_pct": 8.2,
-   "mark_age_s": 7
-  },
-  {
-   "ca": "GiZcRdSHYewzy93r86rc2AXfMXYDMFBfHDPLUokTHMXN",
-   "sym": "Bob",
-   "age_min": 23,
-   "pct": -2.8,
-   "peak_pct": -2.0,
-   "mark_age_s": 7
+   "mark_age_s": 4
   },
   {
    "ca": "BqqMCxdiV8MPSnYSnTZieooZzrd7YnG4vA7mVw3wpump",
    "sym": "TÈHI",
-   "age_min": 2,
-   "pct": -3.1,
-   "peak_pct": 0.8,
-   "mark_age_s": 7
+   "age_min": 5,
+   "pct": 14.8,
+   "peak_pct": 17.7,
+   "mark_age_s": 4
+  },
+  {
+   "ca": "92yhzdmUpdtsxs26MP4JFBY9Bc9D5nVJKcYeNPpQpump",
+   "sym": "DEGENKIT",
+   "age_min": 0,
+   "pct": -2.9,
+   "peak_pct": -2.9,
+   "mark_age_s": 4
+  },
+  {
+   "ca": "GiZcRdSHYewzy93r86rc2AXfMXYDMFBfHDPLUokTHMXN",
+   "sym": "Bob",
+   "age_min": 26,
+   "pct": -3.0,
+   "peak_pct": -2.0,
+   "mark_age_s": 4
   },
   {
    "ca": "DpMt916VfVZ9yoCTGdAGfWtBMepR6H87uo5KMBhipump",
    "sym": "REP",
-   "age_min": 23,
+   "age_min": 26,
    "pct": -3.2,
    "peak_pct": -2.4,
-   "mark_age_s": 7
+   "mark_age_s": 4
   },
   {
    "ca": "CiL2qAH9USWEugW144NTUxoSEYt7wPVWXzKBQtvovWhp",
    "sym": "KVANTO",
-   "age_min": 23,
+   "age_min": 26,
    "pct": -5.0,
    "peak_pct": -2.4,
-   "mark_age_s": 7
+   "mark_age_s": 4
   },
   {
    "ca": "EFBAAXqYd2WKhriigWuvZvihPE11f8tSXGk3teEeNpcq",
    "sym": "EPEPE",
-   "age_min": 20,
+   "age_min": 23,
    "pct": -7.7,
    "peak_pct": -2.7,
-   "mark_age_s": 7
+   "mark_age_s": 4
+  },
+  {
+   "ca": "43VNhm13vikJgiQhon15PzXokZPBgH8sfNKBDkNHpump",
+   "sym": "SALT",
+   "age_min": 5,
+   "pct": -14.3,
+   "peak_pct": 10.0,
+   "mark_age_s": 4
   },
   {
    "ca": "GPNscy43JpcKGG4S9GkCFw2PtQcDF78VDG4krEqTceMA",
    "sym": "KVT",
-   "age_min": 23,
-   "pct": -16.5,
+   "age_min": 26,
+   "pct": -18.4,
    "peak_pct": -2.9,
-   "mark_age_s": 7
+   "mark_age_s": 4
   },
   {
    "ca": "G5VVnRyS1jh1QfSGZmxKBsAhEtrLaFV4bUPNynHypump",
    "sym": "AUTO",
-   "age_min": 8,
-   "pct": -30.7,
+   "age_min": 11,
+   "pct": -23.7,
    "peak_pct": -2.9,
-   "mark_age_s": 7
+   "mark_age_s": 4
   },
   {
    "ca": "JLLY6ishjBMG5TSyzA1wGfBDgFxZhQ8U31r6At7VSKt",
    "sym": "JELLYPAD",
-   "age_min": 23,
-   "pct": -41.7,
+   "age_min": 26,
+   "pct": -37.7,
    "peak_pct": -2.9,
-   "mark_age_s": 7
+   "mark_age_s": 4
   },
   {
    "ca": "GjnwMsqKHfwubDKKwFCwQmuxJ82KgNTYvh1yrpJAmMzY",
    "sym": "Blueberry",
-   "age_min": 20,
-   "pct": -43.3,
+   "age_min": 23,
+   "pct": -43.4,
    "peak_pct": 1.5,
-   "mark_age_s": 7
+   "mark_age_s": 4
   }
  ],
  "closed": [
