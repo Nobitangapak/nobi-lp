@@ -538,6 +538,7 @@ function rickHtml() {
 async function loadRick() {
   if (Date.now() - rickT < 40000) return; rickT = Date.now();
   try { const r = await fetch('rick_monitor.json?t=' + Date.now(), { cache: 'no-store' }); if (r.ok) RICK = await r.json(); } catch (e) { }
+  if (RV.d && (!RICK || (RV.d.updated_epoch || 0) > (RICK.updated_epoch || 0))) RICK = RV.d;
   const u = $('rick'); if (u) u.innerHTML = rickHtml();
 }
 function renderMeme() {
@@ -674,7 +675,7 @@ setTimeout(() => { $('load').style.opacity = 0; setTimeout(() => $('load').remov
 
 /* ===== Rick /pft · PAPER LIVE: papan visual hidup (tambahan; data-only, tanpa rahasia) ===== */
 const RV = { d: null, src: '–', fetchedAt: 0, lastOk: 0, err: false };
-const RV_PAGES = 'rick_monitor.json', RV_RAW = 'https://raw.githubusercontent.com/Nobitangapak/nobi-lp/main/rick_monitor.json';
+const RV_PAGES = 'rick_monitor.json', RV_RAW = 'https://raw.githubusercontent.com/Nobitangapak/nobi-lp/live/rick_monitor.json';
 const rvAge = () => RV.d ? Math.max(0, Date.now() / 1000 - (RV.d.updated_epoch || 0)) : null;
 const rvState = () => { const a = rvAge(); return a == null ? { c: '#8d92b8', t: 'MEMUAT…', k: 'wait' } : a <= 60 ? { c: '#3ee6a0', t: 'LIVE', k: 'live' } : a <= 180 ? { c: '#ffbf3c', t: 'LAMBAT', k: 'slow' } : { c: '#ff5f6d', t: 'TERTUNDA', k: 'stale' }; };
 const rvAgo = (s) => s == null ? '–' : s < 90 ? Math.round(s) + ' dtk' : Math.round(s / 60) + ' mnt';
