@@ -1,6 +1,6 @@
 {
  "label": "PAPER ONLY. Lane tp50sl50: entri hanya koin /pft layak (kuotasi SOL, aktif >=11/15 menit, ret_pre15>=0); exit TP +50% jual semua, SL -50%, time stop 8 jam, aturan dasar OFF atas izin t202u. Hipotesis belum terbukti. Bukan trading nyata.",
- "updated": "2026-12-03 04:58:24 WIB",
+ "updated": "2026-12-03 05:02:25 WIB",
  "alive": true,
  "pid": 1017064,
  "config": {
@@ -22,7 +22,7 @@
   "slippage_floor": 0.03,
   "priority_fee_sol": 0.001
  },
- "balance_sol": 5.0,
+ "balance_sol": 4.899,
  "summary": {
   "closed": 0,
   "target": 100,
@@ -46,7 +46,16 @@
   },
   "breakeven_wr_note": "Syarat live: >=20 trade asli, WR>=60%, net positif setelah biaya, bukan dari satu trade"
  },
- "open": [],
+ "open": [
+  {
+   "ca": "termZV4rJCKzrsK6bTqt64NaGsbyYzeK7jVdskFHeWw",
+   "sym": "Term",
+   "age_min": 1,
+   "pct": -6.5,
+   "peak_pct": -2.9,
+   "mark_age_s": 6
+  }
+ ],
  "closed": [],
  "verdict": "belum final: 0/100 trade selesai"
 }
