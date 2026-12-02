@@ -2,7 +2,7 @@
  "materi": {
   "label": "PAPER ONLY. Lane materi: ilmu channel \"materi bot\" + aturan dasar Nobita ON (2 pelonggaran terbatas, lihat LOOSENINGS_materi.md).",
   "alive": true,
-  "pid": 343397,
+  "pid": 1127006,
   "config": {
    "size_sol": 0.1,
    "scalp_size_sol": 0.05,
@@ -316,16 +316,16 @@
    }
   ],
   "decisions": {
-   "REJECT": 1044,
+   "REJECT": 1052,
    "SCALP": 19,
    "NORMAL": 7
   },
   "rejects": {
    "MCAP": 19,
-   "GOLDEN": 944,
+   "GOLDEN": 951,
    "B2": 24,
    "TIANG:": 11,
-   "B1": 25,
+   "B1": 26,
    "B5": 7,
    "T4": 1,
    "B4": 6,
@@ -398,8 +398,8 @@
    "(b) B2 untuk quote non-SOL pada kurva = tidak diketahui -> tolak (bukan pelonggaran, lebih ketat); ambang likuiditas $4000 base tetap"
   ]
  },
- "updated": "2026-12-03 06:50:48 WIB",
- "updated_epoch": 1796255448,
+ "updated": "2026-12-03 06:56:52 WIB",
+ "updated_epoch": 1796255812,
  "label": "PAPER ONLY, aturan dasar OFF atas izin Nobita (t202u). Bukan trading nyata.",
  "lane": {
   "name": "pft_off",
@@ -1800,14 +1800,14 @@
   }
  },
  "signals": {
-  "batches": 139,
-  "tokens_evaluated": 322,
+  "batches": 140,
+  "tokens_evaluated": 326,
   "entered": 123,
   "not_entered": {
    "unknown liquidity (impact not computable)": 1,
    "DATA no market price (fail-closed)": 11,
    "untradeable: modelled impact 177% > 25% for 0.1 SOL": 1,
-   "daily loss limit": 186
+   "daily loss limit": 190
   }
  },
  "notes": [
