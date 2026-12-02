@@ -16,12 +16,12 @@
   },
   "summary": {
    "closed": 3,
-   "open": 0,
+   "open": 1,
    "wins": 0,
    "wr_pct": 0.0,
    "net_sol": -0.11853,
-   "bal_cash_sol": 2.88147,
-   "open_mtm_sol": 0.0,
+   "bal_cash_sol": 2.78047,
+   "open_mtm_sol": -0.01704,
    "go_live_ok": false
   },
   "by_mode": {
@@ -52,7 +52,19 @@
     "net_sol": -0.00946
    }
   },
-  "open": [],
+  "open": [
+   {
+    "sym": "RIPBUFFET",
+    "ca": "Ej2fH5bHCfCtaQuo5CXwSXcx9RqCiN2MwPvXRyxcWbjN",
+    "mode": "NORMAL",
+    "size_sol": 0.1,
+    "entry_time": "2026-12-02 15:05:20 WIB",
+    "signal_time": "2026-12-02 15:04:00 WIB",
+    "mark_age_s": 1,
+    "pnl_pct_mark": -10.2,
+    "mtm_pnl_sol": -0.01704
+   }
+  ],
   "closed": [
    {
     "time": "2026-12-02 15:04:03 WIB",
@@ -86,13 +98,13 @@
    }
   ],
   "decisions": {
-   "REJECT": 44,
+   "REJECT": 52,
    "SCALP": 2,
-   "NORMAL": 1
+   "NORMAL": 2
   },
   "rejects": {
    "MCAP": 5,
-   "GOLDEN": 38,
+   "GOLDEN": 46,
    "B2": 1
   },
   "milestones": {
@@ -161,8 +173,8 @@
    "(b) B2 untuk quote non-SOL pada kurva = tidak diketahui -> tolak (bukan pelonggaran, lebih ketat); ambang likuiditas $4000 base tetap"
   ]
  },
- "updated": "2026-12-02 15:04:20 WIB",
- "updated_epoch": 1796198660,
+ "updated": "2026-12-02 15:07:38 WIB",
+ "updated_epoch": 1796198858,
  "label": "PAPER ONLY, aturan dasar OFF atas izin Nobita (t202u). Bukan trading nyata.",
  "lane": {
   "name": "pft_off",
@@ -170,7 +182,7 @@
   "alive": true,
   "pid": 274517,
   "supervisor_alive": true,
-  "newest_mark_age_s": 9
+  "newest_mark_age_s": 12
  },
  "config": {
   "size_sol": 0.1,
@@ -184,16 +196,16 @@
   "priority_fee_sol": 0.001
  },
  "summary": {
-  "closed": 35,
-  "open": 6,
-  "wins": 8,
+  "closed": 36,
+  "open": 8,
+  "wins": 9,
   "losses": 27,
-  "wr_pct": 22.9,
-  "net_sol": -0.55139,
-  "bal_cash_sol": 1.84261,
+  "wr_pct": 25.0,
+  "net_sol": -0.55121,
+  "bal_cash_sol": 1.6408,
   "start_balance_sol": 3.0,
-  "open_mtm_sol": -0.05787,
-  "avg_pnl_pct": -15.6,
+  "open_mtm_sol": -0.06003,
+  "avg_pnl_pct": -15.2,
   "best_trade_share": null,
   "go_live_ok": false
  },
@@ -205,12 +217,12 @@
    "entry_px_sol": 3.040558860146631e-08,
    "base_pass": false,
    "signal_time": "2026-12-02 13:48:00 WIB",
-   "mark_px_sol": 2.8746387780377045e-08,
-   "mark_time": "2026-12-02 14:59:49 WIB",
-   "mark_age_s": 271,
-   "pnl_pct_mark": -5.5,
+   "mark_px_sol": 2.8507096069868994e-08,
+   "mark_time": "2026-12-02 15:07:25 WIB",
+   "mark_age_s": 13,
+   "pnl_pct_mark": -6.2,
    "peak_pct": -2.9,
-   "mtm_pnl_sol": -0.01257
+   "mtm_pnl_sol": -0.01332
   },
   {
    "sym": "DIBBLER",
@@ -219,26 +231,12 @@
    "entry_px_sol": 4.423845728504285e-08,
    "base_pass": false,
    "signal_time": "2026-12-02 14:17:00 WIB",
-   "mark_px_sol": 4.191550846291455e-08,
-   "mark_time": "2026-12-02 14:59:49 WIB",
-   "mark_age_s": 271,
-   "pnl_pct_mark": -5.3,
+   "mark_px_sol": 4.17985807860262e-08,
+   "mark_time": "2026-12-02 15:07:25 WIB",
+   "mark_age_s": 13,
+   "pnl_pct_mark": -5.5,
    "peak_pct": 5.0,
-   "mtm_pnl_sol": -0.01238
-  },
-  {
-   "sym": "ERGO",
-   "ca": "66cwhfW5ya1gpJFBBntS8GpjeHvEbbtubxRcMFjbpump",
-   "entry_time": "2026-12-02 14:18:19 WIB",
-   "entry_px_sol": 1.8936964335084323e-07,
-   "base_pass": false,
-   "signal_time": "2026-12-02 14:17:00 WIB",
-   "mark_px_sol": 2.146690518783542e-07,
-   "mark_time": "2026-12-02 14:59:49 WIB",
-   "mark_age_s": 271,
-   "pnl_pct_mark": 13.4,
-   "peak_pct": 29.1,
-   "mtm_pnl_sol": 0.00523
+   "mtm_pnl_sol": -0.01263
   },
   {
    "sym": "JELLYKIT",
@@ -247,12 +245,12 @@
    "entry_px_sol": 3.306155329110438e-08,
    "base_pass": false,
    "signal_time": "2026-12-02 14:48:00 WIB",
-   "mark_px_sol": 3.3397550571074716e-08,
-   "mark_time": "2026-12-02 14:59:49 WIB",
-   "mark_age_s": 271,
-   "pnl_pct_mark": 1.0,
+   "mark_px_sol": 3.328329694323144e-08,
+   "mark_time": "2026-12-02 15:07:25 WIB",
+   "mark_age_s": 13,
+   "pnl_pct_mark": 0.7,
    "peak_pct": 2.1,
-   "mtm_pnl_sol": -0.00645
+   "mtm_pnl_sol": -0.00678
   },
   {
    "sym": "Liquidmine",
@@ -261,12 +259,12 @@
    "entry_px_sol": 6.310203800605894e-08,
    "base_pass": false,
    "signal_time": "2026-12-02 14:48:00 WIB",
-   "mark_px_sol": 5.421769643594331e-08,
-   "mark_time": "2026-12-02 14:59:49 WIB",
-   "mark_age_s": 271,
-   "pnl_pct_mark": -14.1,
+   "mark_px_sol": 5.2497270742358075e-08,
+   "mark_time": "2026-12-02 15:07:25 WIB",
+   "mark_age_s": 13,
+   "pnl_pct_mark": -16.8,
    "peak_pct": 1.8,
-   "mtm_pnl_sol": -0.02073
+   "mtm_pnl_sol": -0.02331
   },
   {
    "sym": "krooby",
@@ -275,15 +273,69 @@
    "entry_px_sol": 3.682015973561002e-08,
    "base_pass": false,
    "signal_time": "2026-12-02 14:48:00 WIB",
-   "mark_px_sol": 3.543415439658731e-08,
-   "mark_time": "2026-12-02 15:04:11 WIB",
-   "mark_age_s": 9,
-   "pnl_pct_mark": -3.8,
+   "mark_px_sol": 3.333788209606987e-08,
+   "mark_time": "2026-12-02 15:07:25 WIB",
+   "mark_age_s": 12,
+   "pnl_pct_mark": -9.5,
    "peak_pct": -2.9,
-   "mtm_pnl_sol": -0.01097
+   "mtm_pnl_sol": -0.01636
+  },
+  {
+   "sym": "EMBER",
+   "ca": "zjV6ABzHVsGZCXFZqtvizWJB19ubRorXgaLtQGupump",
+   "entry_time": "2026-12-02 15:04:45 WIB",
+   "entry_px_sol": 1.1801089621356578e-07,
+   "base_pass": true,
+   "signal_time": "2026-12-02 15:04:00 WIB",
+   "mark_px_sol": 1.480622270742358e-07,
+   "mark_time": "2026-12-02 15:07:25 WIB",
+   "mark_age_s": 12,
+   "pnl_pct_mark": 25.5,
+   "peak_pct": 25.8,
+   "mtm_pnl_sol": 0.01668
+  },
+  {
+   "sym": "RIPBUFFET",
+   "ca": "Ej2fH5bHCfCtaQuo5CXwSXcx9RqCiN2MwPvXRyxcWbjN",
+   "entry_time": "2026-12-02 15:05:00 WIB",
+   "entry_px_sol": 3.371138654317624e-07,
+   "base_pass": false,
+   "signal_time": "2026-12-02 15:04:00 WIB",
+   "mark_px_sol": 3.029475982532751e-07,
+   "mark_time": "2026-12-02 15:07:25 WIB",
+   "mark_age_s": 12,
+   "pnl_pct_mark": -10.1,
+   "peak_pct": -2.1,
+   "mtm_pnl_sol": -0.017
+  },
+  {
+   "sym": "Artwork",
+   "ca": "8BegQb7HYqi9F56aBqVuHb8Mv9B2ot5uBs2bFsg7pump",
+   "entry_time": "2026-12-02 15:05:02 WIB",
+   "entry_px_sol": 3.309411604467448e-08,
+   "base_pass": false,
+   "signal_time": "2026-12-02 15:04:00 WIB",
+   "mark_px_sol": 4.012008733624454e-08,
+   "mark_time": "2026-12-02 15:07:25 WIB",
+   "mark_age_s": 12,
+   "pnl_pct_mark": 21.2,
+   "peak_pct": 38.3,
+   "mtm_pnl_sol": 0.01267
   }
  ],
  "closed": [
+  {
+   "time": "2026-12-02 15:05:02 WIB",
+   "sym": "ERGO",
+   "ca": "66cwhfW5ya1gpJFBBntS8GpjeHvEbbtubxRcMFjbpump",
+   "pnl_sol": 0.000186,
+   "pnl_pct": 0.2,
+   "reason": "trailing -15% from peak (armed >= +25%)",
+   "base_pass": false,
+   "entry_time": "2026-12-02 14:18:19 WIB",
+   "hold_min": 46.7,
+   "signal_time": "2026-12-02 14:17:00"
+  },
   {
    "time": "2026-12-02 15:04:11 WIB",
    "sym": "BUFFETT",
@@ -740,7 +792,8 @@
   -0.39539,
   -0.42456,
   -0.45237,
-  -0.55139
+  -0.55139,
+  -0.55121
  ],
  "compare": {
   "base_pass": {
@@ -749,43 +802,43 @@
    "wr_pct": 20.0,
    "net_sol": -0.13032,
    "avg_pnl_pct": -25.8,
-   "open": 0,
-   "open_mtm_sol": 0
+   "open": 1,
+   "open_mtm_sol": 0.01668
   },
   "base_fail": {
-   "closed": 30,
-   "wins": 7,
-   "wr_pct": 23.3,
-   "net_sol": -0.42107,
-   "avg_pnl_pct": -13.9,
-   "open": 6,
-   "open_mtm_sol": -0.05787
+   "closed": 31,
+   "wins": 8,
+   "wr_pct": 25.8,
+   "net_sol": -0.42088,
+   "avg_pnl_pct": -13.4,
+   "open": 7,
+   "open_mtm_sol": -0.07673
   },
   "note": "base_pass = hasil aturan dasar (B1-B5 + bundle) saat entry; hanya informasi, tidak dipakai untuk memfilter."
  },
  "milestones": {
   "m50": {
    "target": 50,
-   "done": 35,
-   "pct": 70.0,
-   "wr_pct_so_far": 22.9,
-   "net_sol_so_far": -0.55139
+   "done": 36,
+   "pct": 72.0,
+   "wr_pct_so_far": 25.0,
+   "net_sol_so_far": -0.55121
   },
   "m100": {
    "target": 100,
-   "done": 35,
-   "pct": 35.0,
-   "wr_pct_so_far": 22.9,
-   "net_sol_so_far": -0.55139
+   "done": 36,
+   "pct": 36.0,
+   "wr_pct_so_far": 25.0,
+   "net_sol_so_far": -0.55121
   }
  },
  "signals": {
-  "batches": 12,
-  "tokens_evaluated": 44,
-  "entered": 41,
+  "batches": 13,
+  "tokens_evaluated": 48,
+  "entered": 44,
   "not_entered": {
    "unknown liquidity (impact not computable)": 1,
-   "DATA no market price (fail-closed)": 1,
+   "DATA no market price (fail-closed)": 2,
    "untradeable: modelled impact 177% > 25% for 0.1 SOL": 1
   }
  },
