@@ -1,6 +1,6 @@
 {
  "label": "PAPER ONLY. Lane quick100: entri langsung saat sinyal /pft, TP +100%, SL -50% (t226u), time stop 8 jam, aturan dasar OFF atas izin t202u. Bukan trading nyata.",
- "updated": "2026-12-03 05:08:37 WIB",
+ "updated": "2026-12-03 05:27:29 WIB",
  "alive": true,
  "pid": 596014,
  "config": {
@@ -14,25 +14,25 @@
   "slippage_floor": 0.03,
   "priority_fee_sol": 0.001
  },
- "balance_sol": 1.4394,
+ "balance_sol": 1.5256,
  "summary": {
-  "closed": 65,
+  "closed": 66,
   "target": 100,
   "wins": 13,
-  "losses": 52,
-  "wr_pct": 20.0,
-  "net_sol": -1.7426,
+  "losses": 53,
+  "wr_pct": 19.7,
+  "net_sol": -1.7574,
   "avg_win_sol": 0.1048,
-  "avg_loss_sol": -0.0597,
-  "payoff": 1.76,
+  "avg_loss_sol": -0.0589,
+  "payoff": 1.78,
   "best_trade_sol": 0.1515,
-  "net_ex_best": -1.8941,
-  "net_ex_best2": -2.0217,
+  "net_ex_best": -1.9089,
+  "net_ex_best2": -2.0365,
   "profit_from_single_trade": false,
   "exits": {
    "TP": 13,
    "SL": 47,
-   "time": 5,
+   "time": 6,
    "other": 0
   },
   "breakeven_wr_note": "TP +100% vs SL -50% needs WR > ~35% before costs (about 36-40% after fees/slippage) to break even"
@@ -41,15 +41,15 @@
   {
    "ca": "3R4onML8ReVBgNBPCp5cxK4Rqo5hBEPNS1JtfdNtpump",
    "sym": "TRUMP",
-   "age_min": 247,
-   "pct": -1.6,
+   "age_min": 265,
+   "pct": -1.5,
    "peak_pct": 4.2,
    "mark_age_s": 5
   },
   {
    "ca": "9f4mG6aMKEdjSYmPhYPvnpT2VbXowYavzf8oR3sypump",
    "sym": "VALERIE",
-   "age_min": 83,
+   "age_min": 102,
    "pct": -1.6,
    "peak_pct": -1.2,
    "mark_age_s": 5
@@ -57,23 +57,15 @@
   {
    "ca": "J7NN2tmpcmVitGTKRfWwZf5sNWJee2hPTNq3m33tpump",
    "sym": "FIGHT",
-   "age_min": 438,
-   "pct": -2.4,
+   "age_min": 457,
+   "pct": -2.3,
    "peak_pct": -2.0,
-   "mark_age_s": 5
-  },
-  {
-   "ca": "92yhzdmUpdtsxs26MP4JFBY9Bc9D5nVJKcYeNPpQpump",
-   "sym": "DEGENKIT",
-   "age_min": 461,
-   "pct": -7.8,
-   "peak_pct": -2.9,
    "mark_age_s": 5
   },
   {
    "ca": "EWjPqFN6JKdZfxWg9XxCKFZX9qZtm8XGk7F12jSdpump",
    "sym": "CoinHead",
-   "age_min": 446,
+   "age_min": 465,
    "pct": -8.6,
    "peak_pct": 1.2,
    "mark_age_s": 5
@@ -81,7 +73,7 @@
   {
    "ca": "9FgyFB9Z7KeDLYB2nDtdMWBsj51Ga4gXYUsqD7uNpump",
    "sym": "BUFFETT",
-   "age_min": 358,
+   "age_min": 376,
    "pct": -9.8,
    "peak_pct": -2.9,
    "mark_age_s": 5
@@ -89,7 +81,7 @@
   {
    "ca": "EREe4d3XbGWwk15uHV3gCthYAyLXXwao1L4SqNQspump",
    "sym": "GOPUMPFUND",
-   "age_min": 403,
+   "age_min": 422,
    "pct": -11.5,
    "peak_pct": -2.9,
    "mark_age_s": 5
@@ -97,55 +89,55 @@
   {
    "ca": "6cLfCNiw51MBTV2Dy47xCJeqybBLsn84d48hHP7opump",
    "sym": "Appy",
-   "age_min": 231,
-   "pct": -12.3,
+   "age_min": 249,
+   "pct": -12.2,
    "peak_pct": 10.5,
    "mark_age_s": 5
   },
   {
    "ca": "44fH8uGUuyE7m2qLJ2u5dkD72v92iEAyoien3AZSpump",
    "sym": "LFG",
-   "age_min": 152,
-   "pct": -21.9,
+   "age_min": 170,
+   "pct": -21.8,
    "peak_pct": -2.9,
    "mark_age_s": 5
   },
   {
    "ca": "Br16XzKfcpqC3muqk5sfTDhDY9uTxr6c8akHj7zwpump",
    "sym": "jetcat",
-   "age_min": 446,
-   "pct": -31.6,
+   "age_min": 465,
+   "pct": -31.5,
    "peak_pct": 3.5,
    "mark_age_s": 5
   },
   {
    "ca": "SoLY6UDwTEofVqVfqsnW9RskGz8GfHyRJE8P5NntFAi",
    "sym": "SOLAI",
-   "age_min": 364,
-   "pct": -32.5,
+   "age_min": 383,
+   "pct": -32.4,
    "peak_pct": 11.6,
    "mark_age_s": 5
   },
   {
    "ca": "EkQuFVADEFZSmZb2VjK6vxAnWPGwg9jvaQ4Lb7Mqpump",
    "sym": "CashCat",
-   "age_min": 438,
-   "pct": -35.2,
+   "age_min": 457,
+   "pct": -35.1,
    "peak_pct": -2.9,
    "mark_age_s": 5
   },
   {
    "ca": "3LCWg8fouAUnagypDxRn3jvN6tXBYgzMJzvDTghTpQKk",
    "sym": "fraud.gg",
-   "age_min": 438,
-   "pct": -36.6,
+   "age_min": 457,
+   "pct": -36.5,
    "peak_pct": -2.3,
    "mark_age_s": 5
   },
   {
    "ca": "HWxivaYKFL6k1gMRPKAUMMMp9vufLhpgpnruacVrpump",
    "sym": "S1",
-   "age_min": 354,
+   "age_min": 372,
    "pct": -37.8,
    "peak_pct": -2.9,
    "mark_age_s": 5
@@ -153,7 +145,7 @@
   {
    "ca": "DpD8p9Gi56RYWAn6UxH1XvJ9NQtFvgoDmzUAuJ8Mpump",
    "sym": "GALCREMIE",
-   "age_min": 458,
+   "age_min": 477,
    "pct": -38.6,
    "peak_pct": 2.1,
    "mark_age_s": 5
@@ -161,23 +153,23 @@
   {
    "ca": "28Pf8t82MUmZfPw9LT1oUyvDAjMTRDaiQ9pbvjhNpump",
    "sym": "SI",
-   "age_min": 403,
-   "pct": -39.4,
+   "age_min": 422,
+   "pct": -39.3,
    "peak_pct": -2.9,
    "mark_age_s": 5
   },
   {
    "ca": "DxLfbX8n33KzK4rXtJo7DaHwxwgdhYJGEhR8Qtmit5Fa",
    "sym": "BUFFETT",
-   "age_min": 384,
-   "pct": -46.5,
+   "age_min": 403,
+   "pct": -46.4,
    "peak_pct": 38.0,
    "mark_age_s": 5
   },
   {
    "ca": "4MBhBJnhAUdb2i81VrwDzcGxkokx4vxCn9kjeb81VQAt",
    "sym": "Cryptocat",
-   "age_min": 277,
+   "age_min": 296,
    "pct": -47.6,
    "peak_pct": 25.4,
    "mark_age_s": 5
@@ -898,7 +890,18 @@
    "entry": "2026-12-03T04:12:06",
    "delay_s": "66",
    "base_pass": null
+  },
+  {
+   "time": "2026-12-03T05:27:17",
+   "ca": "92yhzdmUpdtsxs26MP4JFBY9Bc9D5nVJKcYeNPpQpump",
+   "sym": "DEGENKIT",
+   "pnl": -0.014786,
+   "kind": "time",
+   "reason": "time stop 8h (mark -7.8% vs entry incl. costs; peak -2.9%)",
+   "entry": "2026-12-02T21:27:17",
+   "delay_s": "77",
+   "base_pass": null
   }
  ],
- "verdict": "belum final: 65/100 trade selesai"
+ "verdict": "belum final: 66/100 trade selesai"
 }
