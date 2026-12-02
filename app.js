@@ -521,6 +521,24 @@ function renderPanel() {
     case 'dompet': body = kv([['Total nilai', usd(D.totalUsd)], ['SOL', nf(D.walletSol)], ['USDC', nf(D.walletUsdc, 2)], ...(D.tokens || []).map((t) => [t.symbol, nf(t.amount, 2) + (t.valueUsd != null ? ' (' + usd(t.valueUsd) + ')' : '')]), ['Modal awal', nf(D.startSol) + ' SOL'], ['Alamat', D.walletShort || '–']]); note = D.walletSol < 0.01 ? 'SOL 0, jadi token tidak bisa dijual dan LP tidak bisa dibuka sampai ada top-up untuk biaya.' : 'Saldo cukup untuk biaya transaksi.'; break;
   }
   $('panel').innerHTML = `<div class="ph"><div class="av" style="background:${a.color}">${a.name[0]}</div><div><h3>${a.name} · ${a.role}</h3><p>${ACT[s.act] || ''}</p></div></div><div class="badge"><span class="sd" style="width:7px;height:7px;border-radius:50%;background:${a.color}"></span>${s.s || ''}</div>${body}<div class="note">${note}</div>`;
+  if (a.id.startsWith('m_')) { $('panel').insertAdjacentHTML('beforeend', '<div id="rick">' + rickHtml() + '</div>'); loadRick(); }
+}
+/* ---- Monitor sinyal Rick (paper/backtest), tambahan data-only di panel tengah Ruang Trading Meme ---- */
+let RICK = null, rickT = 0;
+function rickHtml() {
+  if (!RICK) return '';
+  const m = RICK.summary || {}, hm = (t) => (t || '').slice(5, 16).replace('T', ' '), mc = (v) => v == null ? '–' : '$' + nf(v, 0);
+  const row = (o, isOpen) => `<div class="tr"><b class="mut">🪙</b><div>${o.sym} <span class="mut">${o.ca}</span><small>masuk ${hm(o.entry)} · mcap ${mc(o.mcap)} · ${isOpen ? 'puncak ' + sgn(o.peak_pct, 1) + '%' : o.status}</small></div><b class="${cls(isOpen ? o.pct : o.pnl_pct)}">${isOpen ? sgn(o.pct, 1) : sgn(o.pnl_pct, 1)}%<small>${isOpen ? 'Terbuka' : o.status}</small></b></div>`;
+  return '<div class="badge" style="margin-top:12px">Monitor sinyal Rick · PAPER/backtest, bukan trade live</div>' +
+    kv([['Posisi terbuka', nf(m.open, 0)], ['Posisi ditutup', nf(m.closed, 0) + ' (menang ' + nf(m.wins, 0) + ')'], ['Win rate', m.wr_pct == null ? '–' : nf(m.wr_pct, 1) + '%'], ['Rata-rata PnL/trade', m.avg_pnl_pct == null ? '–' : sgn(m.avg_pnl_pct, 1) + '%', cls(m.avg_pnl_pct)], ...(RICK.lanes || []).map((l) => [l.label, l.open + ' terbuka · ' + l.closed + ' ditutup'])]) +
+    '<div style="margin-top:8px"><b style="font-size:12.5px">Sedang dimonitor (' + (RICK.open || []).length + ')</b>' + ((RICK.open || []).map((o) => row(o, true)).join('') || '<div class="mut" style="padding:8px 2px">Tidak ada posisi terbuka.</div>') + '</div>' +
+    ((RICK.closed || []).length ? '<div style="margin-top:8px"><b style="font-size:12.5px">Terakhir ditutup</b>' + RICK.closed.slice(0, 5).map((o) => row(o, false)).join('') + '</div>' : '') +
+    `<div class="mut" style="font-size:12px;margin:6px 2px">Diperbarui ${RICK.updated || '–'}. Dari buku besar paper Nobitradememe (sinyal /pft bot Rick), bukan uang sungguhan.</div>`;
+}
+async function loadRick() {
+  if (Date.now() - rickT < 40000) return; rickT = Date.now();
+  try { const r = await fetch('rick_monitor.json?t=' + Date.now(), { cache: 'no-store' }); if (r.ok) RICK = await r.json(); } catch (e) { }
+  const u = $('rick'); if (u) u.innerHTML = rickHtml();
 }
 function renderMeme() {
   const M = D.meme; const el = $('meme');
