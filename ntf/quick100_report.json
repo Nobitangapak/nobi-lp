@@ -1,6 +1,6 @@
 {
  "label": "PAPER ONLY. Lane quick100: entri langsung saat sinyal /pft, TP +100%, SL -50% (t226u), time stop 8 jam, aturan dasar OFF atas izin t202u. Bukan trading nyata.",
- "updated": "2026-12-03 06:48:48 WIB",
+ "updated": "2026-12-03 06:51:49 WIB",
  "alive": true,
  "pid": 596014,
  "config": {
@@ -39,68 +39,68 @@
  },
  "open": [
   {
-   "ca": "9FgyFB9Z7KeDLYB2nDtdMWBsj51Ga4gXYUsqD7uNpump",
-   "sym": "BUFFETT",
-   "age_min": 458,
-   "pct": -9.8,
-   "peak_pct": -2.9,
-   "mark_age_s": 26
-  },
-  {
-   "ca": "6cLfCNiw51MBTV2Dy47xCJeqybBLsn84d48hHP7opump",
-   "sym": "Appy",
-   "age_min": 331,
-   "pct": -12.3,
-   "peak_pct": 10.5,
-   "mark_age_s": 26
-  },
-  {
-   "ca": "44fH8uGUuyE7m2qLJ2u5dkD72v92iEAyoien3AZSpump",
-   "sym": "LFG",
-   "age_min": 252,
-   "pct": -20.9,
-   "peak_pct": -2.9,
-   "mark_age_s": 26
-  },
-  {
-   "ca": "SoLY6UDwTEofVqVfqsnW9RskGz8GfHyRJE8P5NntFAi",
-   "sym": "SOLAI",
-   "age_min": 464,
-   "pct": -34.9,
-   "peak_pct": 11.6,
-   "mark_age_s": 26
-  },
-  {
-   "ca": "HWxivaYKFL6k1gMRPKAUMMMp9vufLhpgpnruacVrpump",
-   "sym": "S1",
-   "age_min": 454,
-   "pct": -36.8,
-   "peak_pct": -2.9,
-   "mark_age_s": 26
-  },
-  {
-   "ca": "4MBhBJnhAUdb2i81VrwDzcGxkokx4vxCn9kjeb81VQAt",
-   "sym": "Cryptocat",
-   "age_min": 377,
-   "pct": -46.8,
-   "peak_pct": 25.4,
-   "mark_age_s": 26
-  },
-  {
    "ca": "3R4onML8ReVBgNBPCp5cxK4Rqo5hBEPNS1JtfdNtpump",
    "sym": "TRUMP",
-   "age_min": 347,
-   "pct": 0.0,
+   "age_min": 350,
+   "pct": -0.1,
    "peak_pct": 4.2,
-   "mark_age_s": 26
+   "mark_age_s": 7
   },
   {
    "ca": "9f4mG6aMKEdjSYmPhYPvnpT2VbXowYavzf8oR3sypump",
    "sym": "VALERIE",
-   "age_min": 183,
-   "pct": -0.0,
+   "age_min": 186,
+   "pct": -0.1,
    "peak_pct": -0.0,
-   "mark_age_s": 26
+   "mark_age_s": 7
+  },
+  {
+   "ca": "9FgyFB9Z7KeDLYB2nDtdMWBsj51Ga4gXYUsqD7uNpump",
+   "sym": "BUFFETT",
+   "age_min": 461,
+   "pct": -9.9,
+   "peak_pct": -2.9,
+   "mark_age_s": 7
+  },
+  {
+   "ca": "6cLfCNiw51MBTV2Dy47xCJeqybBLsn84d48hHP7opump",
+   "sym": "Appy",
+   "age_min": 334,
+   "pct": -12.4,
+   "peak_pct": 10.5,
+   "mark_age_s": 7
+  },
+  {
+   "ca": "44fH8uGUuyE7m2qLJ2u5dkD72v92iEAyoien3AZSpump",
+   "sym": "LFG",
+   "age_min": 255,
+   "pct": -20.9,
+   "peak_pct": -2.9,
+   "mark_age_s": 7
+  },
+  {
+   "ca": "SoLY6UDwTEofVqVfqsnW9RskGz8GfHyRJE8P5NntFAi",
+   "sym": "SOLAI",
+   "age_min": 467,
+   "pct": -34.9,
+   "peak_pct": 11.6,
+   "mark_age_s": 7
+  },
+  {
+   "ca": "HWxivaYKFL6k1gMRPKAUMMMp9vufLhpgpnruacVrpump",
+   "sym": "S1",
+   "age_min": 457,
+   "pct": -36.8,
+   "peak_pct": -2.9,
+   "mark_age_s": 7
+  },
+  {
+   "ca": "4MBhBJnhAUdb2i81VrwDzcGxkokx4vxCn9kjeb81VQAt",
+   "sym": "Cryptocat",
+   "age_min": 380,
+   "pct": -46.8,
+   "peak_pct": 25.4,
+   "mark_age_s": 7
   }
  ],
  "closed": [
