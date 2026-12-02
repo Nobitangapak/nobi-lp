@@ -1,6 +1,6 @@
 {
  "label": "PAPER ONLY. Lane scale_mom: entri hanya jika kuotasi SOL, aktif >=11/15 menit, ret_pre15>=0; exit SL -50%, jual 50% di +50%, sisa trailing 30%, time stop 8 jam, aturan dasar OFF atas izin t202u. Hipotesis belum terbukti. Bukan trading nyata.",
- "updated": "2026-12-03 04:21:33 WIB",
+ "updated": "2026-12-03 04:28:20 WIB",
  "alive": true,
  "pid": 978350,
  "config": {
@@ -22,40 +22,43 @@
   "slippage_floor": 0.03,
   "priority_fee_sol": 0.001
  },
- "balance_sol": 4.9704,
+ "balance_sol": 5.0187,
  "summary": {
-  "closed": 0,
+  "closed": 1,
   "target": 100,
-  "wins": 0,
+  "wins": 1,
   "losses": 0,
-  "wr_pct": null,
-  "net_sol": 0,
-  "avg_win_sol": null,
+  "wr_pct": 100.0,
+  "net_sol": 0.0187,
+  "avg_win_sol": 0.0187,
   "avg_loss_sol": null,
   "payoff": null,
-  "best_trade_sol": null,
-  "net_ex_best": null,
+  "best_trade_sol": 0.0187,
+  "net_ex_best": 0.0,
   "net_ex_best2": null,
-  "profit_from_single_trade": null,
+  "profit_from_single_trade": true,
   "exits": {
    "TP": 0,
-   "trail": 0,
+   "trail": 1,
    "SL": 0,
    "time": 0,
    "other": 0
   },
   "breakeven_wr_note": "TP +100% vs SL -50% needs WR > ~35% before costs (about 36-40% after fees/slippage) to break even"
  },
- "open": [
+ "open": [],
+ "closed": [
   {
+   "time": "2026-12-03T04:27:47",
    "ca": "13fCcdgWNk41autpacB56YWA6KPwbNmZimDcQzdRpump",
    "sym": "WRAPPED",
-   "age_min": 4,
-   "pct": 29.8,
-   "peak_pct": 53.2,
-   "mark_age_s": 7
+   "pnl": 0.018731,
+   "kind": "trail",
+   "reason": "trailing -30% from peak (mark +4.2% vs entry incl. costs; peak +53.2%; partial done; total",
+   "entry": "2026-12-03T04:17:30",
+   "delay_s": "150",
+   "base_pass": null
   }
  ],
- "closed": [],
- "verdict": "belum final: 0/100 trade selesai"
+ "verdict": "belum final: 1/100 trade selesai"
 }
