@@ -327,8 +327,8 @@
    "(b) B2 untuk quote non-SOL pada kurva = tidak diketahui -> tolak (bukan pelonggaran, lebih ketat); ambang likuiditas $4000 base tetap"
   ]
  },
- "updated": "2026-12-03 00:37:56 WIB",
- "updated_epoch": 1796233076,
+ "updated": "2026-12-03 00:41:56 WIB",
+ "updated_epoch": 1796233316,
  "label": "PAPER ONLY, aturan dasar OFF atas izin Nobita (t202u). Bukan trading nyata.",
  "lane": {
   "name": "pft_off",
@@ -336,7 +336,7 @@
   "alive": true,
   "pid": 274517,
   "supervisor_alive": true,
-  "newest_mark_age_s": 10
+  "newest_mark_age_s": null
  },
  "config": {
   "size_sol": 0.1,
@@ -350,36 +350,33 @@
   "priority_fee_sol": 0.001
  },
  "summary": {
-  "closed": 79,
-  "open": 1,
+  "closed": 80,
+  "open": 0,
   "wins": 20,
-  "losses": 59,
-  "wr_pct": 25.3,
-  "net_sol": -1.18911,
-  "bal_cash_sol": 1.70989,
+  "losses": 60,
+  "wr_pct": 25.0,
+  "net_sol": -1.21691,
+  "bal_cash_sol": 1.78309,
   "start_balance_sol": 3.0,
-  "open_mtm_sol": -0.01787,
-  "avg_pnl_pct": -14.9,
+  "open_mtm_sol": 0.0,
+  "avg_pnl_pct": -15.1,
   "best_trade_share": null,
   "go_live_ok": false
  },
- "open": [
+ "open": [],
+ "closed": [
   {
+   "time": "2026-12-03 00:38:15 WIB",
    "sym": "Mog",
    "ca": "AqNCPcA9gEZtrBNxzysiqW7FCr6FdZdQVFuJ4TUxFQuJ",
-   "entry_time": "2026-12-03 00:36:44 WIB",
-   "entry_px_sol": 6.275270008307948e-08,
+   "pnl_sol": -0.027801,
+   "pnl_pct": -27.5,
+   "reason": "SL -20%",
    "base_pass": false,
-   "signal_time": "2026-12-03 00:35:00 WIB",
-   "mark_px_sol": 5.5815563555801716e-08,
-   "mark_time": "2026-12-03 00:37:45 WIB",
-   "mark_age_s": 10,
-   "pnl_pct_mark": -11.1,
-   "peak_pct": -2.9,
-   "mtm_pnl_sol": -0.01787
-  }
- ],
- "closed": [
+   "entry_time": "2026-12-03 00:36:44 WIB",
+   "hold_min": 1.5,
+   "signal_time": "2026-12-03 00:35:00"
+  },
   {
    "time": "2026-12-03 00:37:30 WIB",
    "sym": "RUNNER",
@@ -1408,7 +1405,8 @@
   -1.07533,
   -1.12812,
   -1.15643,
-  -1.18911
+  -1.18911,
+  -1.21691
  ],
  "compare": {
   "base_pass": {
@@ -1421,30 +1419,30 @@
    "open_mtm_sol": 0
   },
   "base_fail": {
-   "closed": 71,
+   "closed": 72,
    "wins": 17,
-   "wr_pct": 23.9,
-   "net_sol": -1.30864,
-   "avg_pnl_pct": -18.2,
-   "open": 1,
-   "open_mtm_sol": -0.01787
+   "wr_pct": 23.6,
+   "net_sol": -1.33644,
+   "avg_pnl_pct": -18.4,
+   "open": 0,
+   "open_mtm_sol": 0
   },
   "note": "base_pass = hasil aturan dasar (B1-B5 + bundle) saat entry; hanya informasi, tidak dipakai untuk memfilter."
  },
  "milestones": {
   "m50": {
    "target": 50,
-   "done": 79,
+   "done": 80,
    "pct": 100,
-   "wr_pct_so_far": 25.3,
-   "net_sol_so_far": -1.18911
+   "wr_pct_so_far": 25.0,
+   "net_sol_so_far": -1.21691
   },
   "m100": {
    "target": 100,
-   "done": 79,
-   "pct": 79.0,
-   "wr_pct_so_far": 25.3,
-   "net_sol_so_far": -1.18911
+   "done": 80,
+   "pct": 80.0,
+   "wr_pct_so_far": 25.0,
+   "net_sol_so_far": -1.21691
   }
  },
  "signals": {
