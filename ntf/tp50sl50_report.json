@@ -1,6 +1,6 @@
 {
  "label": "PAPER ONLY. Lane tp50sl50: entri hanya koin /pft layak (kuotasi SOL, aktif >=11/15 menit, ret_pre15>=0); exit TP +50% jual semua, SL -50%, time stop 8 jam, aturan dasar OFF atas izin t202u. Hipotesis belum terbukti. Bukan trading nyata.",
- "updated": "2026-12-03 05:52:56 WIB",
+ "updated": "2026-12-03 06:01:58 WIB",
  "alive": true,
  "pid": 1017064,
  "config": {
@@ -22,23 +22,23 @@
   "slippage_floor": 0.03,
   "priority_fee_sol": 0.001
  },
- "balance_sol": 4.6852,
+ "balance_sol": 4.832,
  "summary": {
-  "closed": 3,
+  "closed": 4,
   "target": 100,
-  "wins": 0,
+  "wins": 1,
   "losses": 3,
-  "wr_pct": 0.0,
-  "net_sol": -0.2138,
-  "avg_win_sol": null,
+  "wr_pct": 25.0,
+  "net_sol": -0.168,
+  "avg_win_sol": 0.0458,
   "avg_loss_sol": -0.0713,
-  "payoff": null,
-  "best_trade_sol": -0.0561,
-  "net_ex_best": -0.1576,
-  "net_ex_best2": -0.0988,
+  "payoff": 0.64,
+  "best_trade_sol": 0.0458,
+  "net_ex_best": -0.2138,
+  "net_ex_best2": -0.1576,
   "profit_from_single_trade": false,
   "exits": {
-   "TP": 0,
+   "TP": 1,
    "trail": 0,
    "SL": 3,
    "time": 0,
@@ -46,16 +46,7 @@
   },
   "breakeven_wr_note": "Syarat live: >=20 trade asli, WR>=60%, net positif setelah biaya, bukan dari satu trade"
  },
- "open": [
-  {
-   "ca": "Btd66swtc91txbFcgaoSnsg5ueird2s8FPygFa7eDzVv",
-   "sym": "뚝딱감자",
-   "age_min": 1,
-   "pct": -2.9,
-   "peak_pct": -2.9,
-   "mark_age_s": 6
-  }
- ],
+ "open": [],
  "closed": [
   {
    "time": "2026-12-03T05:15:55",
@@ -89,7 +80,18 @@
    "entry": "2026-12-03T05:43:37",
    "delay_s": "97",
    "base_pass": null
+  },
+  {
+   "time": "2026-12-03T06:01:00",
+   "ca": "Btd66swtc91txbFcgaoSnsg5ueird2s8FPygFa7eDzVv",
+   "sym": "뚝딱감자",
+   "pnl": 0.045776,
+   "kind": "TP",
+   "reason": "TP +50% (mark +56.2% vs entry incl. costs; peak +56.2%; partial no; total proceeds 0.1468 ",
+   "entry": "2026-12-03T05:51:56",
+   "delay_s": "56",
+   "base_pass": null
   }
  ],
- "verdict": "belum final: 3/100 trade selesai"
+ "verdict": "belum final: 4/100 trade selesai"
 }
