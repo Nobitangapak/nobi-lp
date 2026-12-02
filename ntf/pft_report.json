@@ -246,14 +246,14 @@
    }
   ],
   "decisions": {
-   "REJECT": 585,
+   "REJECT": 591,
    "SCALP": 13,
    "NORMAL": 6
   },
   "rejects": {
    "MCAP": 11,
-   "GOLDEN": 538,
-   "B2": 6,
+   "GOLDEN": 543,
+   "B2": 7,
    "TIANG:": 7,
    "B1": 10,
    "B5": 5,
@@ -327,8 +327,8 @@
    "(b) B2 untuk quote non-SOL pada kurva = tidak diketahui -> tolak (bukan pelonggaran, lebih ketat); ambang likuiditas $4000 base tetap"
   ]
  },
- "updated": "2026-12-03 00:29:50 WIB",
- "updated_epoch": 1796232590,
+ "updated": "2026-12-03 00:33:54 WIB",
+ "updated_epoch": 1796232834,
  "label": "PAPER ONLY, aturan dasar OFF atas izin Nobita (t202u). Bukan trading nyata.",
  "lane": {
   "name": "pft_off",
@@ -336,7 +336,7 @@
   "alive": true,
   "pid": 274517,
   "supervisor_alive": true,
-  "newest_mark_age_s": 143
+  "newest_mark_age_s": null
  },
  "config": {
   "size_sol": 0.1,
@@ -350,50 +350,69 @@
   "priority_fee_sol": 0.001
  },
  "summary": {
-  "closed": 74,
-  "open": 2,
-  "wins": 19,
-  "losses": 55,
-  "wr_pct": 25.7,
-  "net_sol": -1.04411,
-  "bal_cash_sol": 1.75389,
+  "closed": 78,
+  "open": 0,
+  "wins": 20,
+  "losses": 58,
+  "wr_pct": 25.6,
+  "net_sol": -1.15643,
+  "bal_cash_sol": 1.84358,
   "start_balance_sol": 3.0,
-  "open_mtm_sol": 0.01348,
-  "avg_pnl_pct": -14.0,
+  "open_mtm_sol": 0.0,
+  "avg_pnl_pct": -14.7,
   "best_trade_share": null,
   "go_live_ok": false
  },
- "open": [
+ "open": [],
+ "closed": [
   {
+   "time": "2026-12-03 00:33:18 WIB",
    "sym": "Area51kitty",
    "ca": "6KnnUKiakB7VzWXB3eNnEWfzbp6zzJBZ1Wf9waHwpump",
-   "entry_time": "2026-12-03 00:16:16 WIB",
-   "entry_px_sol": 9.197041190185412e-08,
+   "pnl_sol": -0.028303,
+   "pnl_pct": -28.0,
+   "reason": "SL -20%",
    "base_pass": false,
-   "signal_time": "2026-12-03 00:15:00 WIB",
-   "mark_px_sol": 8.64235196227985e-08,
-   "mark_time": "2026-12-03 00:27:27 WIB",
-   "mark_age_s": 143,
-   "pnl_pct_mark": -6.0,
-   "peak_pct": 0.1,
-   "mtm_pnl_sol": -0.01311
+   "entry_time": "2026-12-03 00:16:16 WIB",
+   "hold_min": 17.0,
+   "signal_time": "2026-12-03 00:15:00"
   },
   {
+   "time": "2026-12-03 00:32:17 WIB",
+   "sym": "FRED",
+   "ca": "2EuKmwtrCu55geyxLmGvr4TEEPyn9VQ7Y8SccbGULKaf",
+   "pnl_sol": -0.052788,
+   "pnl_pct": -52.3,
+   "reason": "SL -20%",
+   "base_pass": false,
+   "entry_time": "2026-12-03 00:31:47 WIB",
+   "hold_min": 0.5,
+   "signal_time": "2026-12-03 00:30:00"
+  },
+  {
+   "time": "2026-12-03 00:31:47 WIB",
+   "sym": "Cryptocat",
+   "ca": "4MBhBJnhAUdb2i81VrwDzcGxkokx4vxCn9kjeb81VQAt",
+   "pnl_sol": -0.037886,
+   "pnl_pct": -37.5,
+   "reason": "SL -20%",
+   "base_pass": false,
+   "entry_time": "2026-12-03 00:31:41 WIB",
+   "hold_min": 0.1,
+   "signal_time": "2026-12-03 00:30:00"
+  },
+  {
+   "time": "2026-12-03 00:30:06 WIB",
    "sym": "Mouse",
    "ca": "gBKM3RNDbecwe1htd8nDekYoxT7HcJEh7zJXabXQG9f",
-   "entry_time": "2026-12-03 00:23:24 WIB",
-   "entry_px_sol": 1.7554708084870338e-07,
+   "pnl_sol": 0.006662,
+   "pnl_pct": 6.6,
+   "reason": "trailing -15% from peak (armed >= +25%)",
    "base_pass": false,
-   "signal_time": "2026-12-03 00:22:00 WIB",
-   "mark_px_sol": 2.386631535154625e-07,
-   "mark_time": "2026-12-03 00:27:27 WIB",
-   "mark_age_s": 143,
-   "pnl_pct_mark": 36.0,
-   "peak_pct": 36.0,
-   "mtm_pnl_sol": 0.0266
-  }
- ],
- "closed": [
+   "entry_time": "2026-12-03 00:23:24 WIB",
+   "hold_min": 6.7,
+   "signal_time": "2026-12-03 00:22:00"
+  },
   {
    "time": "2026-12-03 00:23:39 WIB",
    "sym": "wINU",
@@ -1357,7 +1376,11 @@
   -1.05567,
   -1.03262,
   -1.01525,
-  -1.04411
+  -1.04411,
+  -1.03745,
+  -1.07533,
+  -1.12812,
+  -1.15643
  ],
  "compare": {
   "base_pass": {
@@ -1370,36 +1393,36 @@
    "open_mtm_sol": 0
   },
   "base_fail": {
-   "closed": 66,
-   "wins": 16,
-   "wr_pct": 24.2,
-   "net_sol": -1.16364,
-   "avg_pnl_pct": -17.5,
-   "open": 2,
-   "open_mtm_sol": 0.01349
+   "closed": 70,
+   "wins": 17,
+   "wr_pct": 24.3,
+   "net_sol": -1.27596,
+   "avg_pnl_pct": -18.0,
+   "open": 0,
+   "open_mtm_sol": 0
   },
   "note": "base_pass = hasil aturan dasar (B1-B5 + bundle) saat entry; hanya informasi, tidak dipakai untuk memfilter."
  },
  "milestones": {
   "m50": {
    "target": 50,
-   "done": 74,
+   "done": 78,
    "pct": 100,
-   "wr_pct_so_far": 25.7,
-   "net_sol_so_far": -1.04411
+   "wr_pct_so_far": 25.6,
+   "net_sol_so_far": -1.15643
   },
   "m100": {
    "target": 100,
-   "done": 74,
-   "pct": 74.0,
-   "wr_pct_so_far": 25.7,
-   "net_sol_so_far": -1.04411
+   "done": 78,
+   "pct": 78.0,
+   "wr_pct_so_far": 25.6,
+   "net_sol_so_far": -1.15643
   }
  },
  "signals": {
-  "batches": 80,
-  "tokens_evaluated": 203,
-  "entered": 76,
+  "batches": 81,
+  "tokens_evaluated": 205,
+  "entered": 78,
   "not_entered": {
    "unknown liquidity (impact not computable)": 1,
    "DATA no market price (fail-closed)": 10,
