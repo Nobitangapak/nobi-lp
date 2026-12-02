@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02 12:51:27 WIB",
- "updated_epoch": 1796190687,
+ "updated": "2026-12-02 12:54:28 WIB",
+ "updated_epoch": 1796190868,
  "label": "PAPER ONLY, aturan dasar OFF atas izin Nobita (t202u). Bukan trading nyata.",
  "lane": {
   "name": "pft_off",
@@ -8,7 +8,7 @@
   "alive": true,
   "pid": 274517,
   "supervisor_alive": true,
-  "newest_mark_age_s": 25
+  "newest_mark_age_s": 11
  },
  "config": {
   "size_sol": 0.1,
@@ -23,14 +23,14 @@
  },
  "summary": {
   "closed": 18,
-  "open": 3,
+  "open": 4,
   "wins": 5,
   "losses": 13,
   "wr_pct": 27.8,
   "net_sol": -0.04776,
-  "bal_cash_sol": 2.64924,
+  "bal_cash_sol": 2.54824,
   "start_balance_sol": 3.0,
-  "open_mtm_sol": -0.00808,
+  "open_mtm_sol": -0.00062,
   "avg_pnl_pct": -2.6,
   "best_trade_share": null,
   "go_live_ok": false
@@ -43,12 +43,12 @@
    "entry_px_sol": 4.393210301611349e-08,
    "base_pass": false,
    "signal_time": "2026-12-02 11:22:00 WIB",
-   "mark_px_sol": 4.361878453038674e-08,
-   "mark_time": "2026-12-02 12:51:03 WIB",
-   "mark_age_s": 25,
-   "pnl_pct_mark": -0.7,
-   "peak_pct": -0.7,
-   "mtm_pnl_sol": -0.00808
+   "mark_px_sol": 4.3667035398230096e-08,
+   "mark_time": "2026-12-02 12:54:18 WIB",
+   "mark_age_s": 11,
+   "pnl_pct_mark": -0.6,
+   "peak_pct": -0.6,
+   "mtm_pnl_sol": -0.00798
   },
   {
    "sym": "HOLD",
@@ -57,10 +57,12 @@
    "entry_px_sol": 3.0473204419889504e-07,
    "base_pass": false,
    "signal_time": "2026-12-02 12:50:00 WIB",
-   "mark_px_sol": null,
-   "pnl_pct_mark": null,
-   "mtm_pnl_sol": null,
-   "note": "belum ada mark"
+   "mark_px_sol": 3.5536504424778764e-07,
+   "mark_time": "2026-12-02 12:54:18 WIB",
+   "mark_age_s": 11,
+   "pnl_pct_mark": 16.6,
+   "peak_pct": 16.6,
+   "mtm_pnl_sol": 0.00831
   },
   {
    "sym": "NESSUS",
@@ -69,10 +71,26 @@
    "entry_px_sol": 3.2792127071823203e-08,
    "base_pass": false,
    "signal_time": "2026-12-02 12:50:00 WIB",
-   "mark_px_sol": null,
-   "pnl_pct_mark": null,
-   "mtm_pnl_sol": null,
-   "note": "belum ada mark"
+   "mark_px_sol": 3.082134955752213e-08,
+   "mark_time": "2026-12-02 12:54:18 WIB",
+   "mark_age_s": 11,
+   "pnl_pct_mark": -6.0,
+   "peak_pct": -2.9,
+   "mtm_pnl_sol": -0.01309
+  },
+  {
+   "sym": "Appix0",
+   "ca": "7wvvpZ25wmaYv24RmwydCW6zw8Zeju8KgEvjh3WVpump",
+   "entry_time": "2026-12-02 12:51:29 WIB",
+   "entry_px_sol": 1.3153839779005527e-06,
+   "base_pass": false,
+   "signal_time": "2026-12-02 12:50:00 WIB",
+   "mark_px_sol": 1.5873893805309737e-06,
+   "mark_time": "2026-12-02 12:54:18 WIB",
+   "mark_age_s": 11,
+   "pnl_pct_mark": 20.7,
+   "peak_pct": 35.2,
+   "mtm_pnl_sol": 0.01215
   }
  ],
  "closed": [
@@ -329,8 +347,8 @@
    "wr_pct": 31.2,
    "net_sol": 0.05581,
    "avg_pnl_pct": 3.5,
-   "open": 3,
-   "open_mtm_sol": -0.00808
+   "open": 4,
+   "open_mtm_sol": -0.00061
   },
   "note": "base_pass = hasil aturan dasar (B1-B5 + bundle) saat entry; hanya informasi, tidak dipakai untuk memfilter."
  },
@@ -352,8 +370,8 @@
  },
  "signals": {
   "batches": 7,
-  "tokens_evaluated": 24,
-  "entered": 21,
+  "tokens_evaluated": 25,
+  "entered": 22,
   "not_entered": {
    "unknown liquidity (impact not computable)": 1,
    "DATA no market price (fail-closed)": 1,
