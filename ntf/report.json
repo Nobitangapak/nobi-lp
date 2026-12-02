@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-02 07:29:43 WIB",
- "generated_ts": 1796171383,
+ "generated": "2026-12-02 08:30:39 WIB",
+ "generated_ts": 1796175039,
  "strategy": "nobitatradefinal",
  "mode": "PAPER_ONLY",
  "forward": {
@@ -9,35 +9,35 @@
    "alive": true,
    "pid": 176008,
    "log_age_s": 2,
-   "balance": 4.374572187653851,
-   "scans_total": 383,
+   "balance": 4.011309932617559,
+   "scans_total": 460,
    "first_scan": "2026-12-02 05:34:10 WIB",
    "open": [],
    "reasons_hour": {
-    "PRE mcap outside band": 4774,
-    "PRE feed not from birth (fail-closed)": 1217,
-    "S5 dev already sold": 847,
-    "T1 on-chain dev holding >5%": 218,
-    "PRE buySOL60 outside band": 128,
-    "B4 liq (pre)": 9
+    "PRE mcap outside band": 558,
+    "S5 dev already sold": 183,
+    "PRE buySOL60 outside band": 43,
+    "cooldown/one trade per coin": 13,
+    "B4 liq (pre)": 5,
+    "PRE feed not from birth (fail-closed)": 4
    }
   },
   "total": {
-   "n": 3,
-   "wr": 0.3333333333333333,
-   "avg": -0.208476,
-   "net": -0.625428,
-   "dd": 0.723663,
+   "n": 4,
+   "wr": 0.25,
+   "avg": -0.2471725,
+   "net": -0.98869,
+   "dd": 1.086925,
    "top": null
   },
-  "since_last_report": 0,
+  "since_last_report": 1,
   "blocks_complete": [],
   "block_in_progress": {
-   "n": 3,
-   "wr": 0.3333333333333333,
-   "avg": -0.208476,
-   "net": -0.625428,
-   "dd": 0.723663,
+   "n": 4,
+   "wr": 0.25,
+   "avg": -0.2471725,
+   "net": -0.98869,
+   "dd": 1.086925,
    "top": null
   },
   "pass_bar": {
@@ -65,12 +65,18 @@
     "time": "2026-12-02T06:29:31",
     "pnl": -0.42921,
     "reason": "SL -40%"
+   },
+   {
+    "time": "2026-12-02T07:59:30",
+    "pnl": -0.36326,
+    "reason": "SL -40%"
    }
   ],
   "equity": [
    0.09824,
    -0.19622,
-   -0.62543
+   -0.62543,
+   -0.98869
   ]
  },
  "backtest": {
@@ -498,6 +504,6 @@
  "state": {
   "last_reported_trade_count": 3,
   "last_reported_blocks": 0,
-  "marked_at": "2026-12-02 06:29:39 WIB"
+  "marked_at": "2026-12-02 07:29:46 WIB"
  }
 }
