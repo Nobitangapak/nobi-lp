@@ -1,6 +1,6 @@
 {
  "label": "PAPER ONLY. Lane tp50sl50: entri hanya koin /pft layak (kuotasi SOL, aktif >=11/15 menit, ret_pre15>=0); exit TP +50% jual semua, SL -50%, time stop 8 jam, aturan dasar OFF atas izin t202u. Hipotesis belum terbukti. Bukan trading nyata.",
- "updated": "2026-12-03 15:17:30 WIB",
+ "updated": "2026-12-03 15:20:32 WIB",
  "alive": true,
  "pid": 1017064,
  "config": {
@@ -50,26 +50,26 @@
   {
    "ca": "9bGVLG2wB1zPE1kynkMe5McMLgqTK17ZESr4otZRpump",
    "sym": "NAEST",
-   "age_min": 14,
-   "pct": 5.3,
+   "age_min": 17,
+   "pct": -1.1,
    "peak_pct": 17.5,
-   "mark_age_s": 5
-  },
-  {
-   "ca": "BohtV4nrSYwxe7CNHNRshKk6kEY1Bjcw4kDtXy9F1RFH",
-   "sym": "QOOMER",
-   "age_min": 8,
-   "pct": -18.0,
-   "peak_pct": -2.9,
-   "mark_age_s": 5
+   "mark_age_s": 2
   },
   {
    "ca": "6PurG3RvArb2hDG7AwQJa2X5W6C2Se9PNm6XUifkpump",
    "sym": "Buppnut",
-   "age_min": 195,
-   "pct": -41.0,
+   "age_min": 198,
+   "pct": -41.1,
    "peak_pct": 5.9,
-   "mark_age_s": 5
+   "mark_age_s": 2
+  },
+  {
+   "ca": "BohtV4nrSYwxe7CNHNRshKk6kEY1Bjcw4kDtXy9F1RFH",
+   "sym": "QOOMER",
+   "age_min": 11,
+   "pct": -42.2,
+   "peak_pct": 3.5,
+   "mark_age_s": 2
   }
  ],
  "closed": [
