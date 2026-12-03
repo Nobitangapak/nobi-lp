@@ -1,6 +1,6 @@
 {
  "label": "PAPER ONLY. Lane tp50sl50: entri hanya koin /pft layak (kuotasi SOL, aktif >=11/15 menit, ret_pre15>=0); exit TP +50% jual semua, SL -50%, time stop 8 jam, aturan dasar OFF atas izin t202u. Hipotesis belum terbukti. Bukan trading nyata.",
- "updated": "2026-12-03 16:57:23 WIB",
+ "updated": "2026-12-03 17:00:24 WIB",
  "alive": true,
  "pid": 1017064,
  "config": {
@@ -22,23 +22,23 @@
   "slippage_floor": 0.03,
   "priority_fee_sol": 0.001
  },
- "balance_sol": 4.0524,
+ "balance_sol": 4.2012,
  "summary": {
-  "closed": 25,
+  "closed": 26,
   "target": 100,
-  "wins": 9,
+  "wins": 10,
   "losses": 16,
-  "wr_pct": 36.0,
-  "net_sol": -0.5436,
-  "avg_win_sol": 0.0509,
+  "wr_pct": 38.5,
+  "net_sol": -0.4958,
+  "avg_win_sol": 0.0506,
   "avg_loss_sol": -0.0626,
   "payoff": 0.81,
   "best_trade_sol": 0.0721,
-  "net_ex_best": -0.6157,
-  "net_ex_best2": -0.6763,
+  "net_ex_best": -0.5679,
+  "net_ex_best2": -0.6284,
   "profit_from_single_trade": false,
   "exits": {
-   "TP": 9,
+   "TP": 10,
    "trail": 0,
    "SL": 16,
    "time": 0,
@@ -48,36 +48,28 @@
  },
  "open": [
   {
-   "ca": "Hi9p3avAFagyfGqga8rv7XEuyKWXxU4zAPToVUN7pump",
-   "sym": "NECTAR",
-   "age_min": 3,
-   "pct": 29.5,
-   "peak_pct": 29.5,
-   "mark_age_s": 2
-  },
-  {
    "ca": "646Zuv8X9EZJVvkuJZzpRbeoru26Thfrm1nYX1fGpump",
    "sym": "PQC",
-   "age_min": 68,
-   "pct": 7.6,
+   "age_min": 71,
+   "pct": 3.7,
    "peak_pct": 42.7,
-   "mark_age_s": 2
+   "mark_age_s": 5
   },
   {
    "ca": "6PurG3RvArb2hDG7AwQJa2X5W6C2Se9PNm6XUifkpump",
    "sym": "Buppnut",
-   "age_min": 295,
-   "pct": -35.0,
+   "age_min": 298,
+   "pct": -34.7,
    "peak_pct": 5.9,
-   "mark_age_s": 2
+   "mark_age_s": 5
   },
   {
    "ca": "BAUB4B6ArZFfZoyEytyuvAhBSWAd7QdXjt6HXrggpump",
    "sym": "babychud",
-   "age_min": 48,
-   "pct": -48.1,
+   "age_min": 51,
+   "pct": -48.5,
    "peak_pct": -2.9,
-   "mark_age_s": 2
+   "mark_age_s": 5
   }
  ],
  "closed": [
@@ -355,7 +347,18 @@
    "entry": "2026-12-03T15:36:17",
    "delay_s": "77",
    "base_pass": null
+  },
+  {
+   "time": "2026-12-03T16:58:11",
+   "ca": "Hi9p3avAFagyfGqga8rv7XEuyKWXxU4zAPToVUN7pump",
+   "sym": "NECTAR",
+   "pnl": 0.047868,
+   "kind": "TP",
+   "reason": "TP +50% (mark +58.4% vs entry incl. costs; peak +58.4%; partial no; total proceeds 0.1489 ",
+   "entry": "2026-12-03T16:54:05",
+   "delay_s": "65",
+   "base_pass": null
   }
  ],
- "verdict": "belum final: 25/100 trade selesai"
+ "verdict": "belum final: 26/100 trade selesai"
 }
