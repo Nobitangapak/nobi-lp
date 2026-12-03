@@ -1,6 +1,6 @@
 {
  "label": "PAPER ONLY. Lane tp50sl50: entri hanya koin /pft layak (kuotasi SOL, aktif >=11/15 menit, ret_pre15>=0); exit TP +50% jual semua, SL -50%, time stop 8 jam, aturan dasar OFF atas izin t202u. Hipotesis belum terbukti. Bukan trading nyata.",
- "updated": "2026-12-03 19:23:44 WIB",
+ "updated": "2026-12-03 19:36:10 WIB",
  "alive": true,
  "pid": 1017064,
  "config": {
@@ -48,28 +48,28 @@
  },
  "open": [
   {
-   "ca": "SQNTdrMAUfyocQNgAzFR1aGn7sutMtvSYvTPqcR27bX",
-   "sym": "SQNT",
-   "age_min": 3,
-   "pct": 24.9,
-   "peak_pct": 24.9,
-   "mark_age_s": 1
-  },
-  {
    "ca": "34tvt2qrwqCLvBqa9Z2Zgso7wcbAtT7Qh99qpQM5ESyz",
    "sym": "PqSC",
-   "age_min": 72,
+   "age_min": 84,
    "pct": -14.3,
    "peak_pct": 7.1,
-   "mark_age_s": 1
+   "mark_age_s": 2
   },
   {
    "ca": "646Zuv8X9EZJVvkuJZzpRbeoru26Thfrm1nYX1fGpump",
    "sym": "PQC",
-   "age_min": 214,
-   "pct": -26.2,
+   "age_min": 227,
+   "pct": -26.0,
    "peak_pct": 42.7,
-   "mark_age_s": 1
+   "mark_age_s": 2
+  },
+  {
+   "ca": "SQNTdrMAUfyocQNgAzFR1aGn7sutMtvSYvTPqcR27bX",
+   "sym": "SQNT",
+   "age_min": 16,
+   "pct": -28.4,
+   "peak_pct": 33.1,
+   "mark_age_s": 2
   }
  ],
  "closed": [
