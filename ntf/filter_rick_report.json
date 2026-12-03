@@ -1,6 +1,6 @@
 {
  "label": "PAPER ONLY. Lane filter_rick: entri HANYA jika lolos filter data (kuotasi SOL, top10<=20%, >=14/15 menit aktif), TP +100%, SL -50%, time stop 8 jam, aturan dasar OFF atas izin t202u. Hipotesis belum terbukti. Bukan trading nyata.",
- "updated": "2026-12-03 07:18:00 WIB",
+ "updated": "2026-12-03 07:37:01 WIB",
  "alive": true,
  "pid": 652519,
  "config": {
@@ -14,25 +14,25 @@
   "slippage_floor": 0.03,
   "priority_fee_sol": 0.001
  },
- "balance_sol": 4.4171,
+ "balance_sol": 4.4714,
  "summary": {
-  "closed": 9,
+  "closed": 10,
   "target": 100,
   "wins": 2,
-  "losses": 7,
-  "wr_pct": 22.2,
-  "net_sol": -0.2799,
+  "losses": 8,
+  "wr_pct": 20.0,
+  "net_sol": -0.3266,
   "avg_win_sol": 0.1003,
-  "avg_loss_sol": -0.0687,
-  "payoff": 1.46,
+  "avg_loss_sol": -0.0659,
+  "payoff": 1.52,
   "best_trade_sol": 0.1029,
-  "net_ex_best": -0.3828,
-  "net_ex_best2": -0.4806,
+  "net_ex_best": -0.4294,
+  "net_ex_best2": -0.5272,
   "profit_from_single_trade": false,
   "exits": {
    "TP": 2,
    "SL": 7,
-   "time": 0,
+   "time": 1,
    "other": 0
   },
   "breakeven_wr_note": "TP +100% vs SL -50% needs WR > ~35% before costs (about 36-40% after fees/slippage) to break even"
@@ -41,24 +41,16 @@
   {
    "ca": "22EoLqeS29pkmaaCarH916JD5QPasGdvtJYbwKwHpump",
    "sym": "INVEST",
-   "age_min": 121,
-   "pct": -4.5,
+   "age_min": 140,
+   "pct": -11.5,
    "peak_pct": 72.0,
    "mark_age_s": 3
   },
   {
    "ca": "BbnBjP2YeNdh8aQ1jecV2w98xsNW31KRE53r9jaspump",
    "sym": "chicken",
-   "age_min": 186,
-   "pct": -13.3,
-   "peak_pct": -2.9,
-   "mark_age_s": 3
-  },
-  {
-   "ca": "BLnVujy7YkktEoHVHyfE1VLuBJczptzrDUwXKevQpump",
-   "sym": "slopanion",
-   "age_min": 462,
-   "pct": -41.3,
+   "age_min": 205,
+   "pct": -13.6,
    "peak_pct": -2.9,
    "mark_age_s": 3
   }
@@ -162,7 +154,18 @@
    "entry": "2026-12-03T06:54:15",
    "delay_s": "75",
    "base_pass": null
+  },
+  {
+   "time": "2026-12-03T07:36:15",
+   "ca": "BLnVujy7YkktEoHVHyfE1VLuBJczptzrDUwXKevQpump",
+   "sym": "slopanion",
+   "pnl": -0.046659,
+   "kind": "time",
+   "reason": "time stop 8h (mark -41.5% vs entry incl. costs; peak -2.9%)",
+   "entry": "2026-12-02T23:36:13",
+   "delay_s": "73",
+   "base_pass": null
   }
  ],
- "verdict": "belum final: 9/100 trade selesai"
+ "verdict": "belum final: 10/100 trade selesai"
 }
