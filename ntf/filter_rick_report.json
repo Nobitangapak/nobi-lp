@@ -1,6 +1,6 @@
 {
  "label": "PAPER ONLY. Lane filter_rick: entri HANYA jika lolos filter data (kuotasi SOL, top10<=20%, >=14/15 menit aktif), TP +100%, SL -50%, time stop 8 jam, aturan dasar OFF atas izin t202u. Hipotesis belum terbukti. Bukan trading nyata.",
- "updated": "2026-12-03 12:28:13 WIB",
+ "updated": "2026-12-03 12:31:14 WIB",
  "alive": true,
  "pid": 652519,
  "config": {
@@ -39,36 +39,36 @@
  },
  "open": [
   {
-   "ca": "3VNuYA3NK91NJY2xfQ3jGyfN5byAfBmyQYXLcPYTpump",
-   "sym": "Upcember",
-   "age_min": 257,
-   "pct": -3.6,
-   "peak_pct": -2.9,
-   "mark_age_s": 6
-  },
-  {
    "ca": "3eYrJo19rdLNZ7BCbt7p39h3HTNHc9NiDSEu1jM9pump",
    "sym": "NAN",
-   "age_min": 226,
-   "pct": -4.9,
+   "age_min": 229,
+   "pct": 33.0,
    "peak_pct": 86.3,
-   "mark_age_s": 6
+   "mark_age_s": 5
+  },
+  {
+   "ca": "3VNuYA3NK91NJY2xfQ3jGyfN5byAfBmyQYXLcPYTpump",
+   "sym": "Upcember",
+   "age_min": 260,
+   "pct": -3.4,
+   "peak_pct": -2.9,
+   "mark_age_s": 5
   },
   {
    "ca": "22EoLqeS29pkmaaCarH916JD5QPasGdvtJYbwKwHpump",
    "sym": "INVEST",
-   "age_min": 431,
-   "pct": -10.0,
+   "age_min": 434,
+   "pct": -9.8,
    "peak_pct": 72.0,
-   "mark_age_s": 6
+   "mark_age_s": 5
   },
   {
    "ca": "7eQNps4YP7eDFztaF5UoPrFoctHZo5iQYuzYoc7Lpump",
    "sym": "Hooks",
-   "age_min": 25,
-   "pct": -24.6,
+   "age_min": 28,
+   "pct": -24.5,
    "peak_pct": -2.7,
-   "mark_age_s": 6
+   "mark_age_s": 5
   }
  ],
  "closed": [
