@@ -1,6 +1,6 @@
 {
  "label": "PAPER ONLY. Lane scale_mom: entri hanya jika kuotasi SOL, aktif >=11/15 menit, ret_pre15>=0; exit SL -50%, jual 50% di +50%, sisa trailing 30%, time stop 8 jam, aturan dasar OFF atas izin t202u. Hipotesis belum terbukti. Bukan trading nyata.",
- "updated": "2026-12-03 07:46:23 WIB",
+ "updated": "2026-12-03 08:01:24 WIB",
  "alive": true,
  "pid": 978350,
  "config": {
@@ -22,7 +22,7 @@
   "slippage_floor": 0.03,
   "priority_fee_sol": 0.001
  },
- "balance_sol": 4.4363,
+ "balance_sol": 4.508,
  "summary": {
   "closed": 11,
   "target": 100,
@@ -50,18 +50,18 @@
   {
    "ca": "7o7rvSETpdDpVwPEPLUAUseS1pzMZL92yCe39JMppump",
    "sym": "Doxxed",
-   "age_min": 88,
-   "pct": 58.9,
-   "peak_pct": 58.9,
-   "mark_age_s": 7
+   "age_min": 103,
+   "pct": 199.1,
+   "peak_pct": 230.7,
+   "mark_age_s": 6
   },
   {
    "ca": "h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump",
    "sym": "LIANG",
-   "age_min": 73,
-   "pct": -24.9,
-   "peak_pct": 3.0,
-   "mark_age_s": 7
+   "age_min": 88,
+   "pct": 48.0,
+   "peak_pct": 53.6,
+   "mark_age_s": 6
   }
  ],
  "closed": [
