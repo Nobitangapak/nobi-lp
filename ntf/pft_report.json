@@ -15,13 +15,13 @@
    "bundle_scalp_cap": 10
   },
   "summary": {
-   "closed": 31,
-   "open": 1,
-   "wins": 13,
-   "wr_pct": 41.9,
-   "net_sol": -0.32928,
-   "bal_cash_sol": 2.61972,
-   "open_mtm_sol": -0.00608,
+   "closed": 32,
+   "open": 0,
+   "wins": 14,
+   "wr_pct": 43.8,
+   "net_sol": -0.32542,
+   "bal_cash_sol": 2.67458,
+   "open_mtm_sol": 0.0,
    "go_live_ok": false
   },
   "by_mode": {
@@ -32,10 +32,10 @@
     "net_sol": -0.25249
    },
    "SCALP": {
-    "closed": 22,
-    "wins": 10,
-    "wr_pct": 45.5,
-    "net_sol": -0.07679
+    "closed": 23,
+    "wins": 11,
+    "wr_pct": 47.8,
+    "net_sol": -0.07293
    }
   },
   "by_hour": {
@@ -46,26 +46,24 @@
     "net_sol": -0.12352
    },
    "offhour": {
-    "closed": 19,
-    "wins": 6,
-    "wr_pct": 31.6,
-    "net_sol": -0.20576
+    "closed": 20,
+    "wins": 7,
+    "wr_pct": 35.0,
+    "net_sol": -0.2019
    }
   },
-  "open": [
+  "open": [],
+  "closed": [
    {
+    "time": "2026-12-03 19:23:58 WIB",
     "sym": "goldcoin",
     "ca": "4Y26WHURqnvryLmh5nmhh121aH9R4WvpNgjam4UPpump",
     "mode": "SCALP",
-    "size_sol": 0.05,
-    "entry_time": "2026-12-03 19:20:27 WIB",
-    "signal_time": "2026-12-03 19:19:00 WIB",
-    "mark_age_s": 13,
-    "pnl_pct_mark": -2.9,
-    "mtm_pnl_sol": -0.00608
-   }
-  ],
-  "closed": [
+    "pnl_sol": 0.003859,
+    "pnl_pct": 7.6,
+    "reason": "TP +15%",
+    "tag": "MATERI_SCALP|Thu|h19|offhour"
+   },
    {
     "time": "2026-12-03 15:49:39 WIB",
     "sym": "pqchain",
@@ -397,13 +395,13 @@
   "milestones": {
    "50": {
     "target": 50,
-    "done": 31,
-    "pct": 62.0
+    "done": 32,
+    "pct": 64.0
    },
    "100": {
     "target": 100,
-    "done": 31,
-    "pct": 31.0
+    "done": 32,
+    "pct": 32.0
    }
   },
   "retro": {
@@ -460,8 +458,8 @@
    "(b) B2 untuk quote non-SOL pada kurva = tidak diketahui -> tolak (bukan pelonggaran, lebih ketat); ambang likuiditas $4000 base tetap"
   ]
  },
- "updated": "2026-12-03 19:20:40 WIB",
- "updated_epoch": 1796300440,
+ "updated": "2026-12-03 19:24:38 WIB",
+ "updated_epoch": 1796300678,
  "label": "PAPER ONLY, aturan dasar OFF atas izin Nobita (t202u). Bukan trading nyata.",
  "lane": {
   "name": "pft_off",
