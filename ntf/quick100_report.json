@@ -1,6 +1,6 @@
 {
  "label": "PAPER ONLY. Lane quick100: entri langsung saat sinyal /pft, TP +100%, SL -50% (t226u), time stop 8 jam, aturan dasar OFF atas izin t202u. Bukan trading nyata.",
- "updated": "2026-12-03 09:03:01 WIB",
+ "updated": "2026-12-03 09:19:03 WIB",
  "alive": true,
  "pid": 596014,
  "config": {
@@ -14,25 +14,25 @@
   "slippage_floor": 0.03,
   "priority_fee_sol": 0.001
  },
- "balance_sol": 2.4784,
+ "balance_sol": 2.5595,
  "summary": {
-  "closed": 80,
+  "closed": 81,
   "target": 100,
   "wins": 13,
-  "losses": 67,
-  "wr_pct": 16.2,
-  "net_sol": -2.2186,
+  "losses": 68,
+  "wr_pct": 16.0,
+  "net_sol": -2.2385,
   "avg_win_sol": 0.1048,
-  "avg_loss_sol": -0.0535,
-  "payoff": 1.96,
+  "avg_loss_sol": -0.053,
+  "payoff": 1.98,
   "best_trade_sol": 0.1515,
-  "net_ex_best": -2.3702,
-  "net_ex_best2": -2.4978,
+  "net_ex_best": -2.39,
+  "net_ex_best2": -2.5176,
   "profit_from_single_trade": false,
   "exits": {
    "TP": 13,
    "SL": 47,
-   "time": 20,
+   "time": 21,
    "other": 0
   },
   "breakeven_wr_note": "TP +100% vs SL -50% needs WR > ~35% before costs (about 36-40% after fees/slippage) to break even"
@@ -41,26 +41,18 @@
   {
    "ca": "9f4mG6aMKEdjSYmPhYPvnpT2VbXowYavzf8oR3sypump",
    "sym": "VALERIE",
-   "age_min": 318,
-   "pct": -1.1,
+   "age_min": 334,
+   "pct": -1.0,
    "peak_pct": 0.1,
-   "mark_age_s": 5
-  },
-  {
-   "ca": "6cLfCNiw51MBTV2Dy47xCJeqybBLsn84d48hHP7opump",
-   "sym": "Appy",
-   "age_min": 465,
-   "pct": -13.3,
-   "peak_pct": 10.5,
-   "mark_age_s": 5
+   "mark_age_s": 7
   },
   {
    "ca": "44fH8uGUuyE7m2qLJ2u5dkD72v92iEAyoien3AZSpump",
    "sym": "LFG",
-   "age_min": 386,
-   "pct": -22.9,
+   "age_min": 402,
+   "pct": -22.7,
    "peak_pct": -2.9,
-   "mark_age_s": 5
+   "mark_age_s": 7
   }
  ],
  "closed": [
@@ -943,7 +935,18 @@
    "entry": "2026-12-03T01:02:05",
    "delay_s": "65",
    "base_pass": null
+  },
+  {
+   "time": "2026-12-03T09:18:06",
+   "ca": "6cLfCNiw51MBTV2Dy47xCJeqybBLsn84d48hHP7opump",
+   "sym": "Appy",
+   "pnl": -0.019846,
+   "kind": "time",
+   "reason": "time stop 8h (mark -13.1% vs entry incl. costs; peak +10.5%)",
+   "entry": "2026-12-03T01:18:06",
+   "delay_s": "66",
+   "base_pass": null
   }
  ],
- "verdict": "belum final: 80/100 trade selesai"
+ "verdict": "belum final: 81/100 trade selesai"
 }
