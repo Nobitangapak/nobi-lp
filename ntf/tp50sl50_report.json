@@ -1,6 +1,6 @@
 {
  "label": "PAPER ONLY. Lane tp50sl50: entri hanya koin /pft layak (kuotasi SOL, aktif >=11/15 menit, ret_pre15>=0); exit TP +50% jual semua, SL -50%, time stop 8 jam, aturan dasar OFF atas izin t202u. Hipotesis belum terbukti. Bukan trading nyata.",
- "updated": "2026-12-03 07:42:27 WIB",
+ "updated": "2026-12-03 07:46:26 WIB",
  "alive": true,
  "pid": 1017064,
  "config": {
@@ -22,25 +22,25 @@
   "slippage_floor": 0.03,
   "priority_fee_sol": 0.001
  },
- "balance_sol": 4.402,
+ "balance_sol": 4.5688,
  "summary": {
-  "closed": 8,
+  "closed": 10,
   "target": 100,
-  "wins": 2,
-  "losses": 6,
-  "wr_pct": 25.0,
-  "net_sol": -0.295,
-  "avg_win_sol": 0.0445,
-  "avg_loss_sol": -0.064,
-  "payoff": 0.7,
-  "best_trade_sol": 0.0458,
-  "net_ex_best": -0.3407,
-  "net_ex_best2": -0.384,
+  "wins": 3,
+  "losses": 7,
+  "wr_pct": 30.0,
+  "net_sol": -0.3302,
+  "avg_win_sol": 0.0454,
+  "avg_loss_sol": -0.0667,
+  "payoff": 0.68,
+  "best_trade_sol": 0.0473,
+  "net_ex_best": -0.3776,
+  "net_ex_best2": -0.4233,
   "profit_from_single_trade": false,
   "exits": {
-   "TP": 2,
+   "TP": 3,
    "trail": 0,
-   "SL": 6,
+   "SL": 7,
    "time": 0,
    "other": 0
   },
@@ -48,28 +48,12 @@
  },
  "open": [
   {
-   "ca": "7o7rvSETpdDpVwPEPLUAUseS1pzMZL92yCe39JMppump",
-   "sym": "Doxxed",
-   "age_min": 84,
-   "pct": 7.3,
-   "peak_pct": 35.9,
-   "mark_age_s": 114
-  },
-  {
    "ca": "h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump",
    "sym": "LIANG",
-   "age_min": 69,
-   "pct": -25.6,
+   "age_min": 73,
+   "pct": -24.9,
    "peak_pct": 3.0,
-   "mark_age_s": 114
-  },
-  {
-   "ca": "EWUHx9DrPszzt3hjCoawnWGC3mVVAoU9KqfHnQdXpump",
-   "sym": "POOCH",
-   "age_min": 5,
-   "pct": -32.5,
-   "peak_pct": -2.9,
-   "mark_age_s": 114
+   "mark_age_s": 3
   }
  ],
  "closed": [
@@ -160,7 +144,29 @@
    "entry": "2026-12-03T06:54:16",
    "delay_s": "76",
    "base_pass": null
+  },
+  {
+   "time": "2026-12-03T07:42:27",
+   "ca": "EWUHx9DrPszzt3hjCoawnWGC3mVVAoU9KqfHnQdXpump",
+   "sym": "POOCH",
+   "pnl": -0.082601,
+   "kind": "SL",
+   "reason": "SL -50% (mark -79.5% vs entry incl. costs; peak -2.9%; partial no; total proceeds 0.0184 S",
+   "entry": "2026-12-03T07:37:12",
+   "delay_s": "72",
+   "base_pass": null
+  },
+  {
+   "time": "2026-12-03T07:42:56",
+   "ca": "7o7rvSETpdDpVwPEPLUAUseS1pzMZL92yCe39JMppump",
+   "sym": "Doxxed",
+   "pnl": 0.047325,
+   "kind": "TP",
+   "reason": "TP +50% (mark +57.9% vs entry incl. costs; peak +57.9%; partial no; total proceeds 0.1483 ",
+   "entry": "2026-12-03T06:18:26",
+   "delay_s": "86",
+   "base_pass": null
   }
  ],
- "verdict": "belum final: 8/100 trade selesai"
+ "verdict": "belum final: 10/100 trade selesai"
 }
