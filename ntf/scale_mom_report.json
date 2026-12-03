@@ -1,6 +1,6 @@
 {
  "label": "PAPER ONLY. Lane scale_mom: entri hanya jika kuotasi SOL, aktif >=11/15 menit, ret_pre15>=0; exit SL -50%, jual 50% di +50%, sisa trailing 30%, time stop 8 jam, aturan dasar OFF atas izin t202u. Hipotesis belum terbukti. Bukan trading nyata.",
- "updated": "2026-12-03 06:59:50 WIB",
+ "updated": "2026-12-03 07:02:51 WIB",
  "alive": true,
  "pid": 978350,
  "config": {
@@ -22,7 +22,7 @@
   "slippage_floor": 0.03,
   "priority_fee_sol": 0.001
  },
- "balance_sol": 4.2298,
+ "balance_sol": 4.3014,
  "summary": {
   "closed": 7,
   "target": 100,
@@ -48,44 +48,44 @@
  },
  "open": [
   {
-   "ca": "AzeZdSxF6g7BxDiemMmzKhfiSXXdoD3MALGqeJNR9Rrp",
-   "sym": "FWIP",
-   "age_min": 33,
-   "pct": 42.0,
-   "peak_pct": 44.7,
-   "mark_age_s": 1
-  },
-  {
    "ca": "HgVL68JBHMsAcAtjKJUCd8vNLQXJzadAznpdh5fwpump",
    "sym": "0x",
-   "age_min": 5,
-   "pct": 19.2,
-   "peak_pct": 25.5,
-   "mark_age_s": 1
+   "age_min": 9,
+   "pct": 34.9,
+   "peak_pct": 37.7,
+   "mark_age_s": 4
   },
   {
-   "ca": "FXwqWNqXnWitXU2w2CUgK8PQnSwEq3LGjgqiZKuTpump",
-   "sym": "PETRYK",
-   "age_min": 6,
-   "pct": -16.4,
-   "peak_pct": -2.9,
-   "mark_age_s": 1
+   "ca": "AzeZdSxF6g7BxDiemMmzKhfiSXXdoD3MALGqeJNR9Rrp",
+   "sym": "FWIP",
+   "age_min": 36,
+   "pct": 18.7,
+   "peak_pct": 53.5,
+   "mark_age_s": 4
   },
   {
    "ca": "7o7rvSETpdDpVwPEPLUAUseS1pzMZL92yCe39JMppump",
    "sym": "Doxxed",
-   "age_min": 42,
-   "pct": -29.5,
+   "age_min": 45,
+   "pct": -13.8,
    "peak_pct": 35.8,
-   "mark_age_s": 1
+   "mark_age_s": 4
+  },
+  {
+   "ca": "FXwqWNqXnWitXU2w2CUgK8PQnSwEq3LGjgqiZKuTpump",
+   "sym": "PETRYK",
+   "age_min": 9,
+   "pct": -16.4,
+   "peak_pct": -2.9,
+   "mark_age_s": 4
   },
   {
    "ca": "h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump",
    "sym": "LIANG",
-   "age_min": 26,
-   "pct": -30.6,
+   "age_min": 29,
+   "pct": -29.4,
    "peak_pct": -1.6,
-   "mark_age_s": 1
+   "mark_age_s": 4
   }
  ],
  "closed": [
