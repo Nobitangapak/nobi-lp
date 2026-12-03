@@ -1,6 +1,6 @@
 {
  "label": "PAPER ONLY. Lane filter_rick: entri HANYA jika lolos filter data (kuotasi SOL, top10<=20%, >=14/15 menit aktif), TP +100%, SL -50%, time stop 8 jam, aturan dasar OFF atas izin t202u. Hipotesis belum terbukti. Bukan trading nyata.",
- "updated": "2026-12-03 16:47:47 WIB",
+ "updated": "2026-12-03 16:50:48 WIB",
  "alive": true,
  "pid": 652519,
  "config": {
@@ -41,42 +41,42 @@
   {
    "ca": "8i6PsoRKHZokfX52BB5uJE6ikkCBYa1baVLoeq9Rpump",
    "sym": "ACT:Q",
-   "age_min": 240,
-   "pct": -12.8,
+   "age_min": 243,
+   "pct": -12.4,
    "peak_pct": -1.4,
-   "mark_age_s": 2
+   "mark_age_s": 5
   },
   {
    "ca": "34RWarBQahPQm8eSXcNnMVrudvp1aNmqkGtasRuZyLVE",
    "sym": "QI",
-   "age_min": 239,
-   "pct": -23.6,
+   "age_min": 242,
+   "pct": -23.3,
    "peak_pct": 5.9,
-   "mark_age_s": 2
+   "mark_age_s": 5
   },
   {
    "ca": "7eQNps4YP7eDFztaF5UoPrFoctHZo5iQYuzYoc7Lpump",
    "sym": "Hooks",
-   "age_min": 285,
-   "pct": -29.4,
+   "age_min": 288,
+   "pct": -29.1,
    "peak_pct": -2.7,
-   "mark_age_s": 2
-  },
-  {
-   "ca": "BAUB4B6ArZFfZoyEytyuvAhBSWAd7QdXjt6HXrggpump",
-   "sym": "babychud",
-   "age_min": 39,
-   "pct": -34.3,
-   "peak_pct": -2.9,
-   "mark_age_s": 2
+   "mark_age_s": 5
   },
   {
    "ca": "YWhByXSKrxTiRyDRitfJhfWJYrKDa55sHrrRLsCpump",
    "sym": "MOPCAT",
-   "age_min": 26,
-   "pct": -35.3,
+   "age_min": 29,
+   "pct": -35.0,
    "peak_pct": -2.9,
-   "mark_age_s": 2
+   "mark_age_s": 5
+  },
+  {
+   "ca": "BAUB4B6ArZFfZoyEytyuvAhBSWAd7QdXjt6HXrggpump",
+   "sym": "babychud",
+   "age_min": 42,
+   "pct": -48.2,
+   "peak_pct": -2.9,
+   "mark_age_s": 5
   }
  ],
  "closed": [
