@@ -1,6 +1,6 @@
 {
  "label": "PAPER ONLY. Lane scale_mom: entri hanya jika kuotasi SOL, aktif >=11/15 menit, ret_pre15>=0; exit SL -50%, jual 50% di +50%, sisa trailing 30%, time stop 8 jam, aturan dasar OFF atas izin t202u. Hipotesis belum terbukti. Bukan trading nyata.",
- "updated": "2026-12-03 07:29:57 WIB",
+ "updated": "2026-12-03 07:32:58 WIB",
  "alive": true,
  "pid": 978350,
  "config": {
@@ -48,28 +48,28 @@
  },
  "open": [
   {
-   "ca": "7o7rvSETpdDpVwPEPLUAUseS1pzMZL92yCe39JMppump",
-   "sym": "Doxxed",
-   "age_min": 72,
-   "pct": -10.5,
-   "peak_pct": 35.8,
-   "mark_age_s": 3
-  },
-  {
    "ca": "h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump",
    "sym": "LIANG",
-   "age_min": 56,
-   "pct": -11.7,
+   "age_min": 60,
+   "pct": -14.6,
    "peak_pct": 3.0,
-   "mark_age_s": 3
+   "mark_age_s": 5
+  },
+  {
+   "ca": "7o7rvSETpdDpVwPEPLUAUseS1pzMZL92yCe39JMppump",
+   "sym": "Doxxed",
+   "age_min": 75,
+   "pct": -16.9,
+   "peak_pct": 35.8,
+   "mark_age_s": 5
   },
   {
    "ca": "FXwqWNqXnWitXU2w2CUgK8PQnSwEq3LGjgqiZKuTpump",
    "sym": "PETRYK",
-   "age_min": 36,
-   "pct": -27.9,
+   "age_min": 39,
+   "pct": -35.6,
    "peak_pct": 49.2,
-   "mark_age_s": 3
+   "mark_age_s": 5
   }
  ],
  "closed": [
