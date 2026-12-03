@@ -1,6 +1,6 @@
 {
  "label": "PAPER ONLY. Lane tp50sl50: entri hanya koin /pft layak (kuotasi SOL, aktif >=11/15 menit, ret_pre15>=0); exit TP +50% jual semua, SL -50%, time stop 8 jam, aturan dasar OFF atas izin t202u. Hipotesis belum terbukti. Bukan trading nyata.",
- "updated": "2026-12-03 07:02:48 WIB",
+ "updated": "2026-12-03 07:05:49 WIB",
  "alive": true,
  "pid": 1017064,
  "config": {
@@ -48,36 +48,36 @@
  },
  "open": [
   {
+   "ca": "FXwqWNqXnWitXU2w2CUgK8PQnSwEq3LGjgqiZKuTpump",
+   "sym": "PETRYK",
+   "age_min": 12,
+   "pct": 14.6,
+   "peak_pct": 18.9,
+   "mark_age_s": 4
+  },
+  {
    "ca": "HgVL68JBHMsAcAtjKJUCd8vNLQXJzadAznpdh5fwpump",
    "sym": "0x",
-   "age_min": 8,
-   "pct": 34.9,
-   "peak_pct": 37.8,
-   "mark_age_s": 1
+   "age_min": 12,
+   "pct": 6.2,
+   "peak_pct": 45.7,
+   "mark_age_s": 4
   },
   {
    "ca": "7o7rvSETpdDpVwPEPLUAUseS1pzMZL92yCe39JMppump",
    "sym": "Doxxed",
-   "age_min": 44,
-   "pct": -13.7,
+   "age_min": 47,
+   "pct": -2.9,
    "peak_pct": 35.9,
-   "mark_age_s": 1
-  },
-  {
-   "ca": "FXwqWNqXnWitXU2w2CUgK8PQnSwEq3LGjgqiZKuTpump",
-   "sym": "PETRYK",
-   "age_min": 9,
-   "pct": -16.4,
-   "peak_pct": -2.9,
-   "mark_age_s": 1
+   "mark_age_s": 4
   },
   {
    "ca": "h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump",
    "sym": "LIANG",
-   "age_min": 29,
-   "pct": -29.4,
+   "age_min": 32,
+   "pct": -32.9,
    "peak_pct": -1.6,
-   "mark_age_s": 1
+   "mark_age_s": 4
   }
  ],
  "closed": [
