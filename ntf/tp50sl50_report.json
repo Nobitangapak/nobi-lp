@@ -1,6 +1,6 @@
 {
  "label": "PAPER ONLY. Lane tp50sl50: entri hanya koin /pft layak (kuotasi SOL, aktif >=11/15 menit, ret_pre15>=0); exit TP +50% jual semua, SL -50%, time stop 8 jam, aturan dasar OFF atas izin t202u. Hipotesis belum terbukti. Bukan trading nyata.",
- "updated": "2026-12-03 15:40:11 WIB",
+ "updated": "2026-12-03 15:43:37 WIB",
  "alive": true,
  "pid": 1017064,
  "config": {
@@ -22,25 +22,25 @@
   "slippage_floor": 0.03,
   "priority_fee_sol": 0.001
  },
- "balance_sol": 4.2729,
+ "balance_sol": 4.3161,
  "summary": {
-  "closed": 23,
+  "closed": 24,
   "target": 100,
   "wins": 9,
-  "losses": 14,
-  "wr_pct": 39.1,
-  "net_sol": -0.4241,
+  "losses": 15,
+  "wr_pct": 37.5,
+  "net_sol": -0.4819,
   "avg_win_sol": 0.0509,
-  "avg_loss_sol": -0.063,
+  "avg_loss_sol": -0.0626,
   "payoff": 0.81,
   "best_trade_sol": 0.0721,
-  "net_ex_best": -0.4962,
-  "net_ex_best2": -0.5567,
+  "net_ex_best": -0.554,
+  "net_ex_best2": -0.6145,
   "profit_from_single_trade": false,
   "exits": {
    "TP": 9,
    "trail": 0,
-   "SL": 14,
+   "SL": 15,
    "time": 0,
    "other": 0
   },
@@ -50,26 +50,18 @@
   {
    "ca": "5FZRzSaCZQQjgxcHhnknTAe4xcSiZqSoKg8NjX7opump",
    "sym": "MOTION",
-   "age_min": 4,
-   "pct": 10.7,
+   "age_min": 7,
+   "pct": -13.8,
    "peak_pct": 15.5,
-   "mark_age_s": 1
-  },
-  {
-   "ca": "8RSCMKTPBBEEF24jfqHUzmMaFtJ4jko357AEJkuspump",
-   "sym": "PQCP",
-   "age_min": 4,
-   "pct": -29.7,
-   "peak_pct": -2.9,
-   "mark_age_s": 1
+   "mark_age_s": 6
   },
   {
    "ca": "6PurG3RvArb2hDG7AwQJa2X5W6C2Se9PNm6XUifkpump",
    "sym": "Buppnut",
-   "age_min": 217,
+   "age_min": 221,
    "pct": -41.4,
    "peak_pct": 5.9,
-   "mark_age_s": 1
+   "mark_age_s": 6
   }
  ],
  "closed": [
@@ -325,7 +317,18 @@
    "entry": "2026-12-03T15:09:22",
    "delay_s": "82",
    "base_pass": null
+  },
+  {
+   "time": "2026-12-03T15:42:10",
+   "ca": "8RSCMKTPBBEEF24jfqHUzmMaFtJ4jko357AEJkuspump",
+   "sym": "PQCP",
+   "pnl": -0.057857,
+   "kind": "SL",
+   "reason": "SL -50% (mark -53.3% vs entry incl. costs; peak -2.9%; partial no; total proceeds 0.0431 S",
+   "entry": "2026-12-03T15:36:14",
+   "delay_s": "74",
+   "base_pass": null
   }
  ],
- "verdict": "belum final: 23/100 trade selesai"
+ "verdict": "belum final: 24/100 trade selesai"
 }
