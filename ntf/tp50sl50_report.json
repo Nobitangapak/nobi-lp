@@ -1,6 +1,6 @@
 {
  "label": "PAPER ONLY. Lane tp50sl50: entri hanya koin /pft layak (kuotasi SOL, aktif >=11/15 menit, ret_pre15>=0); exit TP +50% jual semua, SL -50%, time stop 8 jam, aturan dasar OFF atas izin t202u. Hipotesis belum terbukti. Bukan trading nyata.",
- "updated": "2026-12-03 16:49:21 WIB",
+ "updated": "2026-12-03 16:54:22 WIB",
  "alive": true,
  "pid": 1017064,
  "config": {
@@ -22,7 +22,7 @@
   "slippage_floor": 0.03,
   "priority_fee_sol": 0.001
  },
- "balance_sol": 4.1534,
+ "balance_sol": 4.0524,
  "summary": {
   "closed": 25,
   "target": 100,
@@ -50,26 +50,34 @@
   {
    "ca": "646Zuv8X9EZJVvkuJZzpRbeoru26Thfrm1nYX1fGpump",
    "sym": "PQC",
-   "age_min": 60,
-   "pct": 16.9,
+   "age_min": 65,
+   "pct": 15.1,
    "peak_pct": 42.7,
-   "mark_age_s": 3
+   "mark_age_s": 6
+  },
+  {
+   "ca": "Hi9p3avAFagyfGqga8rv7XEuyKWXxU4zAPToVUN7pump",
+   "sym": "NECTAR",
+   "age_min": 0,
+   "pct": 13.8,
+   "peak_pct": 13.8,
+   "mark_age_s": 6
   },
   {
    "ca": "6PurG3RvArb2hDG7AwQJa2X5W6C2Se9PNm6XUifkpump",
    "sym": "Buppnut",
-   "age_min": 286,
+   "age_min": 291,
    "pct": -34.7,
    "peak_pct": 5.9,
-   "mark_age_s": 3
+   "mark_age_s": 6
   },
   {
    "ca": "BAUB4B6ArZFfZoyEytyuvAhBSWAd7QdXjt6HXrggpump",
    "sym": "babychud",
-   "age_min": 40,
-   "pct": -35.9,
+   "age_min": 45,
+   "pct": -48.6,
    "peak_pct": -2.9,
-   "mark_age_s": 3
+   "mark_age_s": 6
   }
  ],
  "closed": [
