@@ -1,6 +1,6 @@
 {
  "label": "PAPER ONLY. Lane tp50sl50: entri hanya koin /pft layak (kuotasi SOL, aktif >=11/15 menit, ret_pre15>=0); exit TP +50% jual semua, SL -50%, time stop 8 jam, aturan dasar OFF atas izin t202u. Hipotesis belum terbukti. Bukan trading nyata.",
- "updated": "2026-12-03 11:18:45 WIB",
+ "updated": "2026-12-03 11:21:46 WIB",
  "alive": true,
  "pid": 1017064,
  "config": {
@@ -22,23 +22,23 @@
   "slippage_floor": 0.03,
   "priority_fee_sol": 0.001
  },
- "balance_sol": 4.5023,
+ "balance_sol": 4.658,
  "summary": {
-  "closed": 15,
+  "closed": 16,
   "target": 100,
-  "wins": 6,
+  "wins": 7,
   "losses": 9,
-  "wr_pct": 40.0,
-  "net_sol": -0.2957,
-  "avg_win_sol": 0.0492,
+  "wr_pct": 43.8,
+  "net_sol": -0.241,
+  "avg_win_sol": 0.05,
   "avg_loss_sol": -0.0656,
-  "payoff": 0.75,
+  "payoff": 0.76,
   "best_trade_sol": 0.0721,
-  "net_ex_best": -0.3678,
-  "net_ex_best2": -0.4151,
+  "net_ex_best": -0.3131,
+  "net_ex_best2": -0.3678,
   "profit_from_single_trade": false,
   "exits": {
-   "TP": 6,
+   "TP": 7,
    "trail": 0,
    "SL": 9,
    "time": 0,
@@ -48,20 +48,12 @@
  },
  "open": [
   {
-   "ca": "kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD",
-   "sym": "PQC",
-   "age_min": 7,
-   "pct": 46.4,
-   "peak_pct": 47.8,
-   "mark_age_s": 3
-  },
-  {
    "ca": "4ZKxbtKDv9MF34Mc3AfF1qf7qqquBgwuxV87SAeNDvvj",
    "sym": "PQC",
-   "age_min": 1,
-   "pct": -19.8,
-   "peak_pct": -2.8,
-   "mark_age_s": 3
+   "age_min": 4,
+   "pct": -45.6,
+   "peak_pct": 8.4,
+   "mark_age_s": 0
   }
  ],
  "closed": [
@@ -229,7 +221,18 @@
    "entry": "2026-12-03T11:11:50",
    "delay_s": "50",
    "base_pass": null
+  },
+  {
+   "time": "2026-12-03T11:18:49",
+   "ca": "kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD",
+   "sym": "PQC",
+   "pnl": 0.054724,
+   "kind": "TP",
+   "reason": "TP +50% (mark +65.7% vs entry incl. costs; peak +65.7%; partial no; total proceeds 0.1557 ",
+   "entry": "2026-12-03T11:11:58",
+   "delay_s": "58",
+   "base_pass": null
   }
  ],
- "verdict": "belum final: 15/100 trade selesai"
+ "verdict": "belum final: 16/100 trade selesai"
 }
