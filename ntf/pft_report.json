@@ -15,21 +15,21 @@
    "bundle_scalp_cap": 10
   },
   "summary": {
-   "closed": 29,
-   "open": 1,
+   "closed": 30,
+   "open": 0,
    "wins": 13,
-   "wr_pct": 44.8,
-   "net_sol": -0.29059,
-   "bal_cash_sol": 2.60841,
-   "open_mtm_sol": -0.01266,
+   "wr_pct": 43.3,
+   "net_sol": -0.31925,
+   "bal_cash_sol": 2.68075,
+   "open_mtm_sol": 0.0,
    "go_live_ok": false
   },
   "by_mode": {
    "NORMAL": {
-    "closed": 8,
+    "closed": 9,
     "wins": 3,
-    "wr_pct": 37.5,
-    "net_sol": -0.22383
+    "wr_pct": 33.3,
+    "net_sol": -0.25249
    },
    "SCALP": {
     "closed": 21,
@@ -46,26 +46,24 @@
     "net_sol": -0.12352
    },
    "offhour": {
-    "closed": 17,
+    "closed": 18,
     "wins": 6,
-    "wr_pct": 35.3,
-    "net_sol": -0.16706
+    "wr_pct": 33.3,
+    "net_sol": -0.19573
    }
   },
-  "open": [
+  "open": [],
+  "closed": [
    {
+    "time": "2026-12-03 15:12:09 WIB",
     "sym": "QOOMER",
     "ca": "BohtV4nrSYwxe7CNHNRshKk6kEY1Bjcw4kDtXy9F1RFH",
     "mode": "NORMAL",
-    "size_sol": 0.1,
-    "entry_time": "2026-12-03 15:09:23 WIB",
-    "signal_time": "2026-12-03 15:08:00 WIB",
-    "mark_age_s": 6,
-    "pnl_pct_mark": -5.6,
-    "mtm_pnl_sol": -0.01266
-   }
-  ],
-  "closed": [
+    "pnl_sol": -0.028662,
+    "pnl_pct": -28.4,
+    "reason": "SL -20%",
+    "tag": "MATERI_NORMAL|Thu|h15|offhour"
+   },
    {
     "time": "2026-12-03 12:32:16 WIB",
     "sym": "Wheel",
@@ -358,13 +356,13 @@
    }
   ],
   "decisions": {
-   "REJECT": 1658,
+   "REJECT": 1666,
    "SCALP": 21,
    "NORMAL": 9
   },
   "rejects": {
-   "MCAP": 25,
-   "GOLDEN": 1505,
+   "MCAP": 26,
+   "GOLDEN": 1512,
    "B2": 43,
    "TIANG:": 16,
    "B1": 38,
@@ -377,13 +375,13 @@
   "milestones": {
    "50": {
     "target": 50,
-    "done": 29,
-    "pct": 58.0
+    "done": 30,
+    "pct": 60.0
    },
    "100": {
     "target": 100,
-    "done": 29,
-    "pct": 29.0
+    "done": 30,
+    "pct": 30.0
    }
   },
   "retro": {
@@ -440,8 +438,8 @@
    "(b) B2 untuk quote non-SOL pada kurva = tidak diketahui -> tolak (bukan pelonggaran, lebih ketat); ambang likuiditas $4000 base tetap"
   ]
  },
- "updated": "2026-12-03 15:11:00 WIB",
- "updated_epoch": 1796285460,
+ "updated": "2026-12-03 15:14:58 WIB",
+ "updated_epoch": 1796285698,
  "label": "PAPER ONLY, aturan dasar OFF atas izin Nobita (t202u). Bukan trading nyata.",
  "lane": {
   "name": "pft_off",
@@ -1842,14 +1840,14 @@
   }
  },
  "signals": {
-  "batches": 214,
-  "tokens_evaluated": 433,
+  "batches": 215,
+  "tokens_evaluated": 434,
   "entered": 123,
   "not_entered": {
    "unknown liquidity (impact not computable)": 1,
    "DATA no market price (fail-closed)": 15,
    "untradeable: modelled impact 177% > 25% for 0.1 SOL": 1,
-   "daily loss limit": 293
+   "daily loss limit": 294
   }
  },
  "notes": [
