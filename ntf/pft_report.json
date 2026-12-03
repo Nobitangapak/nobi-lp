@@ -366,13 +366,13 @@
    }
   ],
   "decisions": {
-   "REJECT": 1822,
+   "REJECT": 1832,
    "SCALP": 22,
    "NORMAL": 9
   },
   "rejects": {
    "MCAP": 26,
-   "GOLDEN": 1661,
+   "GOLDEN": 1671,
    "B2": 47,
    "TIANG:": 16,
    "B1": 39,
@@ -448,8 +448,8 @@
    "(b) B2 untuk quote non-SOL pada kurva = tidak diketahui -> tolak (bukan pelonggaran, lebih ketat); ambang likuiditas $4000 base tetap"
   ]
  },
- "updated": "2026-12-03 17:24:38 WIB",
- "updated_epoch": 1796293478,
+ "updated": "2026-12-03 17:32:39 WIB",
+ "updated_epoch": 1796293959,
  "label": "PAPER ONLY, aturan dasar OFF atas izin Nobita (t202u). Bukan trading nyata.",
  "lane": {
   "name": "pft_off",
@@ -1850,7 +1850,7 @@
   }
  },
  "signals": {
-  "batches": 233,
+  "batches": 234,
   "tokens_evaluated": 461,
   "entered": 123,
   "not_entered": {
