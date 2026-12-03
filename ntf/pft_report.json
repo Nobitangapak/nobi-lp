@@ -15,21 +15,21 @@
    "bundle_scalp_cap": 10
   },
   "summary": {
-   "closed": 33,
+   "closed": 34,
    "open": 0,
    "wins": 14,
-   "wr_pct": 42.4,
-   "net_sol": -0.34119,
-   "bal_cash_sol": 2.6588,
+   "wr_pct": 41.2,
+   "net_sol": -0.37728,
+   "bal_cash_sol": 2.62272,
    "open_mtm_sol": 0.0,
    "go_live_ok": false
   },
   "by_mode": {
    "NORMAL": {
-    "closed": 9,
+    "closed": 10,
     "wins": 3,
-    "wr_pct": 33.3,
-    "net_sol": -0.25249
+    "wr_pct": 30.0,
+    "net_sol": -0.28857
    },
    "SCALP": {
     "closed": 24,
@@ -46,14 +46,24 @@
     "net_sol": -0.12352
    },
    "offhour": {
-    "closed": 21,
+    "closed": 22,
     "wins": 7,
-    "wr_pct": 33.3,
-    "net_sol": -0.21767
+    "wr_pct": 31.8,
+    "net_sol": -0.25376
    }
   },
   "open": [],
   "closed": [
+   {
+    "time": "2026-12-03 20:36:54 WIB",
+    "sym": "Vague",
+    "ca": "HYnpWKb4rWz6X6zNX6yDKthP7fDFjDYpVDkDVzzApump",
+    "mode": "NORMAL",
+    "pnl_sol": -0.036083,
+    "pnl_pct": -35.7,
+    "reason": "SL -20%",
+    "tag": "MATERI_NORMAL|Thu|h20|offhour"
+   },
    {
     "time": "2026-12-03 19:28:28 WIB",
     "sym": "HOLD",
@@ -386,13 +396,13 @@
    }
   ],
   "decisions": {
-   "REJECT": 2017,
+   "REJECT": 2025,
    "SCALP": 24,
-   "NORMAL": 9
+   "NORMAL": 10
   },
   "rejects": {
    "MCAP": 27,
-   "GOLDEN": 1836,
+   "GOLDEN": 1844,
    "B2": 55,
    "TIANG:": 17,
    "B1": 47,
@@ -405,13 +415,13 @@
   "milestones": {
    "50": {
     "target": 50,
-    "done": 33,
-    "pct": 66.0
+    "done": 34,
+    "pct": 68.0
    },
    "100": {
     "target": 100,
-    "done": 33,
-    "pct": 33.0
+    "done": 34,
+    "pct": 34.0
    }
   },
   "retro": {
@@ -468,8 +478,8 @@
    "(b) B2 untuk quote non-SOL pada kurva = tidak diketahui -> tolak (bukan pelonggaran, lebih ketat); ambang likuiditas $4000 base tetap"
   ]
  },
- "updated": "2026-12-03 20:28:54 WIB",
- "updated_epoch": 1796304534,
+ "updated": "2026-12-03 20:37:29 WIB",
+ "updated_epoch": 1796305049,
  "label": "PAPER ONLY, aturan dasar OFF atas izin Nobita (t202u). Bukan trading nyata.",
  "lane": {
   "name": "pft_off",
@@ -1870,14 +1880,14 @@
   }
  },
  "signals": {
-  "batches": 256,
-  "tokens_evaluated": 504,
+  "batches": 257,
+  "tokens_evaluated": 506,
   "entered": 123,
   "not_entered": {
    "unknown liquidity (impact not computable)": 1,
    "DATA no market price (fail-closed)": 18,
    "untradeable: modelled impact 177% > 25% for 0.1 SOL": 1,
-   "daily loss limit": 361
+   "daily loss limit": 363
   }
  },
  "notes": [
