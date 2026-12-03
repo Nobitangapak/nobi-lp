@@ -1,6 +1,6 @@
 {
  "label": "PAPER ONLY. Lane scale_mom: entri hanya jika kuotasi SOL, aktif >=11/15 menit, ret_pre15>=0; exit SL -50%, jual 50% di +50%, sisa trailing 30%, time stop 8 jam, aturan dasar OFF atas izin t202u. Hipotesis belum terbukti. Bukan trading nyata.",
- "updated": "2026-12-03 13:16:37 WIB",
+ "updated": "2026-12-03 13:19:39 WIB",
  "alive": true,
  "pid": 1228354,
  "config": {
@@ -22,24 +22,24 @@
   "slippage_floor": 0.03,
   "priority_fee_sol": 0.001
  },
- "balance_sol": 4.5365,
+ "balance_sol": 4.5814,
  "summary": {
-  "closed": 20,
+  "closed": 21,
   "target": 100,
-  "wins": 8,
+  "wins": 9,
   "losses": 12,
-  "wr_pct": 40.0,
-  "net_sol": -0.3275,
-  "avg_win_sol": 0.0488,
+  "wr_pct": 42.9,
+  "net_sol": -0.3176,
+  "avg_win_sol": 0.0445,
   "avg_loss_sol": -0.0598,
-  "payoff": 0.82,
+  "payoff": 0.74,
   "best_trade_sol": 0.1021,
-  "net_ex_best": -0.4296,
-  "net_ex_best2": -0.5255,
+  "net_ex_best": -0.4197,
+  "net_ex_best2": -0.5157,
   "profit_from_single_trade": false,
   "exits": {
    "TP": 0,
-   "trail": 9,
+   "trail": 10,
    "SL": 11,
    "time": 0,
    "other": 0
@@ -48,20 +48,12 @@
  },
  "open": [
   {
-   "ca": "CZDmgpdCRmCBFP3hmKoqZfxY2xCh1KNWGc1BJHSfpump",
-   "sym": "P=BQP",
-   "age_min": 6,
-   "pct": 10.1,
-   "peak_pct": 44.4,
-   "mark_age_s": 7
-  },
-  {
    "ca": "6PurG3RvArb2hDG7AwQJa2X5W6C2Se9PNm6XUifkpump",
    "sym": "Buppnut",
-   "age_min": 74,
-   "pct": -23.8,
+   "age_min": 77,
+   "pct": -31.6,
    "peak_pct": 5.9,
-   "mark_age_s": 7
+   "mark_age_s": 4
   }
  ],
  "closed": [
@@ -284,7 +276,18 @@
    "entry": "2026-12-03T12:59:02",
    "delay_s": "62",
    "base_pass": null
+  },
+  {
+   "time": "2026-12-03T13:18:03",
+   "ca": "CZDmgpdCRmCBFP3hmKoqZfxY2xCh1KNWGc1BJHSfpump",
+   "sym": "P=BQP",
+   "pnl": 0.009847,
+   "kind": "trail",
+   "reason": "trailing -30% from peak (mark -3.0% vs entry incl. costs; peak +44.4%; partial done; total",
+   "entry": "2026-12-03T13:11:06",
+   "delay_s": "66",
+   "base_pass": null
   }
  ],
- "verdict": "belum final: 20/100 trade selesai"
+ "verdict": "belum final: 21/100 trade selesai"
 }
