@@ -1,6 +1,6 @@
 {
  "label": "PAPER ONLY. Lane tp50sl50: entri hanya koin /pft layak (kuotasi SOL, aktif >=11/15 menit, ret_pre15>=0); exit TP +50% jual semua, SL -50%, time stop 8 jam, aturan dasar OFF atas izin t202u. Hipotesis belum terbukti. Bukan trading nyata.",
- "updated": "2026-12-03 19:39:11 WIB",
+ "updated": "2026-12-03 19:42:12 WIB",
  "alive": true,
  "pid": 1017064,
  "config": {
@@ -22,25 +22,25 @@
   "slippage_floor": 0.03,
   "priority_fee_sol": 0.001
  },
- "balance_sol": 3.8216,
+ "balance_sol": 3.8636,
  "summary": {
-  "closed": 31,
+  "closed": 32,
   "target": 100,
   "wins": 10,
-  "losses": 21,
-  "wr_pct": 32.3,
-  "net_sol": -0.7744,
+  "losses": 22,
+  "wr_pct": 31.2,
+  "net_sol": -0.8334,
   "avg_win_sol": 0.0506,
-  "avg_loss_sol": -0.061,
+  "avg_loss_sol": -0.0609,
   "payoff": 0.83,
   "best_trade_sol": 0.0721,
-  "net_ex_best": -0.8465,
-  "net_ex_best2": -0.907,
+  "net_ex_best": -0.9055,
+  "net_ex_best2": -0.966,
   "profit_from_single_trade": false,
   "exits": {
    "TP": 10,
    "trail": 0,
-   "SL": 21,
+   "SL": 22,
    "time": 0,
    "other": 0
   },
@@ -50,34 +50,26 @@
   {
    "ca": "HeHrPXGGCPTNws3BvqqEsYZzm8JNLohozrDwcsTp4XGy",
    "sym": "Pear",
-   "age_min": 1,
-   "pct": -8.1,
+   "age_min": 4,
+   "pct": -14.0,
    "peak_pct": 9.2,
-   "mark_age_s": 4
-  },
-  {
-   "ca": "SQNTdrMAUfyocQNgAzFR1aGn7sutMtvSYvTPqcR27bX",
-   "sym": "SQNT",
-   "age_min": 19,
-   "pct": -20.9,
-   "peak_pct": 33.1,
-   "mark_age_s": 4
+   "mark_age_s": 0
   },
   {
    "ca": "646Zuv8X9EZJVvkuJZzpRbeoru26Thfrm1nYX1fGpump",
    "sym": "PQC",
-   "age_min": 230,
-   "pct": -27.4,
+   "age_min": 233,
+   "pct": -27.7,
    "peak_pct": 42.7,
-   "mark_age_s": 4
+   "mark_age_s": 0
   },
   {
    "ca": "34tvt2qrwqCLvBqa9Z2Zgso7wcbAtT7Qh99qpQM5ESyz",
    "sym": "PqSC",
-   "age_min": 87,
-   "pct": -28.7,
+   "age_min": 90,
+   "pct": -29.0,
    "peak_pct": 7.1,
-   "mark_age_s": 4
+   "mark_age_s": 0
   }
  ],
  "closed": [
@@ -421,7 +413,18 @@
    "entry": "2026-12-03T19:01:00",
    "delay_s": "120",
    "base_pass": null
+  },
+  {
+   "time": "2026-12-03T19:40:04",
+   "ca": "SQNTdrMAUfyocQNgAzFR1aGn7sutMtvSYvTPqcR27bX",
+   "sym": "SQNT",
+   "pnl": -0.059056,
+   "kind": "SL",
+   "reason": "SL -50% (mark -54.6% vs entry incl. costs; peak +33.1%; partial no; total proceeds 0.0419 ",
+   "entry": "2026-12-03T19:20:35",
+   "delay_s": "95",
+   "base_pass": null
   }
  ],
- "verdict": "belum final: 31/100 trade selesai"
+ "verdict": "belum final: 32/100 trade selesai"
 }
