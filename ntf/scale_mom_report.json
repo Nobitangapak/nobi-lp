@@ -1,6 +1,6 @@
 {
  "label": "PAPER ONLY. Lane scale_mom: entri hanya jika kuotasi SOL, aktif >=11/15 menit, ret_pre15>=0; exit SL -50%, jual 50% di +50%, sisa trailing 30%, time stop 8 jam, aturan dasar OFF atas izin t202u. Hipotesis belum terbukti. Bukan trading nyata.",
- "updated": "2026-12-03 13:10:35 WIB",
+ "updated": "2026-12-03 13:13:37 WIB",
  "alive": true,
  "pid": 1228354,
  "config": {
@@ -22,7 +22,7 @@
   "slippage_floor": 0.03,
   "priority_fee_sol": 0.001
  },
- "balance_sol": 4.5483,
+ "balance_sol": 4.5132,
  "summary": {
   "closed": 19,
   "target": 100,
@@ -48,20 +48,28 @@
  },
  "open": [
   {
+   "ca": "CZDmgpdCRmCBFP3hmKoqZfxY2xCh1KNWGc1BJHSfpump",
+   "sym": "P=BQP",
+   "age_min": 3,
+   "pct": 41.6,
+   "peak_pct": 41.6,
+   "mark_age_s": 6
+  },
+  {
    "ca": "331U5BfQLWVGWgRKwdUfM5aU14ESuNh4nrJKqqLdRzhm",
    "sym": "NQP",
-   "age_min": 12,
-   "pct": 30.8,
-   "peak_pct": 41.0,
-   "mark_age_s": 4
+   "age_min": 15,
+   "pct": 30.1,
+   "peak_pct": 41.2,
+   "mark_age_s": 6
   },
   {
    "ca": "6PurG3RvArb2hDG7AwQJa2X5W6C2Se9PNm6XUifkpump",
    "sym": "Buppnut",
-   "age_min": 68,
-   "pct": -19.3,
+   "age_min": 71,
+   "pct": -22.0,
    "peak_pct": 5.9,
-   "mark_age_s": 4
+   "mark_age_s": 6
   }
  ],
  "closed": [
