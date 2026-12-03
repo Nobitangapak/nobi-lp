@@ -1,6 +1,6 @@
 {
  "label": "PAPER ONLY. Lane filter_rick: entri HANYA jika lolos filter data (kuotasi SOL, top10<=20%, >=14/15 menit aktif), TP +100%, SL -50%, time stop 8 jam, aturan dasar OFF atas izin t202u. Hipotesis belum terbukti. Bukan trading nyata.",
- "updated": "2026-12-03 17:05:50 WIB",
+ "updated": "2026-12-03 17:08:52 WIB",
  "alive": true,
  "pid": 652519,
  "config": {
@@ -14,7 +14,7 @@
   "slippage_floor": 0.03,
   "priority_fee_sol": 0.001
  },
- "balance_sol": 3.8341,
+ "balance_sol": 3.7331,
  "summary": {
   "closed": 19,
   "target": 100,
@@ -39,44 +39,52 @@
  },
  "open": [
   {
-   "ca": "8i6PsoRKHZokfX52BB5uJE6ikkCBYa1baVLoeq9Rpump",
-   "sym": "ACT:Q",
-   "age_min": 258,
-   "pct": -13.1,
-   "peak_pct": -1.4,
-   "mark_age_s": 6
+   "ca": "Cov9BjgUCpeEPMmXUh2XnAq1RnqdS8dssdC4hqiTpump",
+   "sym": "SIGMA",
+   "age_min": 1,
+   "pct": -7.6,
+   "peak_pct": -2.9,
+   "mark_age_s": 5
   },
   {
-   "ca": "ELFdoT4bf3mQGLWQYPWgU8Ki8xBkw6WA6ZHgkKgspump",
-   "sym": "souper",
-   "age_min": 3,
-   "pct": -24.1,
-   "peak_pct": -2.9,
-   "mark_age_s": 6
+   "ca": "8i6PsoRKHZokfX52BB5uJE6ikkCBYa1baVLoeq9Rpump",
+   "sym": "ACT:Q",
+   "age_min": 261,
+   "pct": -13.1,
+   "peak_pct": -1.4,
+   "mark_age_s": 5
   },
   {
    "ca": "34RWarBQahPQm8eSXcNnMVrudvp1aNmqkGtasRuZyLVE",
    "sym": "QI",
-   "age_min": 257,
+   "age_min": 261,
    "pct": -26.4,
    "peak_pct": 5.9,
-   "mark_age_s": 6
+   "mark_age_s": 5
   },
   {
    "ca": "7eQNps4YP7eDFztaF5UoPrFoctHZo5iQYuzYoc7Lpump",
    "sym": "Hooks",
-   "age_min": 303,
+   "age_min": 306,
    "pct": -29.6,
    "peak_pct": -2.7,
-   "mark_age_s": 6
+   "mark_age_s": 5
+  },
+  {
+   "ca": "ELFdoT4bf3mQGLWQYPWgU8Ki8xBkw6WA6ZHgkKgspump",
+   "sym": "souper",
+   "age_min": 6,
+   "pct": -29.7,
+   "peak_pct": -2.9,
+   "mark_age_s": 5
   },
   {
    "ca": "YWhByXSKrxTiRyDRitfJhfWJYrKDa55sHrrRLsCpump",
    "sym": "MOPCAT",
-   "age_min": 44,
+   "age_min": 47,
    "pct": -37.9,
    "peak_pct": -2.9,
-   "mark_age_s": 6
+   "mark_age_s": 5
   }
  ],
  "closed": [
