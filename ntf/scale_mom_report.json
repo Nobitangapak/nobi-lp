@@ -1,6 +1,6 @@
 {
  "label": "PAPER ONLY. Lane scale_mom: entri hanya jika kuotasi SOL, aktif >=11/15 menit, ret_pre15>=0; exit SL -50%, jual 50% di +50%, sisa trailing 30%, time stop 8 jam, aturan dasar OFF atas izin t202u. Hipotesis belum terbukti. Bukan trading nyata.",
- "updated": "2026-12-03 09:01:56 WIB",
+ "updated": "2026-12-03 09:17:57 WIB",
  "alive": true,
  "pid": 1228354,
  "config": {
@@ -22,7 +22,7 @@
   "slippage_floor": 0.03,
   "priority_fee_sol": 0.001
  },
- "balance_sol": 4.4867,
+ "balance_sol": 4.5728,
  "summary": {
   "closed": 13,
   "target": 100,
@@ -48,19 +48,19 @@
  },
  "open": [
   {
-   "ca": "EGE5K93nTqEQJ8dahn6KYKfqNrtKBGrW6jskrvzBpump",
-   "sym": "Danielle",
-   "age_min": 1,
-   "pct": -2.9,
-   "peak_pct": -2.9,
+   "ca": "3eYrJo19rdLNZ7BCbt7p39h3HTNHc9NiDSEu1jM9pump",
+   "sym": "NAN",
+   "age_min": 36,
+   "pct": 84.1,
+   "peak_pct": 84.1,
    "mark_age_s": 2
   },
   {
-   "ca": "3eYrJo19rdLNZ7BCbt7p39h3HTNHc9NiDSEu1jM9pump",
-   "sym": "NAN",
-   "age_min": 20,
-   "pct": -3.8,
-   "peak_pct": 4.4,
+   "ca": "EGE5K93nTqEQJ8dahn6KYKfqNrtKBGrW6jskrvzBpump",
+   "sym": "Danielle",
+   "age_min": 17,
+   "pct": 26.0,
+   "peak_pct": 26.9,
    "mark_age_s": 2
   }
  ],
