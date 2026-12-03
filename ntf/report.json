@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-03 07:30:24 WIB",
- "generated_ts": 1796257824,
+ "generated": "2026-12-03 08:35:28 WIB",
+ "generated_ts": 1796261728,
  "strategy": "nobitatradefinal",
  "mode": "PAPER_ONLY",
  "forward": {
@@ -8,35 +8,35 @@
   "lane": {
    "alive": true,
    "pid": 176008,
-   "log_age_s": 3,
-   "balance": 1.8938604182406082,
-   "scans_total": 6647,
+   "log_age_s": 7,
+   "balance": 1.2476358431938062,
+   "scans_total": 7005,
    "first_scan": "2026-12-02 05:34:10 WIB",
    "open": [],
    "reasons_hour": {
-    "PRE mcap outside band": 63666,
-    "S5 dev already sold": 17377,
-    "PRE feed not from birth (fail-closed)": 1591,
-    "PRE buySOL60 outside band": 1408,
-    "T1 on-chain dev holding >5%": 922,
-    "cooldown/one trade per coin": 60
+    "PRE mcap outside band": 43190,
+    "S5 dev already sold": 7740,
+    "PRE feed not from birth (fail-closed)": 1201,
+    "PRE buySOL60 outside band": 854,
+    "cooldown/one trade per coin": 295,
+    "T1 on-chain dev holding >5%": 260
    }
   },
   "total": {
-   "n": 40,
-   "wr": 0.425,
-   "avg": -0.077653475,
-   "net": -3.106139,
+   "n": 49,
+   "wr": 0.4489795918367347,
+   "avg": -0.07657885714285714,
+   "net": -3.752364,
    "dd": 3.905858,
    "top": null
   },
-  "since_last_report": 4,
+  "since_last_report": 9,
   "blocks_complete": [],
   "block_in_progress": {
-   "n": 40,
-   "wr": 0.425,
-   "avg": -0.077653475,
-   "net": -3.106139,
+   "n": 49,
+   "wr": 0.4489795918367347,
+   "avg": -0.07657885714285714,
+   "net": -3.752364,
    "dd": 3.905858,
    "top": null
   },
@@ -250,6 +250,51 @@
     "time": "2026-12-03T07:30:20",
     "pnl": -0.07017,
     "reason": "DEV_SOLD creator sold"
+   },
+   {
+    "time": "2026-12-03T07:47:18",
+    "pnl": 0.08816,
+    "reason": "TP +15%"
+   },
+   {
+    "time": "2026-12-03T07:48:10",
+    "pnl": -0.32219,
+    "reason": "SL -40%"
+   },
+   {
+    "time": "2026-12-03T07:52:18",
+    "pnl": 0.00328,
+    "reason": "DEV_SOLD creator sold"
+   },
+   {
+    "time": "2026-12-03T07:56:22",
+    "pnl": -0.34647,
+    "reason": "SL -40%"
+   },
+   {
+    "time": "2026-12-03T07:59:58",
+    "pnl": 0.06127,
+    "reason": "TP +15%"
+   },
+   {
+    "time": "2026-12-03T08:01:46",
+    "pnl": 0.20456,
+    "reason": "TP +15%"
+   },
+   {
+    "time": "2026-12-03T08:12:23",
+    "pnl": -0.2341,
+    "reason": "SL -40%"
+   },
+   {
+    "time": "2026-12-03T08:14:07",
+    "pnl": 0.08525,
+    "reason": "TP +15%"
+   },
+   {
+    "time": "2026-12-03T08:22:16",
+    "pnl": -0.18601,
+    "reason": "DEV_SOLD creator sold"
    }
   ],
   "equity": [
@@ -292,7 +337,16 @@
    -3.37558,
    -3.34776,
    -3.03597,
-   -3.10614
+   -3.10614,
+   -3.01798,
+   -3.34016,
+   -3.33688,
+   -3.68334,
+   -3.62207,
+   -3.41751,
+   -3.65161,
+   -3.56635,
+   -3.75236
   ]
  },
  "backtest": {
@@ -718,8 +772,8 @@
   ]
  },
  "state": {
-  "last_reported_trade_count": 36,
+  "last_reported_trade_count": 40,
   "last_reported_blocks": 0,
-  "marked_at": "2026-12-03 06:36:37 WIB"
+  "marked_at": "2026-12-03 07:30:27 WIB"
  }
 }
