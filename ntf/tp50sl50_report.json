@@ -1,6 +1,6 @@
 {
  "label": "PAPER ONLY. Lane tp50sl50: entri hanya koin /pft layak (kuotasi SOL, aktif >=11/15 menit, ret_pre15>=0); exit TP +50% jual semua, SL -50%, time stop 8 jam, aturan dasar OFF atas izin t202u. Hipotesis belum terbukti. Bukan trading nyata.",
- "updated": "2026-12-03 20:10:13 WIB",
+ "updated": "2026-12-03 20:16:14 WIB",
  "alive": true,
  "pid": 1017064,
  "config": {
@@ -22,7 +22,7 @@
   "slippage_floor": 0.03,
   "priority_fee_sol": 0.001
  },
- "balance_sol": 3.9078,
+ "balance_sol": 3.8068,
  "summary": {
   "closed": 33,
   "target": 100,
@@ -48,28 +48,36 @@
  },
  "open": [
   {
+   "ca": "AEiXfXaFRw49rW7umkeMXSuSjcgbP1k6AmDZkxquTbfv",
+   "sym": "qBTC",
+   "age_min": 0,
+   "pct": -8.4,
+   "peak_pct": -2.9,
+   "mark_age_s": 5
+  },
+  {
    "ca": "ELbbu7rumGML2Kiiz22EGxVFDKJpWSLoqfUEwXCZpump",
    "sym": "NULL",
-   "age_min": 0,
-   "pct": -14.6,
+   "age_min": 6,
+   "pct": -9.2,
    "peak_pct": -2.9,
-   "mark_age_s": 1
+   "mark_age_s": 5
   },
   {
    "ca": "646Zuv8X9EZJVvkuJZzpRbeoru26Thfrm1nYX1fGpump",
    "sym": "PQC",
-   "age_min": 261,
-   "pct": -26.7,
+   "age_min": 267,
+   "pct": -27.4,
    "peak_pct": 42.7,
-   "mark_age_s": 1
+   "mark_age_s": 5
   },
   {
    "ca": "34tvt2qrwqCLvBqa9Z2Zgso7wcbAtT7Qh99qpQM5ESyz",
    "sym": "PqSC",
-   "age_min": 118,
-   "pct": -30.8,
+   "age_min": 124,
+   "pct": -31.4,
    "peak_pct": 7.1,
-   "mark_age_s": 1
+   "mark_age_s": 5
   }
  ],
  "closed": [
