@@ -1,6 +1,6 @@
 {
  "label": "PAPER ONLY. Lane filter_rick: entri HANYA jika lolos filter data (kuotasi SOL, top10<=20%, >=14/15 menit aktif), TP +100%, SL -50%, time stop 8 jam, aturan dasar OFF atas izin t202u. Hipotesis belum terbukti. Bukan trading nyata.",
- "updated": "2026-12-03 13:07:23 WIB",
+ "updated": "2026-12-03 13:17:49 WIB",
  "alive": true,
  "pid": 652519,
  "config": {
@@ -14,25 +14,25 @@
   "slippage_floor": 0.03,
   "priority_fee_sol": 0.001
  },
- "balance_sol": 3.9363,
+ "balance_sol": 4.0231,
  "summary": {
-  "closed": 13,
+  "closed": 14,
   "target": 100,
   "wins": 2,
-  "losses": 11,
-  "wr_pct": 15.4,
-  "net_sol": -0.4577,
+  "losses": 12,
+  "wr_pct": 14.3,
+  "net_sol": -0.4719,
   "avg_win_sol": 0.1003,
-  "avg_loss_sol": -0.0599,
-  "payoff": 1.68,
+  "avg_loss_sol": -0.0561,
+  "payoff": 1.79,
   "best_trade_sol": 0.1029,
-  "net_ex_best": -0.5606,
-  "net_ex_best2": -0.6584,
+  "net_ex_best": -0.5748,
+  "net_ex_best2": -0.6726,
   "profit_from_single_trade": false,
   "exits": {
    "TP": 2,
    "SL": 9,
-   "time": 2,
+   "time": 3,
    "other": 0
   },
   "breakeven_wr_note": "TP +100% vs SL -50% needs WR > ~35% before costs (about 36-40% after fees/slippage) to break even"
@@ -41,48 +41,40 @@
   {
    "ca": "3eYrJo19rdLNZ7BCbt7p39h3HTNHc9NiDSEu1jM9pump",
    "sym": "NAN",
-   "age_min": 265,
-   "pct": 4.8,
+   "age_min": 276,
+   "pct": -0.1,
    "peak_pct": 86.3,
    "mark_age_s": 3
   },
   {
    "ca": "3VNuYA3NK91NJY2xfQ3jGyfN5byAfBmyQYXLcPYTpump",
    "sym": "Upcember",
-   "age_min": 296,
-   "pct": -1.6,
-   "peak_pct": -1.4,
-   "mark_age_s": 3
-  },
-  {
-   "ca": "22EoLqeS29pkmaaCarH916JD5QPasGdvtJYbwKwHpump",
-   "sym": "INVEST",
-   "age_min": 470,
-   "pct": -8.1,
-   "peak_pct": 72.0,
+   "age_min": 306,
+   "pct": -0.6,
+   "peak_pct": -0.6,
    "mark_age_s": 3
   },
   {
    "ca": "8i6PsoRKHZokfX52BB5uJE6ikkCBYa1baVLoeq9Rpump",
    "sym": "ACT:Q",
-   "age_min": 19,
-   "pct": -12.6,
+   "age_min": 30,
+   "pct": -12.7,
    "peak_pct": -1.4,
    "mark_age_s": 3
   },
   {
    "ca": "7eQNps4YP7eDFztaF5UoPrFoctHZo5iQYuzYoc7Lpump",
    "sym": "Hooks",
-   "age_min": 65,
-   "pct": -23.0,
+   "age_min": 75,
+   "pct": -19.6,
    "peak_pct": -2.7,
    "mark_age_s": 3
   },
   {
    "ca": "34RWarBQahPQm8eSXcNnMVrudvp1aNmqkGtasRuZyLVE",
    "sym": "QI",
-   "age_min": 19,
-   "pct": -27.1,
+   "age_min": 29,
+   "pct": -28.1,
    "peak_pct": 5.9,
    "mark_age_s": 3
   }
@@ -230,7 +222,18 @@
    "entry": "2026-12-03T12:38:58",
    "delay_s": "118",
    "base_pass": null
+  },
+  {
+   "time": "2026-12-03T13:17:11",
+   "ca": "22EoLqeS29pkmaaCarH916JD5QPasGdvtJYbwKwHpump",
+   "sym": "INVEST",
+   "pnl": -0.014216,
+   "kind": "time",
+   "reason": "time stop 8h (mark -7.2% vs entry incl. costs; peak +72.0%)",
+   "entry": "2026-12-03T05:17:06",
+   "delay_s": "66",
+   "base_pass": null
   }
  ],
- "verdict": "belum final: 13/100 trade selesai"
+ "verdict": "belum final: 14/100 trade selesai"
 }
