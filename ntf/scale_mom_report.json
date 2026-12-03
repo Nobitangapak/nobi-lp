@@ -1,6 +1,6 @@
 {
  "label": "PAPER ONLY. Lane scale_mom: entri hanya jika kuotasi SOL, aktif >=11/15 menit, ret_pre15>=0; exit SL -50%, jual 50% di +50%, sisa trailing 30%, time stop 8 jam, aturan dasar OFF atas izin t202u. Hipotesis belum terbukti. Bukan trading nyata.",
- "updated": "2026-12-03 19:42:04 WIB",
+ "updated": "2026-12-03 19:45:05 WIB",
  "alive": true,
  "pid": 1228354,
  "config": {
@@ -48,28 +48,28 @@
  },
  "open": [
   {
-   "ca": "34tvt2qrwqCLvBqa9Z2Zgso7wcbAtT7Qh99qpQM5ESyz",
-   "sym": "PqSC",
-   "age_min": 90,
-   "pct": -29.0,
-   "peak_pct": 7.1,
-   "mark_age_s": 6
-  },
-  {
    "ca": "HeHrPXGGCPTNws3BvqqEsYZzm8JNLohozrDwcsTp4XGy",
    "sym": "Pear",
-   "age_min": 4,
-   "pct": -31.8,
-   "peak_pct": 9.2,
-   "mark_age_s": 6
+   "age_min": 7,
+   "pct": 20.5,
+   "peak_pct": 20.5,
+   "mark_age_s": 2
+  },
+  {
+   "ca": "34tvt2qrwqCLvBqa9Z2Zgso7wcbAtT7Qh99qpQM5ESyz",
+   "sym": "PqSC",
+   "age_min": 93,
+   "pct": -28.9,
+   "peak_pct": 7.1,
+   "mark_age_s": 2
   },
   {
    "ca": "Ewt1Pu4nCbJZtnNe1Z9vbWhrtFhGvu3hEgZUSvhhw1nY",
    "sym": "Maxplanck",
-   "age_min": 278,
-   "pct": -44.6,
+   "age_min": 281,
+   "pct": -38.2,
    "peak_pct": 32.7,
-   "mark_age_s": 6
+   "mark_age_s": 2
   }
  ],
  "closed": [
