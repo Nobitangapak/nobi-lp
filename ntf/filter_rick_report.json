@@ -1,6 +1,6 @@
 {
  "label": "PAPER ONLY. Lane filter_rick: entri HANYA jika lolos filter data (kuotasi SOL, top10<=20%, >=14/15 menit aktif), TP +100%, SL -50%, time stop 8 jam, aturan dasar OFF atas izin t202u. Hipotesis belum terbukti. Bukan trading nyata.",
- "updated": "2026-12-03 20:07:58 WIB",
+ "updated": "2026-12-03 20:08:06 WIB",
  "alive": true,
  "pid": 652519,
  "config": {
@@ -44,7 +44,7 @@
    "age_min": 30,
    "pct": -13.6,
    "peak_pct": -0.2,
-   "mark_age_s": 37
+   "mark_age_s": 44
   },
   {
    "ca": "34RWarBQahPQm8eSXcNnMVrudvp1aNmqkGtasRuZyLVE",
@@ -52,7 +52,7 @@
    "age_min": 440,
    "pct": -26.3,
    "peak_pct": 5.9,
-   "mark_age_s": 37
+   "mark_age_s": 44
   },
   {
    "ca": "YWhByXSKrxTiRyDRitfJhfWJYrKDa55sHrrRLsCpump",
@@ -60,7 +60,7 @@
    "age_min": 226,
    "pct": -45.9,
    "peak_pct": -2.9,
-   "mark_age_s": 37
+   "mark_age_s": 44
   }
  ],
  "closed": [
